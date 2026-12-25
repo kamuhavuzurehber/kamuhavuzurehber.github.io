@@ -12,7 +12,8 @@
     "Tarım, hayvancılık ve çevre",
     "Ulaştırma, denizcilik ve haberleşme",
     "Kültür, sanat ve spor",
-    "Kamu işçisi ve destek hizmetleri"
+    "Kamu işçisi ve destek hizmetleri",
+    "Din hizmetleri"
   ],
   "roles": [
     {
@@ -1806,6 +1807,182 @@
       "route": "İŞKUR / kurum ilanı / kura veya sınav",
       "sourceName": "İŞKUR",
       "sourceUrl": "https://esube.iskur.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-164",
+      "title": "İmam-hatip",
+      "family": "Din hizmetleri",
+      "what": "Camilerde din hizmetlerinin yürütülmesi ve dinî rehberlik görevleri.",
+      "pathway": "Diyanet personel alım duyuruları ve ilgili mevzuat esas alınır. Eğitim, KPSS, hafızlık veya diğer özel şartlar kadro ve ilana göre değişebilir.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-165",
+      "title": "Müezzin-kayyım",
+      "family": "Din hizmetleri",
+      "what": "Cami hizmetlerinde ezan, kamet ve ilgili din hizmetlerinin yürütülmesi.",
+      "pathway": "Diyanet personel alım duyuruları ve ilgili mevzuat esas alınır. Eğitim, KPSS ve varsa hafızlık şartları ilana göre kontrol edilmelidir.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-166",
+      "title": "Vaiz",
+      "family": "Din hizmetleri",
+      "what": "Dinî rehberlik, irşat ve eğitim faaliyetleri.",
+      "pathway": "Diyanet'in ilgili unvan için yayımladığı sınav ve atama duyuruları esas alınır; mezuniyet ve mesleki şartlar ilanla doğrulanmalıdır.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-167",
+      "title": "Kur'an kursu öğreticisi",
+      "family": "Din hizmetleri",
+      "what": "Kur'an kurslarında eğitim ve öğretim hizmetleri.",
+      "pathway": "Diyanet'in ilgili unvan için yayımladığı alım ve yeterlilik duyuruları esas alınır; öğrenim ve sertifika koşulları ilana göre değişir.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-168",
+      "title": "Din hizmetleri uzmanı",
+      "family": "Din hizmetleri",
+      "what": "Din hizmetleri alanında uzmanlık, araştırma ve kurumsal çalışmalar.",
+      "pathway": "Kurumun kariyer meslek veya unvan bazlı ilanı esas alınır; KPSS, sınav, mezuniyet ve deneyim koşulları dönemsel olarak kontrol edilmelidir.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-169",
+      "title": "Şehir plancısı",
+      "family": "Mühendislik, bilişim ve teknik",
+      "what": "Kentsel gelişme, nazım/uygulama planları ve mekânsal planlama çalışmaları.",
+      "pathway": "Merkezi KPSS yerleştirmesi veya kurum ilanı olabilir. Şehir ve bölge planlama mezuniyeti, nitelik kodu ve özel koşullar ilanla doğrulanmalıdır.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-170",
+      "title": "Mimar",
+      "family": "Mühendislik, bilişim ve teknik",
+      "what": "Kamu yapıları, proje, uygulama ve yapı denetimi süreçleri.",
+      "pathway": "Merkezi KPSS yerleştirmesi veya kurum ilanı olabilir. Mimarlık mezuniyeti, mesleki yetki ve deneyim koşulları ilana göre değişir.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-171",
+      "title": "Peyzaj mimarı",
+      "family": "Mühendislik, bilişim ve teknik",
+      "what": "Açık alan, yeşil alan ve peyzaj planlama/uygulama hizmetleri.",
+      "pathway": "Merkezi KPSS yerleştirmesi veya kurum ilanı olabilir. Mezuniyet programı ve nitelik kodu ilgili kılavuzdan kontrol edilmelidir.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-172",
+      "title": "Enerji sistemleri mühendisi",
+      "family": "Mühendislik, bilişim ve teknik",
+      "what": "Enerji üretimi, verimlilik, tesis ve enerji sistemleri projeleri.",
+      "pathway": "Kurum ilanı veya merkezi KPSS yerleştirmesi olabilir. İstenen mühendislik programı, sertifika ve deneyim şartları ilanla belirlenir.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-173",
+      "title": "Petrol ve doğalgaz mühendisi",
+      "family": "Mühendislik, bilişim ve teknik",
+      "what": "Petrol ve doğal gaz arama, üretim ve teknik işletme faaliyetleri.",
+      "pathway": "İlgili kamu kurumu veya kamu işletmesinin personel ilanı esas alınır. Bölüm, deneyim ve saha şartları ilanla doğrulanmalıdır.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-174",
+      "title": "Nükleer enerji mühendisi",
+      "family": "Mühendislik, bilişim ve teknik",
+      "what": "Nükleer enerji, radyasyon güvenliği ve ilgili teknik faaliyetler.",
+      "pathway": "İlgili kamu kurumu veya işletmenin uzmanlık ilanı esas alınır. Bölüm, deneyim, yabancı dil ve güvenlik şartları ilana göre değişir.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-175",
+      "title": "İnşaat teknikeri",
+      "family": "Mühendislik, bilişim ve teknik",
+      "what": "Kamu yapı ve altyapı projelerinde teknik uygulama ve saha takibi.",
+      "pathway": "KPSS merkezi yerleştirmesi veya kurum ilanı olabilir. Mezun olunan ön lisans programı ve nitelik kodları kontrol edilmelidir.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-176",
+      "title": "Makine teknikeri",
+      "family": "Mühendislik, bilişim ve teknik",
+      "what": "Kamu tesislerinde makine, bakım ve teknik işletme süreçleri.",
+      "pathway": "KPSS merkezi yerleştirmesi veya kurum ilanı olabilir. Mezuniyet programı ve teknik yeterlilik koşulları ilanla doğrulanmalıdır.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-177",
+      "title": "Elektrik teknikeri",
+      "family": "Mühendislik, bilişim ve teknik",
+      "what": "Elektrik tesisatı, bakım, işletme ve saha teknik hizmetleri.",
+      "pathway": "KPSS merkezi yerleştirmesi veya kurum ilanı olabilir. Mezuniyet programı, belge ve görev şartları ilanla doğrulanmalıdır.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-178",
+      "title": "Bilgisayar teknikeri",
+      "family": "Mühendislik, bilişim ve teknik",
+      "what": "Kamu bilişim sistemlerinde teknik destek, donanım ve ağ hizmetleri.",
+      "pathway": "KPSS merkezi yerleştirmesi veya kurum ilanı olabilir. Ön lisans programı, sertifika ve deneyim koşulları ilanla değişebilir.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
+      "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+    },
+    {
+      "id": "kh-179",
+      "title": "İş sağlığı ve güvenliği uzmanı",
+      "family": "Mühendislik, bilişim ve teknik",
+      "what": "Kamu işyerlerinde iş sağlığı ve güvenliği süreçlerinin yürütülmesi.",
+      "pathway": "Kamu kurumunun ilanı ve yürürlükteki iş sağlığı ve güvenliği mevzuatı esas alınır. İlgili bölüm ve geçerli uzmanlık belgesi aranabilir.",
+      "route": "Kurum ilanı / KPSS / özel yeterlilik",
+      "sourceName": "Diyanet İşleri Başkanlığı",
+      "sourceUrl": "https://www.diyanet.gov.tr/",
       "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
     }
   ]
