@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kamuhavuzurehber.github.io/sitemap.xml
