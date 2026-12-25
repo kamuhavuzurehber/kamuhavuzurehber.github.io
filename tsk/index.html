@@ -8,7 +8,7 @@
 <meta name="description" content="MSÜ, subaylık, astsubaylık, uzman erbaşlık ve sözleşmeli erbaş-er yolları. Başvuru aşamalarını ve resmî kaynakları öğrenin.">
 <link rel="canonical" href="https://kamuhavuzurehber.github.io/tsk/">
 <meta property="og:title" content="Türk Silahlı Kuvvetlerinde Kariyer | KamuHavuzu Rehber"><meta property="og:description" content="Askerî öğrenci ve personel temin yollarını adım adım keşfedin."><meta property="og:type" content="website">
-<meta name="theme-color" content="#101d29"><link rel="icon" href="/favicon.ico"><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/stil.css"><script src="/uygulama.js" defer></script>
+<meta name="theme-color" content="#101d29"><link rel="icon" href="/favicon.ico"><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/stil.css"><script src="/uygulama.js" defer></script><script src="/tsk-araclar.js" defer></script>
 </head>
 <body>
 <header><a class="brand" href="/"><img src="/logo-simge.png" width="38" height="38" alt="KamuHavuzu logosu"><span>KamuHavuzu<small>REHBER</small></span></a><nav aria-label="Ana menü"><a href="/#kesfet">Meslekleri keşfet</a><a href="#yollar">Kariyer yolları</a><a href="#kaynaklar">Resmî kaynaklar</a><button id="tema" type="button" aria-label="Temayı değiştir">◐</button></nav></header>
@@ -18,6 +18,51 @@
 <h1>Türk Silahlı Kuvvetlerinde <em>kariyerini</em> keşfet.</h1>
 <p class="lead">TSK'da görev almanın tek bir yolu yok. Lise son sınıftan üniversite mezuniyetine, askerlik hizmetinden dış kaynaktan personel teminine kadar farklı başvuru rotaları bulunur. Önce hedeflediğin statüyü belirle; ardından o yılın resmî kılavuzunu esas al.</p>
 <div class="guide-alert"><strong>Önemli:</strong> Bu sayfa bağımsız bir bilgilendirme rehberidir; MSB veya TSK'nın resmî sitesi değildir. Yaş, mezuniyet, bölüm, cinsiyet, sağlık, boy-kilo, sınav ve kontenjan şartları her temin döneminde ve sınıf/branşa göre değişebilir. Başvuru yapmadan önce ilgili yılın resmî ilanı ve kılavuzu mutlaka kontrol edilmelidir.</div>
+<section class="personal-lab" id="yolunu-bul" aria-labelledby="lab-title">
+<div class="lab-heading"><div><p class="eyebrow">KAMUHAVUZU KARİYER ASİSTANI</p><h2 id="lab-title">Önce <em>kendi yolunu</em> bul.</h2><p>Üç kısa bilgi ver; eğitim durumuna ve hedefine göre hangi TSK kariyer yollarını araştırman gerektiğini, hangi resmî sayfaları takip edeceğini ve ilk adımlarını çıkaralım.</p></div><div class="lab-stamp"><b>01</b><span>KİŞİSEL<br>YOL HARİTASI</span></div></div>
+<div class="finder-shell">
+<div class="finder-progress"><span id="finder-step-label">ADIM 1 / 3</span><span id="finder-progress-label">Profilini tanıyalım</span><div><i id="finder-progress-bar"></i></div></div>
+<form id="career-finder">
+<div class="finder-step active" data-fstep="1"><h3>Şu an eğitim durumun nedir?</h3><p>En son tamamladığın veya devam ettiğin düzeyi seç.</p><div class="choice-grid">
+<label class="choice"><input type="radio" name="education" value="lise" required><span><b>Lise</b><small>Lise son sınıf / mezun</small></span></label>
+<label class="choice"><input type="radio" name="education" value="onlisans"><span><b>Ön lisans</b><small>2 yıllık program</small></span></label>
+<label class="choice"><input type="radio" name="education" value="lisans"><span><b>Lisans</b><small>4 yıllık fakülte</small></span></label>
+<label class="choice"><input type="radio" name="education" value="lisansustu"><span><b>Lisansüstü</b><small>Yüksek lisans / doktora</small></span></label>
+</div></div>
+<div class="finder-step" data-fstep="2"><h3>Hangi kariyer yolu ilgini çekiyor?</h3><p>Birden fazla alanı merak ediyorsan en yakın hedefini seç; diğer seçenekleri karşılaştırma aracında inceleyebilirsin.</p><div class="choice-grid">
+<label class="choice"><input type="radio" name="goal" value="subay" required><span><b>Subaylık</b><small>Komuta ve liderlik kariyeri</small></span></label>
+<label class="choice"><input type="radio" name="goal" value="astsubay" ><span><b>Astsubaylık</b><small>Teknik ve operasyonel görevler</small></span></label>
+<label class="choice"><input type="radio" name="goal" value="uzman" ><span><b>Uzman erbaşlık</b><small>Profesyonel askerlik yolu</small></span></label>
+<label class="choice"><input type="radio" name="goal" value="sozlesmeli" ><span><b>Sözleşmeli er/erbaş</b><small>Sözleşmeli personel statüsü</small></span></label>
+<label class="choice"><input type="radio" name="goal" value="kararsiz" ><span><b>Henüz karar vermedim</b><small>Yolları birlikte keşfet</small></span></label>
+</div></div>
+<div class="finder-step" data-fstep="3"><h3>Askerlik durumun hangisi?</h3><p>Bu bilgi yalnızca hangi resmî ilan başlıklarına bakman gerektiğini daraltmak içindir.</p><div class="choice-grid">
+<label class="choice"><input type="radio" name="service" value="yapildi" required><span><b>Yaptım</b><small>Askerlik hizmetim tamamlandı</small></span></label>
+<label class="choice"><input type="radio" name="service" value="muaf"><span><b>Muafım</b><small>Muafiyet durumum var</small></span></label>
+<label class="choice"><input type="radio" name="service" value="tecilli"><span><b>Tecilliyim</b><small>Erteleme durumum var</small></span></label>
+<label class="choice"><input type="radio" name="service" value="yapmadim"><span><b>Yapmadım</b><small>Henüz askerlik yapmadım</small></span></label>
+<label class="choice"><input type="radio" name="service" value="ogrenci"><span><b>Öğrenciyim</b><small>Öğrenimim devam ediyor</small></span></label>
+</div></div>
+<div class="finder-controls"><button type="button" class="finder-back" id="finder-back" disabled>← Geri</button><button type="button" class="finder-next" id="finder-next">Devam et <b>→</b></button><button type="submit" class="finder-next" id="finder-submit" hidden>Yol haritamı oluştur <b>✦</b></button></div>
+</form>
+<div id="finder-result" class="finder-result" hidden aria-live="polite"></div>
+</div>
+<p class="lab-privacy">🔒 Bu mini analiz adını, T.C. kimlik numaranı veya iletişim bilgini istemez. Seçimlerin yalnızca bu cihazdaki tarayıcıda saklanır; sunucuya gönderilmez. Sonuç resmî uygunluk kararı değildir.</p>
+</section>
+<section class="tool-deck" id="araclar"><div class="tool-intro"><p class="eyebrow">KARAR VERME ARAÇLARI</p><h2>Okumakla kalma.<br><em>Kendin için plan yap.</em></h2><p>Bu sayfanın amacı yalnızca bilgi vermek değil; seçeneklerini karşılaştırmana ve hazırlığını takip etmene yardım etmek.</p></div>
+<div class="tool-card compare-tool"><span class="tool-index">ARAÇ 01</span><h3>Kariyer yollarını karşılaştır</h3><p>İki statüyü yan yana incele. Eğitim yolu, genel başvuru kaynağı ve dikkat etmen gereken farkları gör.</p><div class="compare-selects"><label>Birinci yol<select id="compare-a"><option value="msu">MSÜ askerî öğrencilik</option><option value="subay">Dış kaynaktan subay</option><option value="astsubay">Astsubaylık</option><option value="uzman">Uzman erbaş</option><option value="sozlesmeli">Sözleşmeli er/erbaş</option></select></label><label>İkinci yol<select id="compare-b"><option value="uzman">Uzman erbaş</option><option value="msu">MSÜ askerî öğrencilik</option><option value="subay">Dış kaynaktan subay</option><option value="astsubay">Astsubaylık</option><option value="sozlesmeli">Sözleşmeli er/erbaş</option></select></label></div><div class="compare-output" id="compare-output" aria-live="polite"></div></div>
+<div class="tool-card planner-tool"><span class="tool-index">ARAÇ 02</span><h3>30 günlük başlangıç planın</h3><p>Hazırlığını küçük adımlara böl. Tamamladıkça işaretle; ilerlemen bu cihazda saklansın.</p><div class="plan-meter"><strong id="plan-count">0 / 8 tamamlandı</strong><span id="plan-percent">0%</span></div><div class="plan-track"><i id="plan-bar"></i></div><div class="plan-list" id="plan-list">
+<label><input type="checkbox" data-plan="1"><span><b>1. hafta</b> Resmî kaynakları ve hedef statünün kılavuzunu bul.</span></label>
+<label><input type="checkbox" data-plan="2"><span><b>1. hafta</b> Mezuniyet, bölüm ve yaş şartlarını not et.</span></label>
+<label><input type="checkbox" data-plan="3"><span><b>1. hafta</b> Başvuru takvimini kendi takvimine ekle.</span></label>
+<label><input type="checkbox" data-plan="4"><span><b>2. hafta</b> Gerekli belgelerin listesini çıkar.</span></label>
+<label><input type="checkbox" data-plan="5"><span><b>2. hafta</b> Sağlık ve fiziki şartları resmî mevzuattan kontrol et.</span></label>
+<label><input type="checkbox" data-plan="6"><span><b>3. hafta</b> Kendi seviyene uygun kondisyon rutini oluştur.</span></label>
+<label><input type="checkbox" data-plan="7"><span><b>4. hafta</b> Mülakat ve meslek bilgisi çalışması yap.</span></label>
+<label><input type="checkbox" data-plan="8"><span><b>4. hafta</b> Resmî duyuruyu yeniden kontrol et; eksiklerini tamamla.</span></label>
+</div><button type="button" class="plan-reset" id="plan-reset">İlerlemeyi sıfırla</button></div>
+</section>
+<section class="path-flow" aria-label="Başvuru yolunun genel akışı"><div><p class="eyebrow">BAŞVURUDAN GÖREVE</p><h2>Süreci <em>gözünde canlandır.</em></h2></div><div class="flow-track"><div><b>01</b><strong>Resmî ilan</strong><small>Şartları oku</small></div><i>→</i><div><b>02</b><strong>Başvuru</strong><small>Resmî sistem</small></div><i>→</i><div><b>03</b><strong>Seçim</strong><small>Sınav ve değerlendirme</small></div><i>→</i><div><b>04</b><strong>Sağlık</strong><small>Mevzuata göre</small></div><i>→</i><div><b>05</b><strong>Eğitim / atama</strong><small>Statüye göre</small></div></div><p class="flow-note">Bu şema genel bir anlatımdır. Her temin türünün sırası ve aşamaları farklı olabilir; ilgili kılavuz esas alınır.</p></section>
 <section class="guide-section" id="yollar"><p class="eyebrow">01 — KARİYER YOLLARI</p><h2>Hangi yoldan <em>başlayabilirsin?</em></h2>
 <div class="guide-grid">
 <article class="guide-card"><span class="guide-number">01</span><h3>MSÜ askerî öğrencilik</h3><p>Harp Okulları üzerinden subaylığa; Astsubay Meslek Yüksekokulları üzerinden astsubaylığa uzanan eğitim yolu. Adaylar ilgili yılın MSÜ sınavı, YKS ve tercih/seçim takvimini birlikte takip etmelidir.</p><ul><li>Lise son sınıf veya mezuniyet durumu, ilgili kılavuza uygun olmalı.</li><li>MSÜ sınavına başvuru ve sınava katılım gerekir.</li><li>Harp Okulları için ilgili YKS puan türleri ve tercih işlemleri de önemlidir.</li><li>İkinci seçim aşamalarında fiziki değerlendirme, fiziki yeterlilik, mülakat ve sağlık işlemleri bulunabilir.</li></ul><a class="guide-action" href="https://www.osym.gov.tr/" target="_blank" rel="noopener">ÖSYM duyurularını incele ↗</a></article>
