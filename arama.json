@@ -228,5 +228,890 @@
     "t": "Sözleşmeli er / erbaş",
     "x": "sözleşmeli er erbaş askerlik",
     "u": "#kesfet"
+  },
+  {
+    "t": "Polis memuru",
+    "u": "/meslekler/?q=Polis%20memuru",
+    "x": "Güvenlik ve kolluk Emniyet teşkilatında genel kolluk hizmetleri. Polis Akademisinin ilgili dönem PMYO/POMEM ve diğer giriş duyuruları esas alınır. Eğitim düzeyi, sınav puanı, yaş, sağlık, fiziki yeterlilik ve mülakat koşulları dönem kılavuzundan doğrulanmalıdır. Polis Akademisi Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Komiser yardımcısı",
+    "u": "/meslekler/?q=Komiser%20yard%C4%B1mc%C4%B1s%C4%B1",
+    "x": "Güvenlik ve kolluk Emniyet amirlik mesleğine giriş ve yetişme yolu. Polis Akademisinin ilgili dönem PMYO/POMEM ve diğer giriş duyuruları esas alınır. Eğitim düzeyi, sınav puanı, yaş, sağlık, fiziki yeterlilik ve mülakat koşulları dönem kılavuzundan doğrulanmalıdır. Polis Akademisi Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Çarşı ve mahalle bekçisi",
+    "u": "/meslekler/?q=%C3%87ar%C5%9F%C4%B1%20ve%20mahalle%20bek%C3%A7isi",
+    "x": "Güvenlik ve kolluk Mahalle ve çarşı güvenliği görevleri. Bu yolun şartları ilgili teşkilatın özel mevzuatı ve dönemsel personel temin kılavuzuyla belirlenir. KPSS şartı, yaş, sağlık, fiziki yeterlilik, eğitim ve sınav aşamaları unvana göre değişebilir. Emniyet Genel Müdürlüğü Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Jandarma uzman erbaş",
+    "u": "/meslekler/?q=Jandarma%20uzman%20erba%C5%9F",
+    "x": "Güvenlik ve kolluk Jandarma teşkilatında uzman erbaş statüsünde görev. Subay, astsubay ve uzman erbaş/er statülerinin temin yolları birbirinden ayrıdır. Eğitim, yaş, sağlık, fiziki yeterlilik, askerlik ve sınav şartları ilgili dönem kılavuzunda belirlenir. Jandarma Genel Komutanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Jandarma astsubayı",
+    "u": "/meslekler/?q=Jandarma%20astsubay%C4%B1",
+    "x": "Güvenlik ve kolluk Jandarma teşkilatında astsubay statüsünde görev. Subay, astsubay ve uzman erbaş/er statülerinin temin yolları birbirinden ayrıdır. Eğitim, yaş, sağlık, fiziki yeterlilik, askerlik ve sınav şartları ilgili dönem kılavuzunda belirlenir. Jandarma Genel Komutanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Jandarma subayı",
+    "u": "/meslekler/?q=Jandarma%20subay%C4%B1",
+    "x": "Güvenlik ve kolluk Jandarma teşkilatında subay statüsünde görev. Subay, astsubay ve uzman erbaş/er statülerinin temin yolları birbirinden ayrıdır. Eğitim, yaş, sağlık, fiziki yeterlilik, askerlik ve sınav şartları ilgili dönem kılavuzunda belirlenir. Jandarma Genel Komutanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Sahil Güvenlik uzman erbaş",
+    "u": "/meslekler/?q=Sahil%20G%C3%BCvenlik%20uzman%20erba%C5%9F",
+    "x": "Güvenlik ve kolluk Deniz yetki alanlarında kolluk ve güvenlik görevleri. Subay, astsubay ve uzman erbaş/er statülerinin temin yolları birbirinden ayrıdır. Eğitim, yaş, sağlık, fiziki yeterlilik, askerlik ve sınav şartları ilgili dönem kılavuzunda belirlenir. Sahil Güvenlik Komutanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Sahil Güvenlik astsubayı",
+    "u": "/meslekler/?q=Sahil%20G%C3%BCvenlik%20astsubay%C4%B1",
+    "x": "Güvenlik ve kolluk Sahil Güvenlik teşkilatında astsubaylık yolu. Subay, astsubay ve uzman erbaş/er statülerinin temin yolları birbirinden ayrıdır. Eğitim, yaş, sağlık, fiziki yeterlilik, askerlik ve sınav şartları ilgili dönem kılavuzunda belirlenir. Sahil Güvenlik Komutanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Sahil Güvenlik subayı",
+    "u": "/meslekler/?q=Sahil%20G%C3%BCvenlik%20subay%C4%B1",
+    "x": "Güvenlik ve kolluk Sahil Güvenlik teşkilatında subaylık yolu. Subay, astsubay ve uzman erbaş/er statülerinin temin yolları birbirinden ayrıdır. Eğitim, yaş, sağlık, fiziki yeterlilik, askerlik ve sınav şartları ilgili dönem kılavuzunda belirlenir. Sahil Güvenlik Komutanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Uzman erbaş",
+    "u": "/meslekler/?q=Uzman%20erba%C5%9F",
+    "x": "Güvenlik ve kolluk TSK'da uzman erbaş statüsünde askerî görev. Subay, astsubay ve uzman erbaş/er statülerinin temin yolları birbirinden ayrıdır. Eğitim, yaş, sağlık, fiziki yeterlilik, askerlik ve sınav şartları ilgili dönem kılavuzunda belirlenir. MSB Personel Temin Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Muvazzaf subay",
+    "u": "/meslekler/?q=Muvazzaf%20subay",
+    "x": "Güvenlik ve kolluk TSK'da subay statüsünde sürekli askerî kariyer. Subay, astsubay ve uzman erbaş/er statülerinin temin yolları birbirinden ayrıdır. Eğitim, yaş, sağlık, fiziki yeterlilik, askerlik ve sınav şartları ilgili dönem kılavuzunda belirlenir. MSB Personel Temin Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Muvazzaf astsubay",
+    "u": "/meslekler/?q=Muvazzaf%20astsubay",
+    "x": "Güvenlik ve kolluk TSK'da astsubay statüsünde sürekli askerî kariyer. Subay, astsubay ve uzman erbaş/er statülerinin temin yolları birbirinden ayrıdır. Eğitim, yaş, sağlık, fiziki yeterlilik, askerlik ve sınav şartları ilgili dönem kılavuzunda belirlenir. MSB Personel Temin Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "MSÜ askerî öğrenci",
+    "u": "/meslekler/?q=MS%C3%9C%20asker%C3%AE%20%C3%B6%C4%9Frenci",
+    "x": "Güvenlik ve kolluk Millî Savunma Üniversitesi üzerinden subay/astsubay yetişme yolu. Subay, astsubay ve uzman erbaş/er statülerinin temin yolları birbirinden ayrıdır. Eğitim, yaş, sağlık, fiziki yeterlilik, askerlik ve sınav şartları ilgili dönem kılavuzunda belirlenir. Millî Savunma Üniversitesi Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "İnfaz ve koruma memuru",
+    "u": "/meslekler/?q=%C4%B0nfaz%20ve%20koruma%20memuru",
+    "x": "Güvenlik ve kolluk Ceza infaz kurumlarında güvenlik ve iyileştirme hizmetleri. Adalet Bakanlığı ve ilgili yargı kurumlarının personel/meslek giriş duyuruları esas alınır. KPSS, yazılı sınav, mülakat, eğitim ve özel şartlar unvana göre farklıdır. Adalet Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Zabıt kâtibi",
+    "u": "/meslekler/?q=Zab%C4%B1t%20k%C3%A2tibi",
+    "x": "Güvenlik ve kolluk Adliyelerde duruşma ve yazı işleri süreçleri. Adalet Bakanlığı ve ilgili yargı kurumlarının personel/meslek giriş duyuruları esas alınır. KPSS, yazılı sınav, mülakat, eğitim ve özel şartlar unvana göre farklıdır. Adalet Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Mübaşir",
+    "u": "/meslekler/?q=M%C3%BCba%C5%9Fir",
+    "x": "Güvenlik ve kolluk Adliyelerde duruşma düzeni ve tebligat/evrak süreçleri. Adalet Bakanlığı ve ilgili yargı kurumlarının personel/meslek giriş duyuruları esas alınır. KPSS, yazılı sınav, mülakat, eğitim ve özel şartlar unvana göre farklıdır. Adalet Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Gümrük muhafaza memuru",
+    "u": "/meslekler/?q=G%C3%BCmr%C3%BCk%20muhafaza%20memuru",
+    "x": "Güvenlik ve kolluk Gümrük kapıları ve kaçakçılıkla mücadele görevleri. Bu yolun şartları ilgili teşkilatın özel mevzuatı ve dönemsel personel temin kılavuzuyla belirlenir. KPSS şartı, yaş, sağlık, fiziki yeterlilik, eğitim ve sınav aşamaları unvana göre değişebilir. Ticaret Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Orman muhafaza memuru",
+    "u": "/meslekler/?q=Orman%20muhafaza%20memuru",
+    "x": "Güvenlik ve kolluk Orman alanlarında koruma, kontrol ve saha hizmetleri. Bu yolun şartları ilgili teşkilatın özel mevzuatı ve dönemsel personel temin kılavuzuyla belirlenir. KPSS şartı, yaş, sağlık, fiziki yeterlilik, eğitim ve sınav aşamaları unvana göre değişebilir. Orman Genel Müdürlüğü Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "AFAD arama kurtarma teknisyeni",
+    "u": "/meslekler/?q=AFAD%20arama%20kurtarma%20teknisyeni",
+    "x": "Güvenlik ve kolluk Afet ve acil durumlarda arama-kurtarma faaliyetleri. Bu yolun şartları ilgili teşkilatın özel mevzuatı ve dönemsel personel temin kılavuzuyla belirlenir. KPSS şartı, yaş, sağlık, fiziki yeterlilik, eğitim ve sınav aşamaları unvana göre değişebilir. AFAD Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Sivil savunma uzmanı",
+    "u": "/meslekler/?q=Sivil%20savunma%20uzman%C4%B1",
+    "x": "Güvenlik ve kolluk Kamu kurumlarında afet, acil durum ve sivil savunma planlaması. Bu yolun şartları ilgili teşkilatın özel mevzuatı ve dönemsel personel temin kılavuzuyla belirlenir. KPSS şartı, yaş, sağlık, fiziki yeterlilik, eğitim ve sınav aşamaları unvana göre değişebilir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "İtfaiye eri",
+    "u": "/meslekler/?q=%C4%B0tfaiye%20eri",
+    "x": "Güvenlik ve kolluk Belediyelerde yangın ve kurtarma hizmetleri. Bu yolun şartları ilgili teşkilatın özel mevzuatı ve dönemsel personel temin kılavuzuyla belirlenir. KPSS şartı, yaş, sağlık, fiziki yeterlilik, eğitim ve sınav aşamaları unvana göre değişebilir. Resmî İlanlar ve ilgili belediye Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Zabıta memuru",
+    "u": "/meslekler/?q=Zab%C4%B1ta%20memuru",
+    "x": "Güvenlik ve kolluk Belediyelerde düzen, denetim ve ruhsat uygulamaları. Bu yolun şartları ilgili teşkilatın özel mevzuatı ve dönemsel personel temin kılavuzuyla belirlenir. KPSS şartı, yaş, sağlık, fiziki yeterlilik, eğitim ve sınav aşamaları unvana göre değişebilir. Resmî İlanlar ve ilgili belediye Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Uzman hekim",
+    "u": "/meslekler/?q=Uzman%20hekim",
+    "x": "Sağlık Uzmanlık eğitimini tamamlayan tabiplerin kamu sağlık hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Pratisyen hekim",
+    "u": "/meslekler/?q=Pratisyen%20hekim",
+    "x": "Sağlık Tıp fakültesi mezunlarının hekimlik hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Diş tabibi",
+    "u": "/meslekler/?q=Di%C5%9F%20tabibi",
+    "x": "Sağlık Ağız ve diş sağlığı hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Eczacı",
+    "u": "/meslekler/?q=Eczac%C4%B1",
+    "x": "Sağlık Kamu sağlık kuruluşlarında eczacılık hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Hemşire",
+    "u": "/meslekler/?q=Hem%C5%9Fire",
+    "x": "Sağlık Hasta bakım ve klinik sağlık hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Ebe",
+    "u": "/meslekler/?q=Ebe",
+    "x": "Sağlık Gebelik, doğum ve kadın/yenidoğan sağlığı hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Paramedik",
+    "u": "/meslekler/?q=Paramedik",
+    "x": "Sağlık Acil sağlık ve ambulans hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Acil tıp teknisyeni",
+    "u": "/meslekler/?q=Acil%20t%C4%B1p%20teknisyeni",
+    "x": "Sağlık Acil sağlık hizmetlerinde teknik destek ve müdahale. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Anestezi teknikeri",
+    "u": "/meslekler/?q=Anestezi%20teknikeri",
+    "x": "Sağlık Ameliyathane ve anestezi hizmetlerinde teknik görev. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Tıbbi laboratuvar teknikeri",
+    "u": "/meslekler/?q=T%C4%B1bbi%20laboratuvar%20teknikeri",
+    "x": "Sağlık Klinik laboratuvar analiz süreçleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Radyoloji teknikeri",
+    "u": "/meslekler/?q=Radyoloji%20teknikeri",
+    "x": "Sağlık Tıbbi görüntüleme hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Ameliyathane hizmetleri teknikeri",
+    "u": "/meslekler/?q=Ameliyathane%20hizmetleri%20teknikeri",
+    "x": "Sağlık Ameliyathane hazırlık ve teknik destek hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Fizyoterapist",
+    "u": "/meslekler/?q=Fizyoterapist",
+    "x": "Sağlık Hareket ve rehabilitasyon hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Diyetisyen",
+    "u": "/meslekler/?q=Diyetisyen",
+    "x": "Sağlık Beslenme ve diyet hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Psikolog",
+    "u": "/meslekler/?q=Psikolog",
+    "x": "Sağlık Kamu kurumlarında psikolojik değerlendirme ve destek hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Sosyal çalışmacı",
+    "u": "/meslekler/?q=Sosyal%20%C3%A7al%C4%B1%C5%9Fmac%C4%B1",
+    "x": "Sağlık Sağlık ve sosyal hizmetlerde sosyal inceleme ve destek. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Çocuk gelişimcisi",
+    "u": "/meslekler/?q=%C3%87ocuk%20geli%C5%9Fimcisi",
+    "x": "Sağlık Çocuk gelişimi değerlendirme ve destek hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Odyolog",
+    "u": "/meslekler/?q=Odyolog",
+    "x": "Sağlık İşitme ve denge alanında değerlendirme ve rehabilitasyon. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Dil ve konuşma terapisti",
+    "u": "/meslekler/?q=Dil%20ve%20konu%C5%9Fma%20terapisti",
+    "x": "Sağlık Dil, konuşma ve iletişim alanında terapi hizmetleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Ergoterapist",
+    "u": "/meslekler/?q=Ergoterapist",
+    "x": "Sağlık Günlük yaşam becerileri ve işlevsellik odaklı rehabilitasyon. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Tıbbi sekreter",
+    "u": "/meslekler/?q=T%C4%B1bbi%20sekreter",
+    "x": "Sağlık Sağlık kuruluşlarında hasta kayıt ve tıbbi dokümantasyon. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Sağlık fizikçisi",
+    "u": "/meslekler/?q=Sa%C4%9Fl%C4%B1k%20fizik%C3%A7isi",
+    "x": "Sağlık Radyasyon uygulamaları ve fiziksel güvenlik süreçleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Biyolog (sağlık)",
+    "u": "/meslekler/?q=Biyolog%20(sa%C4%9Fl%C4%B1k)",
+    "x": "Sağlık Sağlık laboratuvarı ve biyolojik analiz görevleri. Kadroya göre KPSS merkezi yerleştirmesi veya kurum ilanı görülebilir. Diploma alanı, mesleki yetki, tescil, deneyim ve özel mevzuat şartları ilan bazında kontrol edilmelidir. Sağlık Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Sınıf öğretmeni",
+    "u": "/meslekler/?q=S%C4%B1n%C4%B1f%20%C3%B6%C4%9Fretmeni",
+    "x": "Eğitim ve akademi İlkokul düzeyinde sınıf öğretmenliği. Öğretmen atama ve istihdam usulü yürürlükteki mevzuat ve MEB'in güncel duyurularına göre değişebilir. Mezuniyet alanı, sınav/puan ve varsa akademi/eğitim aşamalarını güncel resmî açıklamadan doğrulayın. Millî Eğitim Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Okul öncesi öğretmeni",
+    "u": "/meslekler/?q=Okul%20%C3%B6ncesi%20%C3%B6%C4%9Fretmeni",
+    "x": "Eğitim ve akademi Okul öncesi eğitim hizmetleri. Öğretmen atama ve istihdam usulü yürürlükteki mevzuat ve MEB'in güncel duyurularına göre değişebilir. Mezuniyet alanı, sınav/puan ve varsa akademi/eğitim aşamalarını güncel resmî açıklamadan doğrulayın. Millî Eğitim Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Türkçe öğretmeni",
+    "u": "/meslekler/?q=T%C3%BCrk%C3%A7e%20%C3%B6%C4%9Fretmeni",
+    "x": "Eğitim ve akademi Türkçe alanında öğretmenlik. Öğretmen atama ve istihdam usulü yürürlükteki mevzuat ve MEB'in güncel duyurularına göre değişebilir. Mezuniyet alanı, sınav/puan ve varsa akademi/eğitim aşamalarını güncel resmî açıklamadan doğrulayın. Millî Eğitim Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Matematik öğretmeni",
+    "u": "/meslekler/?q=Matematik%20%C3%B6%C4%9Fretmeni",
+    "x": "Eğitim ve akademi Matematik alanında öğretmenlik. Öğretmen atama ve istihdam usulü yürürlükteki mevzuat ve MEB'in güncel duyurularına göre değişebilir. Mezuniyet alanı, sınav/puan ve varsa akademi/eğitim aşamalarını güncel resmî açıklamadan doğrulayın. Millî Eğitim Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Fen bilimleri öğretmeni",
+    "u": "/meslekler/?q=Fen%20bilimleri%20%C3%B6%C4%9Fretmeni",
+    "x": "Eğitim ve akademi Fen bilimleri alanında öğretmenlik. Öğretmen atama ve istihdam usulü yürürlükteki mevzuat ve MEB'in güncel duyurularına göre değişebilir. Mezuniyet alanı, sınav/puan ve varsa akademi/eğitim aşamalarını güncel resmî açıklamadan doğrulayın. Millî Eğitim Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "İngilizce öğretmeni",
+    "u": "/meslekler/?q=%C4%B0ngilizce%20%C3%B6%C4%9Fretmeni",
+    "x": "Eğitim ve akademi Yabancı dil öğretmenliği. Öğretmen atama ve istihdam usulü yürürlükteki mevzuat ve MEB'in güncel duyurularına göre değişebilir. Mezuniyet alanı, sınav/puan ve varsa akademi/eğitim aşamalarını güncel resmî açıklamadan doğrulayın. Millî Eğitim Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Rehber öğretmen / psikolojik danışman",
+    "u": "/meslekler/?q=Rehber%20%C3%B6%C4%9Fretmen%20%2F%20psikolojik%20dan%C4%B1%C5%9Fman",
+    "x": "Eğitim ve akademi Okullarda rehberlik ve psikolojik danışma hizmetleri. Öğretmen atama ve istihdam usulü yürürlükteki mevzuat ve MEB'in güncel duyurularına göre değişebilir. Mezuniyet alanı, sınav/puan ve varsa akademi/eğitim aşamalarını güncel resmî açıklamadan doğrulayın. Millî Eğitim Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Özel eğitim öğretmeni",
+    "u": "/meslekler/?q=%C3%96zel%20e%C4%9Fitim%20%C3%B6%C4%9Fretmeni",
+    "x": "Eğitim ve akademi Özel eğitim ihtiyacı olan öğrencilere eğitim hizmetleri. Öğretmen atama ve istihdam usulü yürürlükteki mevzuat ve MEB'in güncel duyurularına göre değişebilir. Mezuniyet alanı, sınav/puan ve varsa akademi/eğitim aşamalarını güncel resmî açıklamadan doğrulayın. Millî Eğitim Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Beden eğitimi öğretmeni",
+    "u": "/meslekler/?q=Beden%20e%C4%9Fitimi%20%C3%B6%C4%9Fretmeni",
+    "x": "Eğitim ve akademi Okullarda beden eğitimi ve spor öğretimi. Öğretmen atama ve istihdam usulü yürürlükteki mevzuat ve MEB'in güncel duyurularına göre değişebilir. Mezuniyet alanı, sınav/puan ve varsa akademi/eğitim aşamalarını güncel resmî açıklamadan doğrulayın. Millî Eğitim Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Meslek dersi öğretmeni",
+    "u": "/meslekler/?q=Meslek%20dersi%20%C3%B6%C4%9Fretmeni",
+    "x": "Eğitim ve akademi Mesleki ve teknik eğitim alanlarında öğretmenlik. Öğretmen atama ve istihdam usulü yürürlükteki mevzuat ve MEB'in güncel duyurularına göre değişebilir. Mezuniyet alanı, sınav/puan ve varsa akademi/eğitim aşamalarını güncel resmî açıklamadan doğrulayın. Millî Eğitim Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Araştırma görevlisi",
+    "u": "/meslekler/?q=Ara%C5%9Ft%C4%B1rma%20g%C3%B6revlisi",
+    "x": "Eğitim ve akademi Üniversitelerde araştırma ve akademik çalışma desteği. Üniversiteler akademik kadroları kendi resmî ilanlarında yayımlar. ALES, yabancı dil, lisansüstü eğitim, alan ve özel başvuru şartları kadro ilanı ile ilgili yönetmelikten kontrol edilmelidir. YÖK Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Öğretim görevlisi",
+    "u": "/meslekler/?q=%C3%96%C4%9Fretim%20g%C3%B6revlisi",
+    "x": "Eğitim ve akademi Üniversitelerde ders ve uygulama faaliyetleri. Üniversiteler akademik kadroları kendi resmî ilanlarında yayımlar. ALES, yabancı dil, lisansüstü eğitim, alan ve özel başvuru şartları kadro ilanı ile ilgili yönetmelikten kontrol edilmelidir. YÖK Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Doktor öğretim üyesi",
+    "u": "/meslekler/?q=Doktor%20%C3%B6%C4%9Fretim%20%C3%BCyesi",
+    "x": "Eğitim ve akademi Üniversitelerde akademik öğretim ve araştırma. Üniversiteler akademik kadroları kendi resmî ilanlarında yayımlar. ALES, yabancı dil, lisansüstü eğitim, alan ve özel başvuru şartları kadro ilanı ile ilgili yönetmelikten kontrol edilmelidir. YÖK Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Doçent",
+    "u": "/meslekler/?q=Do%C3%A7ent",
+    "x": "Eğitim ve akademi Doçentlik unvanı ve üniversite kadro süreçleri. Üniversiteler akademik kadroları kendi resmî ilanlarında yayımlar. ALES, yabancı dil, lisansüstü eğitim, alan ve özel başvuru şartları kadro ilanı ile ilgili yönetmelikten kontrol edilmelidir. YÖK Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Profesör",
+    "u": "/meslekler/?q=Profes%C3%B6r",
+    "x": "Eğitim ve akademi Üniversitelerde profesörlük kadrosu ve akademik faaliyetler. Üniversiteler akademik kadroları kendi resmî ilanlarında yayımlar. ALES, yabancı dil, lisansüstü eğitim, alan ve özel başvuru şartları kadro ilanı ile ilgili yönetmelikten kontrol edilmelidir. YÖK Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Üniversite okutmanı / yabancı dil öğretim elemanı",
+    "u": "/meslekler/?q=%C3%9Cniversite%20okutman%C4%B1%20%2F%20yabanc%C4%B1%20dil%20%C3%B6%C4%9Fretim%20eleman%C4%B1",
+    "x": "Eğitim ve akademi Üniversitelerde dil öğretimi ve ilgili akademik görevler. Üniversiteler akademik kadroları kendi resmî ilanlarında yayımlar. ALES, yabancı dil, lisansüstü eğitim, alan ve özel başvuru şartları kadro ilanı ile ilgili yönetmelikten kontrol edilmelidir. YÖK Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Hâkim",
+    "u": "/meslekler/?q=H%C3%A2kim",
+    "x": "Adalet ve hukuk Adli veya idari yargıda hâkimlik mesleği. Adalet Bakanlığı ve ilgili yargı kurumlarının personel/meslek giriş duyuruları esas alınır. KPSS, yazılı sınav, mülakat, eğitim ve özel şartlar unvana göre farklıdır. Adalet Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Cumhuriyet savcısı",
+    "u": "/meslekler/?q=Cumhuriyet%20savc%C4%B1s%C4%B1",
+    "x": "Adalet ve hukuk Adli soruşturma ve kamu adına iddia makamı görevi. Adalet Bakanlığı ve ilgili yargı kurumlarının personel/meslek giriş duyuruları esas alınır. KPSS, yazılı sınav, mülakat, eğitim ve özel şartlar unvana göre farklıdır. Adalet Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Avukat (kamu kurumu)",
+    "u": "/meslekler/?q=Avukat%20(kamu%20kurumu)",
+    "x": "Adalet ve hukuk Kamu kurumlarının hukuk birimlerinde avukatlık. Bu meslek için kurum sınavı, KPSS puanı, mesleki yeterlilik veya özel mevzuat koşulları birlikte ya da ayrı uygulanabilir. Güncel ilan belirleyicidir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Hukuk müşaviri",
+    "u": "/meslekler/?q=Hukuk%20m%C3%BC%C5%9Faviri",
+    "x": "Adalet ve hukuk Kamu kurumlarında hukuki görüş ve mevzuat çalışmaları. Bu meslek için kurum sınavı, KPSS puanı, mesleki yeterlilik veya özel mevzuat koşulları birlikte ya da ayrı uygulanabilir. Güncel ilan belirleyicidir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "İcra müdür yardımcısı",
+    "u": "/meslekler/?q=%C4%B0cra%20m%C3%BCd%C3%BCr%20yard%C4%B1mc%C4%B1s%C4%B1",
+    "x": "Adalet ve hukuk İcra dairelerinde takip ve idari işlemler. Adalet Bakanlığı ve ilgili yargı kurumlarının personel/meslek giriş duyuruları esas alınır. KPSS, yazılı sınav, mülakat, eğitim ve özel şartlar unvana göre farklıdır. Adalet Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "İcra müdürü",
+    "u": "/meslekler/?q=%C4%B0cra%20m%C3%BCd%C3%BCr%C3%BC",
+    "x": "Adalet ve hukuk İcra dairelerinin yönetimi ve icra işlemleri. Adalet Bakanlığı ve ilgili yargı kurumlarının personel/meslek giriş duyuruları esas alınır. KPSS, yazılı sınav, mülakat, eğitim ve özel şartlar unvana göre farklıdır. Adalet Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Adli tıp uzmanı",
+    "u": "/meslekler/?q=Adli%20t%C4%B1p%20uzman%C4%B1",
+    "x": "Adalet ve hukuk Adli tıp alanında uzman sağlık hizmetleri. Adalet Bakanlığı ve ilgili yargı kurumlarının personel/meslek giriş duyuruları esas alınır. KPSS, yazılı sınav, mülakat, eğitim ve özel şartlar unvana göre farklıdır. Adalet Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Adli destek görevlisi",
+    "u": "/meslekler/?q=Adli%20destek%20g%C3%B6revlisi",
+    "x": "Adalet ve hukuk Adli süreçlerde mağdur, çocuk ve aile odaklı destek hizmetleri. Adalet Bakanlığı ve ilgili yargı kurumlarının personel/meslek giriş duyuruları esas alınır. KPSS, yazılı sınav, mülakat, eğitim ve özel şartlar unvana göre farklıdır. Adalet Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Ceza infaz kurumu psikoloğu",
+    "u": "/meslekler/?q=Ceza%20infaz%20kurumu%20psikolo%C4%9Fu",
+    "x": "Adalet ve hukuk Ceza infaz kurumlarında psikolojik değerlendirme ve destek. Adalet Bakanlığı ve ilgili yargı kurumlarının personel/meslek giriş duyuruları esas alınır. KPSS, yazılı sınav, mülakat, eğitim ve özel şartlar unvana göre farklıdır. Adalet Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Ceza infaz kurumu sosyal çalışmacısı",
+    "u": "/meslekler/?q=Ceza%20infaz%20kurumu%20sosyal%20%C3%A7al%C4%B1%C5%9Fmac%C4%B1s%C4%B1",
+    "x": "Adalet ve hukuk Hükümlü ve tutuklulara yönelik sosyal hizmet çalışmaları. Adalet Bakanlığı ve ilgili yargı kurumlarının personel/meslek giriş duyuruları esas alınır. KPSS, yazılı sınav, mülakat, eğitim ve özel şartlar unvana göre farklıdır. Adalet Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Uzman yardımcısı",
+    "u": "/meslekler/?q=Uzman%20yard%C4%B1mc%C4%B1s%C4%B1",
+    "x": "İdari, mali ve kariyer meslekleri Bakanlık ve kamu kurumlarında kariyer uzmanlığına giriş yolu. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Hazine ve Maliye Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Müfettiş yardımcısı",
+    "u": "/meslekler/?q=M%C3%BCfetti%C5%9F%20yard%C4%B1mc%C4%B1s%C4%B1",
+    "x": "İdari, mali ve kariyer meslekleri Kamu kurumlarında teftiş ve denetim mesleğine giriş. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Hazine ve Maliye Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Denetçi yardımcısı",
+    "u": "/meslekler/?q=Denet%C3%A7i%20yard%C4%B1mc%C4%B1s%C4%B1",
+    "x": "İdari, mali ve kariyer meslekleri Kamu kurumlarında denetim mesleğine giriş. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Kontrolör yardımcısı",
+    "u": "/meslekler/?q=Kontrol%C3%B6r%20yard%C4%B1mc%C4%B1s%C4%B1",
+    "x": "İdari, mali ve kariyer meslekleri Kamu kurumlarında kontrol ve inceleme görevlerine giriş. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Kaymakam adayı",
+    "u": "/meslekler/?q=Kaymakam%20aday%C4%B1",
+    "x": "İdari, mali ve kariyer meslekleri Mülki idare amirliği mesleğine giriş süreci. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. İçişleri Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Gelir uzmanı",
+    "u": "/meslekler/?q=Gelir%20uzman%C4%B1",
+    "x": "İdari, mali ve kariyer meslekleri Vergi dairesi ve gelir idaresi işlemleri. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Hazine ve Maliye Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Vergi müfettiş yardımcısı",
+    "u": "/meslekler/?q=Vergi%20m%C3%BCfetti%C5%9F%20yard%C4%B1mc%C4%B1s%C4%B1",
+    "x": "İdari, mali ve kariyer meslekleri Vergi inceleme ve denetim mesleğine giriş. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Hazine ve Maliye Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Sosyal güvenlik denetmen yardımcısı",
+    "u": "/meslekler/?q=Sosyal%20g%C3%BCvenlik%20denetmen%20yard%C4%B1mc%C4%B1s%C4%B1",
+    "x": "İdari, mali ve kariyer meslekleri Sosyal güvenlik uygulamalarının denetimi. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. SGK Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Sosyal güvenlik uzmanı",
+    "u": "/meslekler/?q=Sosyal%20g%C3%BCvenlik%20uzman%C4%B1",
+    "x": "İdari, mali ve kariyer meslekleri SGK mevzuatı, analiz ve uzmanlık hizmetleri. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. SGK Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Diplomat / meslek memuru",
+    "u": "/meslekler/?q=Diplomat%20%2F%20meslek%20memuru",
+    "x": "İdari, mali ve kariyer meslekleri Dışişleri teşkilatında diplomatik kariyer. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Dışişleri Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Konsolosluk ve ihtisas memuru",
+    "u": "/meslekler/?q=Konsolosluk%20ve%20ihtisas%20memuru",
+    "x": "İdari, mali ve kariyer meslekleri Dışişleri teşkilatında konsolosluk ve ihtisas görevleri. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Dışişleri Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "İl planlama uzmanı",
+    "u": "/meslekler/?q=%C4%B0l%20planlama%20uzman%C4%B1",
+    "x": "İdari, mali ve kariyer meslekleri Kamu planlama ve koordinasyon çalışmaları. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "İnsan kaynakları uzmanı",
+    "u": "/meslekler/?q=%C4%B0nsan%20kaynaklar%C4%B1%20uzman%C4%B1",
+    "x": "İdari, mali ve kariyer meslekleri Kamu kurumlarında personel ve insan kaynakları süreçleri. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Mali hizmetler uzmanı",
+    "u": "/meslekler/?q=Mali%20hizmetler%20uzman%C4%B1",
+    "x": "İdari, mali ve kariyer meslekleri Kamu bütçe, mali yönetim ve kontrol süreçleri. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Hazine ve Maliye Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Muhasebe yetkilisi",
+    "u": "/meslekler/?q=Muhasebe%20yetkilisi",
+    "x": "İdari, mali ve kariyer meslekleri Kamu muhasebe ve ödeme süreçleri. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Hazine ve Maliye Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Memur",
+    "u": "/meslekler/?q=Memur",
+    "x": "İdari, mali ve kariyer meslekleri Kamu kurumlarında genel idari hizmetler. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. ÖSYM Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Büro personeli",
+    "u": "/meslekler/?q=B%C3%BCro%20personeli",
+    "x": "İdari, mali ve kariyer meslekleri Kamu kurumlarında idari ve büro destek işleri. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Veri hazırlama ve kontrol işletmeni",
+    "u": "/meslekler/?q=Veri%20haz%C4%B1rlama%20ve%20kontrol%20i%C5%9Fletmeni",
+    "x": "İdari, mali ve kariyer meslekleri Veri girişi, kayıt ve büro otomasyonu görevleri. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. ÖSYM Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Bilgisayar işletmeni",
+    "u": "/meslekler/?q=Bilgisayar%20i%C5%9Fletmeni",
+    "x": "İdari, mali ve kariyer meslekleri Kamu kurumlarında bilgisayar ve büro uygulamaları. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. ÖSYM Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Arşiv uzmanı / arşivci",
+    "u": "/meslekler/?q=Ar%C5%9Fiv%20uzman%C4%B1%20%2F%20ar%C5%9Fivci",
+    "x": "İdari, mali ve kariyer meslekleri Kamu arşivlerinde belge yönetimi ve koruma. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Kütüphaneci",
+    "u": "/meslekler/?q=K%C3%BCt%C3%BCphaneci",
+    "x": "İdari, mali ve kariyer meslekleri Kamu ve üniversite kütüphanelerinde bilgi hizmetleri. Üniversiteler akademik kadroları kendi resmî ilanlarında yayımlar. ALES, yabancı dil, lisansüstü eğitim, alan ve özel başvuru şartları kadro ilanı ile ilgili yönetmelikten kontrol edilmelidir. YÖK Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Mütercim-tercüman",
+    "u": "/meslekler/?q=M%C3%BCtercim-terc%C3%BCman",
+    "x": "İdari, mali ve kariyer meslekleri Kamu kurumlarında yazılı ve sözlü çeviri hizmetleri. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "İstatistikçi",
+    "u": "/meslekler/?q=%C4%B0statistik%C3%A7i",
+    "x": "İdari, mali ve kariyer meslekleri Resmî istatistik, veri analizi ve raporlama. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. TÜİK Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Ekonomist",
+    "u": "/meslekler/?q=Ekonomist",
+    "x": "İdari, mali ve kariyer meslekleri Kamu kurumlarında ekonomik analiz ve planlama. Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır. Hazine ve Maliye Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Bilgisayar mühendisi",
+    "u": "/meslekler/?q=Bilgisayar%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Kamu bilişim altyapısı, yazılım ve sistem projeleri. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Yazılım mühendisi",
+    "u": "/meslekler/?q=Yaz%C4%B1l%C4%B1m%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Kamu yazılım sistemleri ve dijital hizmet geliştirme. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Elektrik mühendisi",
+    "u": "/meslekler/?q=Elektrik%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Enerji, tesis ve elektrik altyapısı projeleri. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Enerji ve Tabii Kaynaklar Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Elektrik-elektronik mühendisi",
+    "u": "/meslekler/?q=Elektrik-elektronik%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Elektronik, haberleşme ve kontrol sistemleri. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Ulaştırma ve Altyapı Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Makine mühendisi",
+    "u": "/meslekler/?q=Makine%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Makine, tesis, bakım ve üretim süreçleri. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "İnşaat mühendisi",
+    "u": "/meslekler/?q=%C4%B0n%C5%9Faat%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Kamu altyapı ve yapı projeleri. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Harita mühendisi",
+    "u": "/meslekler/?q=Harita%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Harita, kadastro ve coğrafi veri üretimi. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Jeoloji mühendisi",
+    "u": "/meslekler/?q=Jeoloji%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Jeolojik etüt, zemin ve doğal kaynak çalışmaları. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Enerji ve Tabii Kaynaklar Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Jeofizik mühendisi",
+    "u": "/meslekler/?q=Jeofizik%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Yer bilimleri ve jeofizik araştırmaları. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Enerji ve Tabii Kaynaklar Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Maden mühendisi",
+    "u": "/meslekler/?q=Maden%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Maden işletmeleri, güvenlik ve kaynak yönetimi. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Enerji ve Tabii Kaynaklar Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Çevre mühendisi",
+    "u": "/meslekler/?q=%C3%87evre%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Çevre koruma, atık ve çevresel denetim. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Endüstri mühendisi",
+    "u": "/meslekler/?q=End%C3%BCstri%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Süreç, verimlilik ve operasyon analizi. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Gıda mühendisi",
+    "u": "/meslekler/?q=G%C4%B1da%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Gıda güvenliği, kalite ve denetim hizmetleri. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Tarım ve Orman Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Kimya mühendisi",
+    "u": "/meslekler/?q=Kimya%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Kimyasal süreçler, laboratuvar ve kalite çalışmaları. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Ziraat mühendisi",
+    "u": "/meslekler/?q=Ziraat%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Bitkisel üretim, tarımsal destek ve saha hizmetleri. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Tarım ve Orman Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Orman mühendisi",
+    "u": "/meslekler/?q=Orman%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Orman kaynakları, planlama ve koruma çalışmaları. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Orman Genel Müdürlüğü Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Meteoroloji mühendisi",
+    "u": "/meslekler/?q=Meteoroloji%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Meteorolojik gözlem, tahmin ve analiz hizmetleri. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Tekniker",
+    "u": "/meslekler/?q=Tekniker",
+    "x": "Mühendislik, bilişim ve teknik Ön lisans düzeyinde teknik uygulama ve saha görevleri. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. ÖSYM Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Teknisyen",
+    "u": "/meslekler/?q=Teknisyen",
+    "x": "Mühendislik, bilişim ve teknik Ortaöğretim mesleki alanlarında teknik uygulama ve bakım. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. ÖSYM Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Programcı",
+    "u": "/meslekler/?q=Programc%C4%B1",
+    "x": "Mühendislik, bilişim ve teknik Kamu kurumlarında yazılım geliştirme ve bakım. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Sistem uzmanı",
+    "u": "/meslekler/?q=Sistem%20uzman%C4%B1",
+    "x": "Mühendislik, bilişim ve teknik Kamu bilişim sistemleri, ağ ve altyapı yönetimi. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Siber güvenlik uzmanı",
+    "u": "/meslekler/?q=Siber%20g%C3%BCvenlik%20uzman%C4%B1",
+    "x": "Mühendislik, bilişim ve teknik Kamu bilgi sistemlerinin güvenliği ve olay müdahalesi. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "CBS uzmanı",
+    "u": "/meslekler/?q=CBS%20uzman%C4%B1",
+    "x": "Mühendislik, bilişim ve teknik Coğrafi bilgi sistemleri ve mekânsal veri yönetimi. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Laborant",
+    "u": "/meslekler/?q=Laborant",
+    "x": "Mühendislik, bilişim ve teknik Kamu laboratuvarlarında numune ve analiz süreçleri. Merkezi KPSS yerleştirmesi veya kurum bazlı alım olabilir. Mezuniyet programı, nitelik kodu, mesleki belge, deneyim ve varsa yabancı dil şartı kadroya göre değişir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Veteriner hekim",
+    "u": "/meslekler/?q=Veteriner%20hekim",
+    "x": "Tarım, hayvancılık ve çevre Hayvan sağlığı, gıda güvenliği ve veteriner kamu hizmetleri. İstihdam şekli memur, sözleşmeli personel veya işçi olabilir. İŞKUR işçi ilanlarında kura/sınav ve KPSS uygulaması ilan ve mevzuata göre farklılaşır. Tarım ve Orman Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Veteriner sağlık teknikeri",
+    "u": "/meslekler/?q=Veteriner%20sa%C4%9Fl%C4%B1k%20teknikeri",
+    "x": "Tarım, hayvancılık ve çevre Hayvan sağlığı ve veteriner saha hizmetlerinde teknik görev. İstihdam şekli memur, sözleşmeli personel veya işçi olabilir. İŞKUR işçi ilanlarında kura/sınav ve KPSS uygulaması ilan ve mevzuata göre farklılaşır. Tarım ve Orman Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Ziraat teknikeri",
+    "u": "/meslekler/?q=Ziraat%20teknikeri",
+    "x": "Tarım, hayvancılık ve çevre Tarımsal üretim, kontrol ve saha hizmetlerinde teknik görev. İstihdam şekli memur, sözleşmeli personel veya işçi olabilir. İŞKUR işçi ilanlarında kura/sınav ve KPSS uygulaması ilan ve mevzuata göre farklılaşır. Tarım ve Orman Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Gıda kontrol görevlisi",
+    "u": "/meslekler/?q=G%C4%B1da%20kontrol%20g%C3%B6revlisi",
+    "x": "Tarım, hayvancılık ve çevre Gıda denetimi ve güvenilir gıda süreçleri. İstihdam şekli memur, sözleşmeli personel veya işçi olabilir. İŞKUR işçi ilanlarında kura/sınav ve KPSS uygulaması ilan ve mevzuata göre farklılaşır. Tarım ve Orman Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Su ürünleri mühendisi",
+    "u": "/meslekler/?q=Su%20%C3%BCr%C3%BCnleri%20m%C3%BChendisi",
+    "x": "Tarım, hayvancılık ve çevre Balıkçılık ve su ürünleri kaynaklarının yönetimi. İstihdam şekli memur, sözleşmeli personel veya işçi olabilir. İŞKUR işçi ilanlarında kura/sınav ve KPSS uygulaması ilan ve mevzuata göre farklılaşır. Tarım ve Orman Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Balıkçılık teknolojisi mühendisi",
+    "u": "/meslekler/?q=Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k%20teknolojisi%20m%C3%BChendisi",
+    "x": "Tarım, hayvancılık ve çevre Su ürünleri üretim ve avcılık teknolojileri. İstihdam şekli memur, sözleşmeli personel veya işçi olabilir. İŞKUR işçi ilanlarında kura/sınav ve KPSS uygulaması ilan ve mevzuata göre farklılaşır. Tarım ve Orman Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Çevre koruma teknikeri",
+    "u": "/meslekler/?q=%C3%87evre%20koruma%20teknikeri",
+    "x": "Tarım, hayvancılık ve çevre Çevre izleme, atık ve saha kontrol hizmetleri. İstihdam şekli memur, sözleşmeli personel veya işçi olabilir. İŞKUR işçi ilanlarında kura/sınav ve KPSS uygulaması ilan ve mevzuata göre farklılaşır. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Yaban hayatı uzmanı",
+    "u": "/meslekler/?q=Yaban%20hayat%C4%B1%20uzman%C4%B1",
+    "x": "Tarım, hayvancılık ve çevre Yaban hayatı ve biyolojik çeşitliliğin korunması. İstihdam şekli memur, sözleşmeli personel veya işçi olabilir. İŞKUR işçi ilanlarında kura/sınav ve KPSS uygulaması ilan ve mevzuata göre farklılaşır. Tarım ve Orman Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Biyolog",
+    "u": "/meslekler/?q=Biyolog",
+    "x": "Tarım, hayvancılık ve çevre Kamu laboratuvarı, çevre ve biyolojik araştırma görevleri. İstihdam şekli memur, sözleşmeli personel veya işçi olabilir. İŞKUR işçi ilanlarında kura/sınav ve KPSS uygulaması ilan ve mevzuata göre farklılaşır. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Pilot",
+    "u": "/meslekler/?q=Pilot",
+    "x": "Ulaştırma, denizcilik ve haberleşme Kamu havacılık kuruluşlarında pilotluk görevleri. Kamu işletmesi veya ilgili kurumun personel ilanı esas alınır. Lisans/sertifika, mesleki lisans, sağlık ve güvenlik şartları görev türüne göre ayrıca aranabilir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Hava trafik kontrolörü",
+    "u": "/meslekler/?q=Hava%20trafik%20kontrol%C3%B6r%C3%BC",
+    "x": "Ulaştırma, denizcilik ve haberleşme Hava trafiğinin emniyetli ve düzenli yönetimi. Kamu işletmesi veya ilgili kurumun personel ilanı esas alınır. Lisans/sertifika, mesleki lisans, sağlık ve güvenlik şartları görev türüne göre ayrıca aranabilir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Uçak bakım teknisyeni",
+    "u": "/meslekler/?q=U%C3%A7ak%20bak%C4%B1m%20teknisyeni",
+    "x": "Ulaştırma, denizcilik ve haberleşme Hava araçlarının bakım ve teknik kontrolü. Kamu işletmesi veya ilgili kurumun personel ilanı esas alınır. Lisans/sertifika, mesleki lisans, sağlık ve güvenlik şartları görev türüne göre ayrıca aranabilir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Gemi kaptanı",
+    "u": "/meslekler/?q=Gemi%20kaptan%C4%B1",
+    "x": "Ulaştırma, denizcilik ve haberleşme Kamu deniz araçlarında gemi sevk ve idaresi. Kamu işletmesi veya ilgili kurumun personel ilanı esas alınır. Lisans/sertifika, mesleki lisans, sağlık ve güvenlik şartları görev türüne göre ayrıca aranabilir. Ulaştırma ve Altyapı Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Gemi makine zabiti",
+    "u": "/meslekler/?q=Gemi%20makine%20zabiti",
+    "x": "Ulaştırma, denizcilik ve haberleşme Gemi makine ve teknik sistemlerinin işletilmesi. Kamu işletmesi veya ilgili kurumun personel ilanı esas alınır. Lisans/sertifika, mesleki lisans, sağlık ve güvenlik şartları görev türüne göre ayrıca aranabilir. Ulaştırma ve Altyapı Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Liman personeli",
+    "u": "/meslekler/?q=Liman%20personeli",
+    "x": "Ulaştırma, denizcilik ve haberleşme Liman ve deniz taşımacılığı operasyonları. Kamu işletmesi veya ilgili kurumun personel ilanı esas alınır. Lisans/sertifika, mesleki lisans, sağlık ve güvenlik şartları görev türüne göre ayrıca aranabilir. Ulaştırma ve Altyapı Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Demiryolu trafik kontrolörü",
+    "u": "/meslekler/?q=Demiryolu%20trafik%20kontrol%C3%B6r%C3%BC",
+    "x": "Ulaştırma, denizcilik ve haberleşme Demiryolu trafik akışının yönetimi. Kamu işletmesi veya ilgili kurumun personel ilanı esas alınır. Lisans/sertifika, mesleki lisans, sağlık ve güvenlik şartları görev türüne göre ayrıca aranabilir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Tren teşkil işçisi",
+    "u": "/meslekler/?q=Tren%20te%C5%9Fkil%20i%C5%9F%C3%A7isi",
+    "x": "Ulaştırma, denizcilik ve haberleşme Demiryolu tren teşkil ve saha operasyonları. Kamu işçi ilanları İŞKUR ve ilgili kurum tarafından yayımlanır. Kura, KPSS/EKPSS veya kurum sınavı uygulanması ilan türüne göre değişebilir; başvuru kanalı ve süresi ilanda belirtilir. İŞKUR Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Makinist",
+    "u": "/meslekler/?q=Makinist",
+    "x": "Ulaştırma, denizcilik ve haberleşme Demiryolu araçlarının sevk ve idaresi. Kamu işletmesi veya ilgili kurumun personel ilanı esas alınır. Lisans/sertifika, mesleki lisans, sağlık ve güvenlik şartları görev türüne göre ayrıca aranabilir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Ulaştırma teknikeri",
+    "u": "/meslekler/?q=Ula%C5%9Ft%C4%B1rma%20teknikeri",
+    "x": "Ulaştırma, denizcilik ve haberleşme Ulaştırma altyapısı ve saha teknik hizmetleri. Kamu işletmesi veya ilgili kurumun personel ilanı esas alınır. Lisans/sertifika, mesleki lisans, sağlık ve güvenlik şartları görev türüne göre ayrıca aranabilir. Ulaştırma ve Altyapı Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Posta dağıtım görevlisi",
+    "u": "/meslekler/?q=Posta%20da%C4%9F%C4%B1t%C4%B1m%20g%C3%B6revlisi",
+    "x": "Ulaştırma, denizcilik ve haberleşme Posta ve kargo dağıtım hizmetleri. Kamu işletmesi veya ilgili kurumun personel ilanı esas alınır. Lisans/sertifika, mesleki lisans, sağlık ve güvenlik şartları görev türüne göre ayrıca aranabilir. PTT Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Haberleşme teknikeri",
+    "u": "/meslekler/?q=Haberle%C5%9Fme%20teknikeri",
+    "x": "Ulaştırma, denizcilik ve haberleşme Kamu haberleşme altyapısı ve teknik destek. Kamu işletmesi veya ilgili kurumun personel ilanı esas alınır. Lisans/sertifika, mesleki lisans, sağlık ve güvenlik şartları görev türüne göre ayrıca aranabilir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Lojistik uzmanı",
+    "u": "/meslekler/?q=Lojistik%20uzman%C4%B1",
+    "x": "Ulaştırma, denizcilik ve haberleşme Kamu kurumlarında tedarik, depo ve lojistik planlama. Kamu işletmesi veya ilgili kurumun personel ilanı esas alınır. Lisans/sertifika, mesleki lisans, sağlık ve güvenlik şartları görev türüne göre ayrıca aranabilir. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Arkeolog",
+    "u": "/meslekler/?q=Arkeolog",
+    "x": "Kültür, sanat ve spor Kültür varlıkları, kazı ve araştırma hizmetleri. Kamu kurumlarının kadroları ile üniversite ve sanat/spor kurumlarının özel alımları farklı usullerde yürütülebilir. İlanın başvuru kılavuzu ve özel mevzuatı esas alınır. Kültür ve Turizm Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Sanat tarihçisi",
+    "u": "/meslekler/?q=Sanat%20tarih%C3%A7isi",
+    "x": "Kültür, sanat ve spor Sanat ve kültür varlıklarının araştırılması ve korunması. Kamu kurumlarının kadroları ile üniversite ve sanat/spor kurumlarının özel alımları farklı usullerde yürütülebilir. İlanın başvuru kılavuzu ve özel mevzuatı esas alınır. Kültür ve Turizm Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Müze araştırmacısı",
+    "u": "/meslekler/?q=M%C3%BCze%20ara%C5%9Ft%C4%B1rmac%C4%B1s%C4%B1",
+    "x": "Kültür, sanat ve spor Müze koleksiyonları, envanter ve araştırma hizmetleri. Kamu kurumlarının kadroları ile üniversite ve sanat/spor kurumlarının özel alımları farklı usullerde yürütülebilir. İlanın başvuru kılavuzu ve özel mevzuatı esas alınır. Kültür ve Turizm Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Restoratör",
+    "u": "/meslekler/?q=Restorat%C3%B6r",
+    "x": "Kültür, sanat ve spor Kültür varlıklarının koruma ve onarım çalışmaları. Kamu kurumlarının kadroları ile üniversite ve sanat/spor kurumlarının özel alımları farklı usullerde yürütülebilir. İlanın başvuru kılavuzu ve özel mevzuatı esas alınır. Kültür ve Turizm Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Konservatör",
+    "u": "/meslekler/?q=Konservat%C3%B6r",
+    "x": "Kültür, sanat ve spor Müze ve kültür varlıklarının korunması. Kamu kurumlarının kadroları ile üniversite ve sanat/spor kurumlarının özel alımları farklı usullerde yürütülebilir. İlanın başvuru kılavuzu ve özel mevzuatı esas alınır. Kültür ve Turizm Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Grafiker",
+    "u": "/meslekler/?q=Grafiker",
+    "x": "Kültür, sanat ve spor Kamu kurumlarında görsel iletişim ve tasarım işleri. Kamu kurumlarının kadroları ile üniversite ve sanat/spor kurumlarının özel alımları farklı usullerde yürütülebilir. İlanın başvuru kılavuzu ve özel mevzuatı esas alınır. Kariyer Kapısı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Antrenör",
+    "u": "/meslekler/?q=Antren%C3%B6r",
+    "x": "Kültür, sanat ve spor Kamu spor kurumlarında branş eğitimi ve sporcu gelişimi. Kamu kurumlarının kadroları ile üniversite ve sanat/spor kurumlarının özel alımları farklı usullerde yürütülebilir. İlanın başvuru kılavuzu ve özel mevzuatı esas alınır. Gençlik ve Spor Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Spor uzmanı",
+    "u": "/meslekler/?q=Spor%20uzman%C4%B1",
+    "x": "Kültür, sanat ve spor Spor hizmetleri, organizasyon ve proje çalışmaları. Kamu kurumlarının kadroları ile üniversite ve sanat/spor kurumlarının özel alımları farklı usullerde yürütülebilir. İlanın başvuru kılavuzu ve özel mevzuatı esas alınır. Gençlik ve Spor Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Müzisyen / sanatçı",
+    "u": "/meslekler/?q=M%C3%BCzisyen%20%2F%20sanat%C3%A7%C4%B1",
+    "x": "Kültür, sanat ve spor Kamu sanat kurumlarında sahne ve sanat üretimi. Kamu kurumlarının kadroları ile üniversite ve sanat/spor kurumlarının özel alımları farklı usullerde yürütülebilir. İlanın başvuru kılavuzu ve özel mevzuatı esas alınır. Kültür ve Turizm Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Tiyatro sanatçısı",
+    "u": "/meslekler/?q=Tiyatro%20sanat%C3%A7%C4%B1s%C4%B1",
+    "x": "Kültür, sanat ve spor Devlet tiyatroları ve kamu sahne sanatlarında oyunculuk. Kamu kurumlarının kadroları ile üniversite ve sanat/spor kurumlarının özel alımları farklı usullerde yürütülebilir. İlanın başvuru kılavuzu ve özel mevzuatı esas alınır. Kültür ve Turizm Bakanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Temizlik görevlisi (kamu işçisi)",
+    "u": "/meslekler/?q=Temizlik%20g%C3%B6revlisi%20(kamu%20i%C5%9F%C3%A7isi)",
+    "x": "Kamu işçisi ve destek hizmetleri Kamu kurumlarında temizlik ve destek hizmetleri. Kamu işçi ilanları İŞKUR ve ilgili kurum tarafından yayımlanır. Kura, KPSS/EKPSS veya kurum sınavı uygulanması ilan türüne göre değişebilir; başvuru kanalı ve süresi ilanda belirtilir. İŞKUR Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Sürekli işçi",
+    "u": "/meslekler/?q=S%C3%BCrekli%20i%C5%9F%C3%A7i",
+    "x": "Kamu işçisi ve destek hizmetleri Kamu kurumlarında 4857 sayılı Kanun kapsamındaki işçi kadroları. Kamu işçi ilanları İŞKUR ve ilgili kurum tarafından yayımlanır. Kura, KPSS/EKPSS veya kurum sınavı uygulanması ilan türüne göre değişebilir; başvuru kanalı ve süresi ilanda belirtilir. İŞKUR Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Geçici işçi",
+    "u": "/meslekler/?q=Ge%C3%A7ici%20i%C5%9F%C3%A7i",
+    "x": "Kamu işçisi ve destek hizmetleri Mevsimlik veya süreli kamu işçi istihdamı. Kamu işçi ilanları İŞKUR ve ilgili kurum tarafından yayımlanır. Kura, KPSS/EKPSS veya kurum sınavı uygulanması ilan türüne göre değişebilir; başvuru kanalı ve süresi ilanda belirtilir. İŞKUR Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Bakım-onarım işçisi",
+    "u": "/meslekler/?q=Bak%C4%B1m-onar%C4%B1m%20i%C5%9F%C3%A7isi",
+    "x": "Kamu işçisi ve destek hizmetleri Kamu tesislerinde bakım ve onarım işleri. Kamu işçi ilanları İŞKUR ve ilgili kurum tarafından yayımlanır. Kura, KPSS/EKPSS veya kurum sınavı uygulanması ilan türüne göre değişebilir; başvuru kanalı ve süresi ilanda belirtilir. İŞKUR Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Şoför (kamu işçisi)",
+    "u": "/meslekler/?q=%C5%9Eof%C3%B6r%20(kamu%20i%C5%9F%C3%A7isi)",
+    "x": "Kamu işçisi ve destek hizmetleri Kamu kurumlarında araç kullanımı ve ulaşım desteği. Kamu işçi ilanları İŞKUR ve ilgili kurum tarafından yayımlanır. Kura, KPSS/EKPSS veya kurum sınavı uygulanması ilan türüne göre değişebilir; başvuru kanalı ve süresi ilanda belirtilir. İŞKUR Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "İş makinesi operatörü",
+    "u": "/meslekler/?q=%C4%B0%C5%9F%20makinesi%20operat%C3%B6r%C3%BC",
+    "x": "Kamu işçisi ve destek hizmetleri Kamu altyapı ve saha işlerinde iş makinesi kullanımı. Kamu işçi ilanları İŞKUR ve ilgili kurum tarafından yayımlanır. Kura, KPSS/EKPSS veya kurum sınavı uygulanması ilan türüne göre değişebilir; başvuru kanalı ve süresi ilanda belirtilir. İŞKUR Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Aşçı (kamu işçisi)",
+    "u": "/meslekler/?q=A%C5%9F%C3%A7%C4%B1%20(kamu%20i%C5%9F%C3%A7isi)",
+    "x": "Kamu işçisi ve destek hizmetleri Kamu kurumlarında yemek üretim ve mutfak hizmetleri. Kamu işçi ilanları İŞKUR ve ilgili kurum tarafından yayımlanır. Kura, KPSS/EKPSS veya kurum sınavı uygulanması ilan türüne göre değişebilir; başvuru kanalı ve süresi ilanda belirtilir. İŞKUR Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Kalorifer ateşçisi / ısıtma görevlisi",
+    "u": "/meslekler/?q=Kalorifer%20ate%C5%9F%C3%A7isi%20%2F%20%C4%B1s%C4%B1tma%20g%C3%B6revlisi",
+    "x": "Kamu işçisi ve destek hizmetleri Kamu binalarında ısıtma sistemlerinin işletilmesi. Kamu işçi ilanları İŞKUR ve ilgili kurum tarafından yayımlanır. Kura, KPSS/EKPSS veya kurum sınavı uygulanması ilan türüne göre değişebilir; başvuru kanalı ve süresi ilanda belirtilir. İŞKUR Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Engelli kamu işçisi",
+    "u": "/meslekler/?q=Engelli%20kamu%20i%C5%9F%C3%A7isi",
+    "x": "Kamu işçisi ve destek hizmetleri İŞKUR üzerinden engelli statüsünde açılan kamu işçi ilanları. Kamu işçi ilanları İŞKUR ve ilgili kurum tarafından yayımlanır. Kura, KPSS/EKPSS veya kurum sınavı uygulanması ilan türüne göre değişebilir; başvuru kanalı ve süresi ilanda belirtilir. İŞKUR Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Eski hükümlü kamu işçisi",
+    "u": "/meslekler/?q=Eski%20h%C3%BCk%C3%BCml%C3%BC%20kamu%20i%C5%9F%C3%A7isi",
+    "x": "Kamu işçisi ve destek hizmetleri İŞKUR üzerinden ilgili statüde açılan kamu işçi ilanları. Kamu işçi ilanları İŞKUR ve ilgili kurum tarafından yayımlanır. Kura, KPSS/EKPSS veya kurum sınavı uygulanması ilan türüne göre değişebilir; başvuru kanalı ve süresi ilanda belirtilir. İŞKUR Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "İmam-hatip",
+    "u": "/meslekler/?q=%C4%B0mam-hatip",
+    "x": "Din hizmetleri Camilerde din hizmetlerinin yürütülmesi ve dinî rehberlik görevleri. Diyanet personel alım duyuruları ve ilgili mevzuat esas alınır. Eğitim, KPSS, hafızlık veya diğer özel şartlar kadro ve ilana göre değişebilir. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Müezzin-kayyım",
+    "u": "/meslekler/?q=M%C3%BCezzin-kayy%C4%B1m",
+    "x": "Din hizmetleri Cami hizmetlerinde ezan, kamet ve ilgili din hizmetlerinin yürütülmesi. Diyanet personel alım duyuruları ve ilgili mevzuat esas alınır. Eğitim, KPSS ve varsa hafızlık şartları ilana göre kontrol edilmelidir. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Vaiz",
+    "u": "/meslekler/?q=Vaiz",
+    "x": "Din hizmetleri Dinî rehberlik, irşat ve eğitim faaliyetleri. Diyanet'in ilgili unvan için yayımladığı sınav ve atama duyuruları esas alınır; mezuniyet ve mesleki şartlar ilanla doğrulanmalıdır. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Kur'an kursu öğreticisi",
+    "u": "/meslekler/?q=Kur'an%20kursu%20%C3%B6%C4%9Freticisi",
+    "x": "Din hizmetleri Kur'an kurslarında eğitim ve öğretim hizmetleri. Diyanet'in ilgili unvan için yayımladığı alım ve yeterlilik duyuruları esas alınır; öğrenim ve sertifika koşulları ilana göre değişir. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Din hizmetleri uzmanı",
+    "u": "/meslekler/?q=Din%20hizmetleri%20uzman%C4%B1",
+    "x": "Din hizmetleri Din hizmetleri alanında uzmanlık, araştırma ve kurumsal çalışmalar. Kurumun kariyer meslek veya unvan bazlı ilanı esas alınır; KPSS, sınav, mezuniyet ve deneyim koşulları dönemsel olarak kontrol edilmelidir. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Şehir plancısı",
+    "u": "/meslekler/?q=%C5%9Eehir%20planc%C4%B1s%C4%B1",
+    "x": "Mühendislik, bilişim ve teknik Kentsel gelişme, nazım/uygulama planları ve mekânsal planlama çalışmaları. Merkezi KPSS yerleştirmesi veya kurum ilanı olabilir. Şehir ve bölge planlama mezuniyeti, nitelik kodu ve özel koşullar ilanla doğrulanmalıdır. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Mimar",
+    "u": "/meslekler/?q=Mimar",
+    "x": "Mühendislik, bilişim ve teknik Kamu yapıları, proje, uygulama ve yapı denetimi süreçleri. Merkezi KPSS yerleştirmesi veya kurum ilanı olabilir. Mimarlık mezuniyeti, mesleki yetki ve deneyim koşulları ilana göre değişir. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Peyzaj mimarı",
+    "u": "/meslekler/?q=Peyzaj%20mimar%C4%B1",
+    "x": "Mühendislik, bilişim ve teknik Açık alan, yeşil alan ve peyzaj planlama/uygulama hizmetleri. Merkezi KPSS yerleştirmesi veya kurum ilanı olabilir. Mezuniyet programı ve nitelik kodu ilgili kılavuzdan kontrol edilmelidir. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Enerji sistemleri mühendisi",
+    "u": "/meslekler/?q=Enerji%20sistemleri%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Enerji üretimi, verimlilik, tesis ve enerji sistemleri projeleri. Kurum ilanı veya merkezi KPSS yerleştirmesi olabilir. İstenen mühendislik programı, sertifika ve deneyim şartları ilanla belirlenir. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Petrol ve doğalgaz mühendisi",
+    "u": "/meslekler/?q=Petrol%20ve%20do%C4%9Falgaz%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Petrol ve doğal gaz arama, üretim ve teknik işletme faaliyetleri. İlgili kamu kurumu veya kamu işletmesinin personel ilanı esas alınır. Bölüm, deneyim ve saha şartları ilanla doğrulanmalıdır. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Nükleer enerji mühendisi",
+    "u": "/meslekler/?q=N%C3%BCkleer%20enerji%20m%C3%BChendisi",
+    "x": "Mühendislik, bilişim ve teknik Nükleer enerji, radyasyon güvenliği ve ilgili teknik faaliyetler. İlgili kamu kurumu veya işletmenin uzmanlık ilanı esas alınır. Bölüm, deneyim, yabancı dil ve güvenlik şartları ilana göre değişir. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "İnşaat teknikeri",
+    "u": "/meslekler/?q=%C4%B0n%C5%9Faat%20teknikeri",
+    "x": "Mühendislik, bilişim ve teknik Kamu yapı ve altyapı projelerinde teknik uygulama ve saha takibi. KPSS merkezi yerleştirmesi veya kurum ilanı olabilir. Mezun olunan ön lisans programı ve nitelik kodları kontrol edilmelidir. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Makine teknikeri",
+    "u": "/meslekler/?q=Makine%20teknikeri",
+    "x": "Mühendislik, bilişim ve teknik Kamu tesislerinde makine, bakım ve teknik işletme süreçleri. KPSS merkezi yerleştirmesi veya kurum ilanı olabilir. Mezuniyet programı ve teknik yeterlilik koşulları ilanla doğrulanmalıdır. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Elektrik teknikeri",
+    "u": "/meslekler/?q=Elektrik%20teknikeri",
+    "x": "Mühendislik, bilişim ve teknik Elektrik tesisatı, bakım, işletme ve saha teknik hizmetleri. KPSS merkezi yerleştirmesi veya kurum ilanı olabilir. Mezuniyet programı, belge ve görev şartları ilanla doğrulanmalıdır. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "Bilgisayar teknikeri",
+    "u": "/meslekler/?q=Bilgisayar%20teknikeri",
+    "x": "Mühendislik, bilişim ve teknik Kamu bilişim sistemlerinde teknik destek, donanım ve ağ hizmetleri. KPSS merkezi yerleştirmesi veya kurum ilanı olabilir. Ön lisans programı, sertifika ve deneyim koşulları ilanla değişebilir. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
+  },
+  {
+    "t": "İş sağlığı ve güvenliği uzmanı",
+    "u": "/meslekler/?q=%C4%B0%C5%9F%20sa%C4%9Fl%C4%B1%C4%9F%C4%B1%20ve%20g%C3%BCvenli%C4%9Fi%20uzman%C4%B1",
+    "x": "Mühendislik, bilişim ve teknik Kamu işyerlerinde iş sağlığı ve güvenliği süreçlerinin yürütülmesi. Kamu kurumunun ilanı ve yürürlükteki iş sağlığı ve güvenliği mevzuatı esas alınır. İlgili bölüm ve geçerli uzmanlık belgesi aranabilir. Diyanet İşleri Başkanlığı Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
   }
 ]
