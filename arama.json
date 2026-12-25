@@ -168,5 +168,60 @@
     "t": "Psikolog ve PDR",
     "x": "psikolog pdr rehberlik psikolojik danışman",
     "u": "#kesfet"
+  },
+  {
+    "t": "Jandarma",
+    "x": "jandarma astsubay subay uzman erbaş personel temini",
+    "u": "#kesfet"
+  },
+  {
+    "t": "Türk Silahlı Kuvvetleri",
+    "x": "tsk msü milli savunma üniversitesi subay astsubay uzman erbaş",
+    "u": "#kesfet"
+  },
+  {
+    "t": "Çarşı ve mahalle bekçiliği",
+    "x": "bekçi çarşı mahalle bekçisi emniyet",
+    "u": "#kesfet"
+  },
+  {
+    "t": "Zabıta",
+    "x": "zabıta belediye zabıta memuru",
+    "u": "#kesfet"
+  },
+  {
+    "t": "İtfaiyecilik",
+    "x": "itfaiye eri itfaiyeci belediye",
+    "u": "#kesfet"
+  },
+  {
+    "t": "Sağlık meslekleri",
+    "x": "doktor hekim hemşire ebe sağlık teknikeri",
+    "u": "#kesfet"
+  },
+  {
+    "t": "Öğretmenlik",
+    "x": "öğretmen atama milli eğitim akademi",
+    "u": "#kesfet"
+  },
+  {
+    "t": "Mühendislik ve teknik kadrolar",
+    "x": "mühendis tekniker teknisyen bilişim yazılım",
+    "u": "#kesfet"
+  },
+  {
+    "t": "Memurluk ve büro kadroları",
+    "x": "memur büro personeli vhki bilgisayar işletmeni",
+    "u": "#kesfet"
+  },
+  {
+    "t": "Sahil Güvenlik",
+    "x": "sahil güvenlik subay astsubay uzman erbaş",
+    "u": "#kesfet"
+  },
+  {
+    "t": "Sözleşmeli er ve erbaş",
+    "x": "sözleşmeli er erbaş askerlik",
+    "u": "#kesfet"
   }
 ]
