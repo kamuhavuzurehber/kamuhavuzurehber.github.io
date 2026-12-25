@@ -66,3 +66,20 @@
 @media(max-width:900px){.catalog-featured{grid-template-columns:repeat(2,minmax(0,1fr))}.catalog-families{grid-template-columns:repeat(3,minmax(0,1fr))}.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.catalog-page{padding:22px 15px 55px}.catalog-hero{padding:25px 19px;border-radius:18px}.catalog-featured{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.featured-career{min-height:190px;padding:13px}.catalog-families{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.family-tile{min-height:85px;padding:12px}.family-tile strong{font-size:12px}.catalog-controls{grid-template-columns:1fr;padding:15px}.catalog-controls #catalog-result{grid-column:auto}.catalog-grid{grid-template-columns:1fr}.catalog-live-panel{align-items:flex-start;flex-direction:column}.catalog-live-panel a{width:100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){.catalog-item,.family-tile,.featured-career{animation:none!important;transition:none!important}.catalog-item:hover,.family-tile:hover,.featured-career:hover{transform:none}}
+
+/* Her katalog ve öne çıkan kartta tutarlı, alanla ilişkili görsel */
+.catalog-media{height:116px;margin:-18px -18px 15px;overflow:hidden;position:relative;background:#dbe4e8}
+.catalog-media:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(0deg,rgba(8,24,37,.58),transparent)}
+.catalog-media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.catalog-item:hover .catalog-media img,.featured-career:hover .catalog-media img{transform:scale(1.055)}
+.catalog-item .catalog-family{position:relative;z-index:1}
+.featured-career{padding-top:0}
+.featured-career .catalog-media{height:108px;margin:0 -17px 13px}
+.featured-career .catalog-family{position:relative;z-index:1}
+.family-tile{padding-top:0}
+.family-media{display:block;height:78px;margin:0 -15px 12px;overflow:hidden;background:#dbe4e8}
+.family-media img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .4s}
+.family-tile:hover .family-media img{transform:scale(1.06)}
+.family-tile strong,.family-tile small{position:relative}
+@media(max-width:600px){.catalog-media{height:105px}.featured-career .catalog-media{height:96px}.family-media{height:72px}}
+@media(prefers-reduced-motion:reduce){.catalog-media img,.family-media img{transition:none!important}}
