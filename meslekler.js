@@ -99,7 +99,8 @@ document.addEventListener('DOMContentLoaded',function(){
   };
   var palette=['#173f5d','#315b50','#6a4d2e','#3d5275','#4c465f'];
   var ix=Array.from(title).reduce(function(a,c){return a+c.charCodeAt(0)},0)%palette.length;
-  var icon=icons[kind]||icons.family;
+  var glyphs={academic:'🎓',inspector:'🔎',diplomat:'🌐',people:'👥',office:'🗂️',electric:'⚡',mechanic:'⚙️',mapping:'🗺️',marinebio:'🐟',weather:'🌦️',logistics:'📦',museum:'🏺',restoration:'🛠️',cleaning:'🧹',driver:'🚐',machine:'🚜',chef:'🍳',heating:'♨️',prison:'🔒',security:'🛡️',customs:'🛃',municipal:'🏙️',anesthesia:'🩺',radiology:'🩻',surgery:'🏥',therapy:'🧑‍🦽',nutrition:'🥗',psychology:'🧠',hearing:'👂',speech:'🗣️',career:'✦'};
+  var icon=icons[kind]||('<text x="450" y="235" text-anchor="middle" font-size="150">'+(glyphs[kind]||'✦')+'</text>');
   var safe=title.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]});
   var svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="'+palette[ix]+'"/><stop offset="1" stop-color="#101d29"/></linearGradient></defs><rect width="900" height="360" fill="url(#g)"/><circle cx="450" cy="180" r="142" fill="#fff" opacity=".07"/><g>'+icon+'</g><path d="M45 45h130" stroke="#f4c56a" stroke-width="5" stroke-linecap="round"/><text x="52" y="65" fill="#f5bd61" font-family="Arial,sans-serif" font-size="18" font-weight="700">KAMUHAVUZU REHBER</text><text x="52" y="340" fill="#fff" font-family="Arial,sans-serif" font-size="24" font-weight="700">'+safe+'</text></svg>';
   return {src:'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent(svg),alt:title+' mesleğini diğer unvanlardan ayıran özel kariyer illüstrasyonu'};
