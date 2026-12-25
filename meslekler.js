@@ -22,6 +22,14 @@ document.addEventListener('DOMContentLoaded',function(){
   var t=String(r.title||'').toLocaleLowerCase('tr-TR');
   var rules=[
    [/diş hekimi|diş tabibi/,'🦷'],[/eczacı/,'💊'],[/hemşire/,'🧑‍⚕️'],[/doktor|hekim|tabip/,'🩺'],[/ebe/,'🤱'],[/paramedik|acil tıp|ambulans/,'🚑'],[/veteriner/,'🐑'],[/radyoloji/,'🩻'],[/laboratuvar|biyolog|kimyager/,'🧪'],[/anestezi/,'💉'],[/psikolog|psikolojik danışman|pdr/,'🧠'],[/fizyoterapi/,'🦿'],[/diyetisyen|beslenme/,'🥗'],
+   [/çocuk gelişimcisi/,'🧸'],[/odyolog/,'👂'],[/dil ve konuşma terapisti/,'🗣️'],[/ergoterapist/,'🦾'],[/tıbbi sekreter/,'🗂️'],[/sağlık fizikçisi/,'☢️'],
+   [/doçent/,'📖'],[/profesör/,'🧑‍🏫'],[/üniversite okutmanı|yabancı dil öğretim elemanı/,'🗣️'],
+   [/hâkim|hakim/,'🧑‍⚖️'],[/cumhuriyet savcısı/,'🔨'],[/icra müdür yardımcısı/,'📑'],[/icra müdürü/,'💼'],[/adli tıp/,'🧬'],[/adli destek/,'🤝'],
+   [/uzman yardımcısı/,'🧑‍💼'],[/kontrolör yardımcısı/,'📋'],[/konsolosluk|ihtisas memuru/,'🌍'],[/il planlama uzmanı/,'🗺️'],[/mali hizmetler uzmanı/,'🧮'],[/^memur$/,'🏢'],[/büro personeli/,'🗃️'],[/arşivci|arşiv uzmanı/,'📜'],[/kütüphaneci/,'📚'],[/mütercim|tercüman/,'🗣️'],[/ekonomist/,'📈'],
+   [/programcı/,'🧑‍💻'],[/sistem uzmanı/,'🖧'],[/cbs uzmanı/,'🗺️'],[/laborant/,'🔬'],[/iş sağlığı ve güvenliği/,'🦺'],
+   [/gıda kontrol görevlisi/,'🥬'],[/yaban hayatı uzmanı/,'🦌'],[/liman personeli/,'⚓'],
+   [/arkeolog/,'🏺'],[/restoratör/,'🖼️'],[/konservatör/,'🧤'],[/grafiker/,'🖌️'],
+   [/sürekli işçi/,'🛠️'],[/geçici işçi/,'🧰'],[/engelli kamu işçisi/,'♿'],[/eski hükümlü kamu işçisi/,'🔧'],
    [/jandarma uzman erbaş|uzman jandarma/,'🥾'],[/jandarma astsubay/,'🎖️'],[/jandarma subay/,'⭐'],[/sahil güvenlik uzman erbaş/,'🛟'],[/sahil güvenlik astsubay/,'⚓'],[/sahil güvenlik subay/,'🚤'],[/muvazzaf astsubay/,'🏅'],[/muvazzaf subay/,'🎖️'],[/msü|askerî öğrenci/,'🎓'],[/komiser yardımcısı/,'🎖️'],[/polis memuru/,'🚓'],[/bekçi/,'🔦'],[/sözleşmeli er/,'🪖'],[/uzman erbaş/,'🥾'],[/astsubay/,'🎖️'],[/subay/,'⭐'],[/jandarma/,'🛡️'],[/sahil güvenlik/,'🛟'],[/polis/,'🚓'],[/infaz ve koruma|ceza infaz/,'🔐'],[/zabıt kâtibi/,'📝'],[/mübaşir/,'⚖️'],[/özel güvenlik|koruma ve güvenlik/,'🦺'],[/gümrük/,'🛃'],[/asker/,'🪖'],
    [/itfaiye/,'🚒'],[/afad|arama kurtarma|sivil savunma/,'🧯'],[/zabıta/,'🏙️'],[/orman muhafaza|orman/,'🌲'],
    [/öğretmen|öğreticisi/,'📚'],[/akademisyen|araştırma görevlisi|öğretim görevlisi/,'🎓'],[/kaymakam|mülki idare/,'🏛️'],[/avukat|hukuk müşaviri|hukuk/,'⚖️'],[/şehir plancısı|harita|kadastro/,'📐'],[/mimar/,'🏗️'],[/peyzaj/,'🌳'],
