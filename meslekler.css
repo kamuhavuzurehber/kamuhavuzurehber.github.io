@@ -83,3 +83,10 @@
 .family-tile strong,.family-tile small{position:relative}
 @media(max-width:600px){.catalog-media{height:105px}.featured-career .catalog-media{height:96px}.family-media{height:72px}}
 @media(prefers-reduced-motion:reduce){.catalog-media img,.family-media img{transition:none!important}}
+
+/* Role-specific imagery: prevent all cards in a family from looking identical */
+.catalog-media{height:132px}
+.catalog-media img{object-position:center 38%}
+.catalog-item:nth-child(7n+2) .catalog-media img{object-position:center 30%}
+.featured-career .catalog-media{height:120px}
+@media(max-width:600px){.catalog-media{height:118px}.featured-career .catalog-media{height:105px}}
