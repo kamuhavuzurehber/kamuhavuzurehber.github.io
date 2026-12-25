@@ -1,0 +1,346 @@
+[
+  {
+    "title": "Jandarma",
+    "summary": "Jandarma; iç güvenlik, asayiş, trafik, kırsal alan güvenliği ve sınır görevleri gibi farklı alanlarda görev yapar.",
+    "entry": "Subay, astsubay ve uzman erbaş alımları farklı statülerdir. Başvuru yöntemi, eğitim düzeyi ve seçim aşamaları her temin ilanında ayrı açıklanır.",
+    "prepare": "Hedeflediğin statüyü belirle; öğrenim/bölüm, yaş, sağlık, fiziki yeterlilik ve sınav şartlarını yalnızca ilgili yılın kılavuzundan kontrol et.",
+    "sourceName": "Jandarma Genel Komutanlığı",
+    "sourceUrl": "https://www.jandarma.gov.tr/"
+  },
+  {
+    "title": "Çarşı ve mahalle bekçiliği",
+    "summary": "Bekçiler, genel kolluğa yardımcı olarak mahalle ve çarşı çevresinde kamu düzeni ve güvenliğine katkı sağlar.",
+    "entry": "Alım açıldığında başvuru ve değerlendirme koşulları resmî duyuruda yayımlanır. Polis Akademisi ve ilgili resmî kurum duyuruları takip edilmelidir.",
+    "prepare": "İlanın yaş, öğrenim, ikamet, askerlik, sağlık ve fiziki şartlarını tek tek kontrol et; eski dönem şartlarını yeni alıma taşıma.",
+    "sourceName": "Polis Akademisi",
+    "sourceUrl": "https://www.pa.edu.tr/"
+  },
+  {
+    "title": "Zabıta",
+    "summary": "Zabıta personeli belediye sınırları içinde belediye düzeni, ruhsat, denetim ve ilgili mevzuat kapsamındaki görevleri yürütür.",
+    "entry": "Belediyeler ihtiyaçlarına göre zabıta memuru ilanı yayımlar. Başvuru yöntemi, KPSS puan türü, unvan ve özel koşullar ilana göre değişir.",
+    "prepare": "İlanı yayımlayan belediyenin duyurusunu; diploma/program, KPSS, yaş, boy-kilo ve uygulamalı/ sözlü sınav koşullarıyla birlikte incele.",
+    "sourceName": "Belediye ilanları ve Resmî Gazete",
+    "sourceUrl": "https://www.resmigazete.gov.tr/"
+  },
+  {
+    "title": "İtfaiyecilik",
+    "summary": "İtfaiye eri; yangın, kurtarma, afet ve acil müdahale çalışmalarında görev alır. Fiziksel yeterlilik ve ekip çalışması önemlidir.",
+    "entry": "İtfaiye eri alımları belediyelerce ilan edilir. Mezuniyet alanı, sürücü belgesi, KPSS ve uygulamalı sınav şartları belediyenin ilanına bağlıdır.",
+    "prepare": "Kondisyon hazırlığını güvenli ve kademeli yap; başvuru öncesi sağlık, boy-kilo, sürücü belgesi ve uygulamalı sınav maddelerini kontrol et.",
+    "sourceName": "Belediye ilanları ve Resmî Gazete",
+    "sourceUrl": "https://www.resmigazete.gov.tr/"
+  },
+  {
+    "title": "Sağlık meslekleri",
+    "summary": "Hekim, hemşire, ebe, sağlık teknikeri ve diğer sağlık unvanları kamu sağlık hizmetlerinde farklı görev ve yetkilere sahiptir.",
+    "entry": "Kamu alımları merkezi yerleştirme, Sağlık Bakanlığı duyurusu veya kurum bazlı ilanla yapılabilir. Her unvanın mezuniyet ve nitelik kodu farklıdır.",
+    "prepare": "Diplomanın unvanla eşleşmesini, tescil/ruhsat koşullarını, KPSS puan türünü ve tercih kılavuzundaki nitelik kodlarını doğrula.",
+    "sourceName": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+    "sourceUrl": "https://yhgm.saglik.gov.tr/"
+  },
+  {
+    "title": "Öğretmenlik",
+    "summary": "Öğretmenlikte alan bilgisi, öğretmen yetiştirme, Millî Eğitim Akademisi ve atama süreçleri ilgili mevzuat ve dönem duyurularıyla yürütülür.",
+    "entry": "Atama ve Akademi kabul süreçleri güncel MEB düzenlemelerine ve ilanlarına bağlıdır. Alan, mezuniyet, sınav ve kontenjan koşulları dönemsel olarak değişebilir.",
+    "prepare": "Branşına ait güncel MEB duyurusunu, sınav/puan şartlarını, Akademi veya atama takvimini ve mezuniyet uygunluğunu birlikte kontrol et.",
+    "sourceName": "Millî Eğitim Bakanlığı Personel Genel Müdürlüğü",
+    "sourceUrl": "https://personel.meb.gov.tr/"
+  },
+  {
+    "title": "Adalet personeli",
+    "summary": "Adalet personeli; mahkemeler ve adli birimlerde yazı işleri, infaz, güvenlik, destek ve idari hizmetleri yürütür.",
+    "entry": "Zabıt kâtibi, infaz ve koruma memuru, mübaşir ve diğer unvanlar için Adalet Bakanlığı veya ilgili kurumlar ayrı ilan yayımlar.",
+    "prepare": "Unvanın öğrenim şartını, KPSS puanını, klavye/uygulama sınavını, boy-kilo/sağlık ve sözlü sınav koşullarını kendi ilanından kontrol et.",
+    "sourceName": "Adalet Bakanlığı Personel Genel Müdürlüğü",
+    "sourceUrl": "https://pgm.adalet.gov.tr/"
+  },
+  {
+    "title": "Mühendislik ve teknik kadrolar",
+    "summary": "Kamu kurumlarında mühendis, tekniker, teknisyen ve bilişim personeli; proje, bakım, denetim, altyapı ve dijital hizmetlerde çalışır.",
+    "entry": "Alımlar merkezi yerleştirme veya kurum ilanıyla yapılabilir. Diploma programı, mesleki yetki, deneyim ve sertifika şartları unvana göre farklıdır.",
+    "prepare": "Diploma bölüm kodunu ve nitelik kodlarını kontrol et; deneyim, sertifika, yabancı dil ve mesleki belge şartlarını ilan metniyle karşılaştır.",
+    "sourceName": "Kariyer Kapısı ve ÖSYM",
+    "sourceUrl": "https://kariyerkapisi.gov.tr/"
+  },
+  {
+    "title": "Memurluk ve büro kadroları",
+    "summary": "Memur, büro personeli, VHKİ ve bilgisayar işletmeni gibi unvanlar kurumların yazışma, veri, arşiv ve idari işlerini yürütür.",
+    "entry": "Merkezi KPSS yerleştirmesi veya kurum bazlı personel ilanı görülebilir. Unvan ve kurumun aradığı nitelik kodları esas alınır.",
+    "prepare": "Öğrenim düzeyini, KPSS puan türünü, sertifika/klavye şartlarını ve tercih kılavuzundaki tüm nitelik kodlarını kontrol et.",
+    "sourceName": "ÖSYM ve Kariyer Kapısı",
+    "sourceUrl": "https://www.osym.gov.tr/"
+  },
+  {
+    "title": "Sahil Güvenlik",
+    "summary": "Sahil Güvenlik personeli denizlerde güvenlik, arama-kurtarma, kaçakçılıkla mücadele ve deniz yetki alanlarının korunması görevlerinde çalışır.",
+    "entry": "Subay, astsubay ve uzman erbaş statülerinin temin yolları ayrıdır. Başvuru koşulları ilgili dönem duyurusunda açıklanır.",
+    "prepare": "Statüye göre eğitim, bölüm, yaş, sağlık, fiziki yeterlilik ve deniz hizmetine ilişkin şartları güncel kılavuzdan doğrula.",
+    "sourceName": "Sahil Güvenlik Komutanlığı",
+    "sourceUrl": "https://www.sg.gov.tr/"
+  },
+  {
+    "title": "Sözleşmeli er / erbaş",
+    "summary": "Sözleşmeli er/erbaş, Türk Silahlı Kuvvetlerinde belirli süreli sözleşme esasına göre görev yapan askerî personel statüsüdür.",
+    "entry": "Temin süreci MSB Personel Temin duyuruları üzerinden yürütülür. Öğrenim, yaş, askerlik, sağlık ve seçim koşulları dönemsel kılavuzda belirlenir.",
+    "prepare": "Uzman erbaş statüsüyle karıştırma; sözleşme süresi, özlük hakları, sağlık ve fiziki yeterlilik maddelerini ilgili ilan üzerinden oku.",
+    "sourceName": "MSB Personel Temin",
+    "sourceUrl": "https://personeltemin.msb.gov.tr/"
+  },
+  {
+    "title": "Orman ve doğa koruma",
+    "summary": "Orman muhafaza memuru ve ilgili saha personeli; ormanların korunması, denetim, yangın önleme ve saha çalışmalarında görev alabilir.",
+    "entry": "Orman Genel Müdürlüğü ve ilgili kurumlar unvana göre personel ilanı yayımlar. Eğitim alanı ve saha koşulları değişebilir.",
+    "prepare": "İlanın istediği bölüm, KPSS, sürücü belgesi, saha/seyahat koşulları ve fiziksel şartları kontrol et.",
+    "sourceName": "Orman Genel Müdürlüğü",
+    "sourceUrl": "https://www.ogm.gov.tr/"
+  },
+  {
+    "title": "Gümrük personeli",
+    "summary": "Gümrük muhafaza ve gümrük idaresi personeli; sınır kapıları, gümrük işlemleri, denetim ve kaçakçılıkla mücadele alanlarında görev yapar.",
+    "entry": "Ticaret Bakanlığı farklı unvanlar için dönemsel alım yapabilir. KPSS, eğitim, yabancı dil ve fiziki şartlar unvana göre değişir.",
+    "prepare": "Başvuracağın unvanı netleştir; bölüm, puan, yaş, yabancı dil, sağlık ve fiziki yeterlilik koşullarını ilan metninden doğrula.",
+    "sourceName": "Ticaret Bakanlığı Personel",
+    "sourceUrl": "https://personel.ticaret.gov.tr/"
+  },
+  {
+    "title": "Akademik kariyer",
+    "summary": "Araştırma görevlisi, öğretim görevlisi ve öğretim üyesi kadroları üniversitelerde eğitim, araştırma ve bilimsel üretim faaliyetlerini yürütür.",
+    "entry": "Üniversiteler akademik kadro ilanlarını kendi duyurularında ve ilgili resmî kanallarda yayımlar. ALES, yabancı dil, mezuniyet ve özel koşullar kadroya göre değişir.",
+    "prepare": "İlanın anabilim dalı, mezuniyet, ALES ve yabancı dil şartlarını; başvuru evrakı ve son tarihiyle birlikte kontrol et.",
+    "sourceName": "Yükseköğretim Kurulu",
+    "sourceUrl": "https://www.yok.gov.tr/"
+  },
+  {
+    "title": "Acil sağlık hizmetleri",
+    "summary": "Paramedik, acil tıp teknisyeni ve diğer acil sağlık personeli; ambulans ve acil sağlık hizmetlerinde görev alır.",
+    "entry": "Kadroya göre Sağlık Bakanlığı alımı, merkezi yerleştirme veya kurum ilanı olabilir. Mezuniyet ve mesleki yetki şartları unvana bağlıdır.",
+    "prepare": "Diploma programının kadroyla uyumunu, mesleki belge/tescil, KPSS puan türü ve görev şartlarını kontrol et.",
+    "sourceName": "Sağlık Bakanlığı",
+    "sourceUrl": "https://yhgm.saglik.gov.tr/"
+  },
+  {
+    "title": "Sosyal hizmetler",
+    "summary": "Sosyal çalışmacı, psikolog ve çocuk gelişimci gibi meslekler; sosyal destek, koruma, danışmanlık ve saha hizmetlerinde görev alır.",
+    "entry": "Aile ve Sosyal Hizmetler Bakanlığı ile diğer kamu kurumları farklı unvanlarda alım yapabilir. Mezuniyet ve görev alanı belirleyicidir.",
+    "prepare": "İstenen bölümün tam adını, KPSS puan türünü, saha/seyahat koşullarını ve varsa mesleki belge şartlarını ilanla karşılaştır.",
+    "sourceName": "Aile ve Sosyal Hizmetler Bakanlığı",
+    "sourceUrl": "https://www.aile.gov.tr/"
+  },
+  {
+    "title": "Tarım ve veterinerlik",
+    "summary": "Veteriner hekim, ziraat mühendisi ve tarım personeli; hayvan sağlığı, bitkisel üretim, gıda güvenliği ve saha hizmetlerinde çalışır.",
+    "entry": "Tarım ve Orman Bakanlığı, bağlı kuruluşlar ve diğer kamu kurumları farklı unvanlarda alım yapabilir.",
+    "prepare": "Bölüm ve uzmanlık alanı, mesleki yetki, KPSS, sürücü belgesi ve saha görevi şartlarını ilandan doğrula.",
+    "sourceName": "Tarım ve Orman Bakanlığı",
+    "sourceUrl": "https://www.tarimorman.gov.tr/"
+  },
+  {
+    "title": "Kariyer meslekleri",
+    "summary": "Uzman yardımcılığı, müfettiş yardımcılığı, denetmenlik ve kontrolörlük gibi kariyer meslekleri kurumların uzmanlaşmış denetim ve politika görevlerini kapsar.",
+    "entry": "Kurumlar yazılı ve/veya sözlü giriş sınavı açabilir. Mezuniyet alanı, KPSS/ALES, yabancı dil ve yaş koşulları her ilana özgüdür.",
+    "prepare": "İlanın kabul ettiği bölüm listesini, sınav konularını, puan türünü, yabancı dil ve yaş koşullarını ayrı ayrı incele.",
+    "sourceName": "Kariyer Kapısı",
+    "sourceUrl": "https://kariyerkapisi.gov.tr/"
+  },
+  {
+    "title": "İnfaz ve koruma memurluğu",
+    "summary": "İnfaz ve koruma memurları ceza infaz kurumlarında güvenlik, düzen, gözetim ve iyileştirme süreçlerinde görev yapar.",
+    "entry": "Alımlar Adalet Bakanlığı ve ilgili kurum duyurularıyla yapılır. Öğrenim, KPSS, yaş, sağlık, boy-kilo ve diğer koşullar ilana bağlıdır.",
+    "prepare": "Güncel ilanı esas al; boy-kilo ve sağlık şartları ile sözlü/uygulamalı aşamaları eski ilanlardan kopyalama.",
+    "sourceName": "Adalet Bakanlığı Personel Genel Müdürlüğü",
+    "sourceUrl": "https://pgm.adalet.gov.tr/"
+  },
+  {
+    "title": "Zabıt kâtipliği",
+    "summary": "Zabıt kâtibi, adli ve idari yargı birimlerinde duruşma ve yazı işleri kayıtlarının tutulması, belge ve dosya işlemlerinin yürütülmesinde görev alır.",
+    "entry": "Adalet Bakanlığı ilanlarında klavye uygulama sınavı ve sözlü sınav bulunabilir. Klavye yöntemi ve barajlar ilan/kılavuzda belirtilir.",
+    "prepare": "Klavye sınavı metni, süre, kelime/doğruluk ölçütü, KPSS ve mezuniyet şartlarını ilgili dönem duyurusundan öğren.",
+    "sourceName": "Adalet Bakanlığı Personel Genel Müdürlüğü",
+    "sourceUrl": "https://pgm.adalet.gov.tr/"
+  },
+  {
+    "title": "Mübaşirlik",
+    "summary": "Mübaşirler adliyelerde duruşma düzeni, tarafların yönlendirilmesi ve mahkeme işleyişine yardımcı görevleri yerine getirir.",
+    "entry": "Mübaşir alımları ilgili adalet personeli ilanlarında yer alabilir. Öğrenim, KPSS ve diğer koşullar dönem ilanında belirtilir.",
+    "prepare": "Başvuru unvanını ve adliye/komisyon tercihini, puan türünü, başvuru evrakını ve sınav aşamalarını kontrol et.",
+    "sourceName": "Adalet Bakanlığı Personel Genel Müdürlüğü",
+    "sourceUrl": "https://pgm.adalet.gov.tr/"
+  },
+  {
+    "title": "Koruma ve güvenlik görevlisi",
+    "summary": "Kamu kurumlarındaki koruma ve güvenlik personeli; bina, tesis, kampüs ve hizmet alanlarının güvenliğini sağlar.",
+    "entry": "Kamu ilanlarında silahlı/silahsız özel güvenlik kimlik kartı, öğrenim, KPSS ve vardiya şartları aranabilir; her ilan farklıdır.",
+    "prepare": "Güvenlik kimlik kartının türü/geçerliliği, boy-kilo veya vardiya şartı varsa bunları ve KPSS koşulunu ilandan doğrula.",
+    "sourceName": "Emniyet Genel Müdürlüğü",
+    "sourceUrl": "https://www.egm.gov.tr/"
+  },
+  {
+    "title": "Gemi adamı ve denizcilik",
+    "summary": "Kamu denizcilik kuruluşlarında gemi adamı, güverte ve makine personeli gibi denizcilik görevleri bulunabilir.",
+    "entry": "İşe alım yapan kurum ve pozisyona göre deniz hizmeti, yeterlik belgesi, sağlık raporu ve tecrübe şartları belirlenir.",
+    "prepare": "İstenen gemiadamı yeterlik belgesinin sınıfını, sağlık şartlarını, deniz hizmeti ve vardiya koşullarını ilanla karşılaştır.",
+    "sourceName": "Ulaştırma ve Altyapı Bakanlığı",
+    "sourceUrl": "https://www.uab.gov.tr/"
+  },
+  {
+    "title": "Pilot ve hava trafik kontrolörü",
+    "summary": "Pilot ve hava trafik kontrolörü; uçuş operasyonu ve hava trafik emniyetinin sağlanmasında uzmanlık gerektiren görevler üstlenir.",
+    "entry": "Kamu havacılık kuruluşlarının alımları özel eğitim, lisans, sağlık, yabancı dil ve seçim testleri içerebilir.",
+    "prepare": "Lisans/sertifika, uçuş veya mesleki deneyim, sağlık sınıfı, İngilizce ve özel sınav şartlarını ilan üzerinden doğrula.",
+    "sourceName": "Devlet Hava Meydanları İşletmesi",
+    "sourceUrl": "https://www.dhmi.gov.tr/"
+  },
+  {
+    "title": "Ulaştırma ve lojistik personeli",
+    "summary": "Demiryolu, ulaştırma ve lojistik kadroları; tren işletmeciliği, bakım, trafik, planlama ve operasyon alanlarını kapsar.",
+    "entry": "TCDD, bağlı kuruluşlar ve diğer kamu kurumları farklı meslek unvanları için ilan açabilir. Bazı görevlerde özel sağlık ve yeterlik şartları bulunur.",
+    "prepare": "Unvanın görev tanımını, diploma/sertifika, vardiya, sağlık, sürücü belgesi ve KPSS koşullarını kontrol et.",
+    "sourceName": "Türkiye Cumhuriyeti Devlet Demiryolları",
+    "sourceUrl": "https://www.tcdd.gov.tr/"
+  },
+  {
+    "title": "Meteoroloji uzmanlığı",
+    "summary": "Meteoroloji alanındaki mühendis, gözlemci ve teknik personel; hava olaylarının ölçümü, tahmini ve verilerin değerlendirilmesinde çalışır.",
+    "entry": "Alım unvan ve eğitim alanına göre merkezi yerleştirme veya kurum ilanıyla yapılabilir.",
+    "prepare": "İstenen meteoroloji/fen alanı bölümünü, KPSS puan türünü, görev yeri ve vardiya koşullarını ilan metninden doğrula.",
+    "sourceName": "Meteoroloji Genel Müdürlüğü",
+    "sourceUrl": "https://www.mgm.gov.tr/"
+  },
+  {
+    "title": "Harita ve kadastro",
+    "summary": "Harita ve kadastro personeli; arazi ölçümü, kadastro, coğrafi bilgi, harita üretimi ve taşınmaz işlemlerinde görev alır.",
+    "entry": "Kamu kurumlarında tekniker, mühendis ve teknik personel unvanlarıyla alım olabilir. Mezuniyet programı ve nitelik kodları önemlidir.",
+    "prepare": "Harita/kadastro programının tam adını, mezuniyet düzeyini, KPSS ve varsa arazi/saha görev koşullarını kontrol et.",
+    "sourceName": "Tapu ve Kadastro Genel Müdürlüğü",
+    "sourceUrl": "https://www.tkgm.gov.tr/"
+  },
+  {
+    "title": "İstatistik ve veri uzmanlığı",
+    "summary": "İstatistikçi ve veri uzmanları; veri toplama, analiz, raporlama, araştırma tasarımı ve karar destek çalışmalarında görev yapar.",
+    "entry": "Kamu kurumları istatistik, matematik, ekonometri veya bilişim alanlarında farklı unvanlar açabilir; bölüm listesi ilana bağlıdır.",
+    "prepare": "İstenen bölüm, istatistik yazılımı/teknik beceri, yabancı dil ve KPSS veya kurum sınavı koşullarını doğrula.",
+    "sourceName": "Türkiye İstatistik Kurumu",
+    "sourceUrl": "https://www.tuik.gov.tr/"
+  },
+  {
+    "title": "Maliye ve gelir uzmanlığı",
+    "summary": "Gelir, mali hizmetler ve vergi alanındaki personel; kamu gelirleri, bütçe, muhasebe, denetim ve mükellef işlemlerinde çalışır.",
+    "entry": "Kurumlar uzman yardımcılığı, gelir uzmanlığı ve mali hizmetler kadroları için ayrı alım süreçleri yürütür.",
+    "prepare": "Sınav türü, bölüm, KPSS puan türü, yabancı dil ve görevde yükselme/uzmanlık yolunu ilgili kurum ilanından kontrol et.",
+    "sourceName": "Gelir İdaresi Başkanlığı",
+    "sourceUrl": "https://www.gib.gov.tr/"
+  },
+  {
+    "title": "Sosyal güvenlik uzmanlığı",
+    "summary": "SGK bünyesindeki uzmanlık ve denetim görevleri; sigortalılık, prim, emeklilik, işveren ve sosyal güvenlik uygulamalarını kapsar.",
+    "entry": "Kurumun farklı unvanları için merkezi yerleştirme veya özel giriş sınavı ilanı yayımlanabilir.",
+    "prepare": "Unvanın uzman yardımcılığı mı, denetmenlik mi olduğunu ayır; bölüm, puan, yabancı dil ve sınav koşullarını kontrol et.",
+    "sourceName": "Sosyal Güvenlik Kurumu",
+    "sourceUrl": "https://www.sgk.gov.tr/"
+  },
+  {
+    "title": "Dışişleri ve diplomasi",
+    "summary": "Dışişleri meslek memurları ve konsolosluk/uzmanlık personeli; dış politika, temsil, konsolosluk ve uluslararası ilişkiler görevlerinde çalışır.",
+    "entry": "Meslek memurluğu ve diğer kariyer yolları ayrı sınav ve başvuru şartlarına sahiptir. Yabancı dil ve yazılı/sözlü sınavlar önemlidir.",
+    "prepare": "İlanın kabul ettiği bölümleri, yabancı dil düzeyini, yaş ve sınav aşamalarını Dışişleri Bakanlığı duyurusundan doğrula.",
+    "sourceName": "Dışişleri Bakanlığı",
+    "sourceUrl": "https://www.mfa.gov.tr/"
+  },
+  {
+    "title": "Hukuk müşavirliği",
+    "summary": "Kamu avukatları ve hukuk müşavirleri; kurumların dava, sözleşme, mevzuat ve hukuki görüş süreçlerini yürütür.",
+    "entry": "Kurumlar avukat veya hukuk müşaviri kadrosu açabilir. Hukuk diploması, avukatlık ruhsatı, KPSS veya kurum sınavı şartları ilana bağlıdır.",
+    "prepare": "Ruhsat, mezuniyet, KPSS puan türü, deneyim ve görev kapsamını ilan metninden doğrula.",
+    "sourceName": "Kariyer Kapısı",
+    "sourceUrl": "https://kariyerkapisi.gov.tr/"
+  },
+  {
+    "title": "Din hizmetleri",
+    "summary": "Diyanet bünyesindeki imam-hatip, müezzin-kayyım, vaiz ve diğer din hizmetleri unvanları farklı eğitim ve yeterlik şartlarına sahiptir.",
+    "entry": "Diyanet alımları unvan bazlı duyurularla yapılır; KPSS, DHBT, hafızlık ve mezuniyet şartları ilana göre değişebilir.",
+    "prepare": "Başvuracağın unvanın mezuniyetini, DHBT/puan türünü, hafızlık veya yeterlik belgesi koşulunu duyurudan kontrol et.",
+    "sourceName": "Diyanet İşleri Başkanlığı",
+    "sourceUrl": "https://insankaynaklari.diyanet.gov.tr/"
+  },
+  {
+    "title": "Kültür ve sanat personeli",
+    "summary": "Müzecilik, kütüphanecilik, arkeoloji, sanat tarihi ve kültür alanındaki kamu görevleri koleksiyon, koruma, araştırma ve ziyaretçi hizmetlerini kapsar.",
+    "entry": "Kültür ve Turizm Bakanlığı, bağlı kurumlar ve üniversiteler farklı unvanlarda alım yapabilir.",
+    "prepare": "İstenen bölüm, uzmanlık/sertifika, yabancı dil, KPSS ve saha/seyahat şartlarını kurum ilanıyla karşılaştır.",
+    "sourceName": "Kültür ve Turizm Bakanlığı",
+    "sourceUrl": "https://www.ktb.gov.tr/"
+  },
+  {
+    "title": "Spor uzmanlığı ve antrenörlük",
+    "summary": "Spor uzmanı ve antrenörler; kamu spor tesisleri, gençlik hizmetleri, spor programları ve antrenman süreçlerinde görev alabilir.",
+    "entry": "Gençlik ve Spor Bakanlığı ile bağlı kurumların alımlarında bölüm, antrenörlük belgesi, branş ve KPSS şartları ilana göre belirlenir.",
+    "prepare": "Branş ve kademe belgesini, mezuniyet, KPSS, spor özgeçmişi ve görev yeri koşullarını duyurudan doğrula.",
+    "sourceName": "Gençlik ve Spor Bakanlığı",
+    "sourceUrl": "https://www.gsb.gov.tr/"
+  },
+  {
+    "title": "Çevre ve şehircilik",
+    "summary": "Çevre mühendisi, şehir plancısı ve ilgili teknik personel; çevre koruma, imar, planlama, yapı ve kentsel hizmetlerde çalışır.",
+    "entry": "Merkezi yerleştirme veya kurum alımlarıyla farklı teknik unvanlar açılabilir. Bölüm ve mesleki yetki şartları önemlidir.",
+    "prepare": "Diploma programı, nitelik kodu, mesleki yetki/oda kaydı ve saha görev şartlarını ilanla kontrol et.",
+    "sourceName": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+    "sourceUrl": "https://csb.gov.tr/"
+  },
+  {
+    "title": "Enerji ve maden personeli",
+    "summary": "Enerji ve maden alanındaki kamu kadroları; kaynak yönetimi, arama, ruhsat, denetim, üretim ve teknik işletme süreçlerinde görev alır.",
+    "entry": "Bakanlık, bağlı kuruluşlar ve kamu işletmeleri mühendislik/teknik unvanlarda alım yapabilir.",
+    "prepare": "İstenen mühendislik dalını, saha/yer altı koşullarını, iş güvenliği belgelerini, KPSS veya kurum sınavını doğrula.",
+    "sourceName": "Enerji ve Tabii Kaynaklar Bakanlığı",
+    "sourceUrl": "https://www.enerji.gov.tr/"
+  },
+  {
+    "title": "Posta ve haberleşme",
+    "summary": "Posta dağıtımı, lojistik, gişe, teknik haberleşme ve bilişim görevleri kamu kurumları ve kamu işletmelerinde farklı unvanlarla bulunabilir.",
+    "entry": "PTT ve ilgili kurumlar kendi personel alım duyurularını yayımlar; tüm pozisyonlar merkezi KPSS ile alınmayabilir.",
+    "prepare": "İşverenin statüsünü, çalışma koşullarını, öğrenim, sürücü belgesi ve sınav şartlarını doğrudan kurum duyurusundan kontrol et.",
+    "sourceName": "PTT",
+    "sourceUrl": "https://www.ptt.gov.tr/"
+  },
+  {
+    "title": "Tarım işçisi ve teknisyeni",
+    "summary": "Tarım teknisyeni ve saha personeli; üretim, bakım, laboratuvar, arazi ve tarımsal işletme faaliyetlerinde görev yapabilir.",
+    "entry": "Tarım kurumları ve kamu işletmeleri işçi veya memur statüsünde farklı alımlar yapabilir. Başvuru kanalı statüye göre değişir.",
+    "prepare": "İlanın işçi/memur statüsünü, meslek kodunu, eğitim, deneyim, sürücü belgesi ve İŞKUR başvuru koşullarını incele.",
+    "sourceName": "İŞKUR",
+    "sourceUrl": "https://www.iskur.gov.tr/"
+  },
+  {
+    "title": "Laboratuvar ve biyolog",
+    "summary": "Laborant, biyolog ve kimyagerler; kamu laboratuvarlarında analiz, numune, kalite kontrol, araştırma ve sağlık/çevre hizmetlerinde çalışır.",
+    "entry": "Sağlık, tarım, çevre ve araştırma kurumları farklı unvan ve bölüm koşullarıyla alım yapabilir.",
+    "prepare": "Mezuniyet programı, laboratuvar deneyimi, mesleki belge, KPSS puan türü ve görev alanını ilanla karşılaştır.",
+    "sourceName": "ÖSYM ve ilgili kurum duyuruları",
+    "sourceUrl": "https://www.osym.gov.tr/"
+  },
+  {
+    "title": "Diş hekimliği",
+    "summary": "Kamu diş hekimleri; ağız ve diş sağlığı merkezleri, hastaneler ve diğer kamu sağlık birimlerinde hizmet verir.",
+    "entry": "Kamuya giriş, Sağlık Bakanlığı alımı veya ilgili merkezi yerleştirme/kurum duyurusuyla yürüyebilir. Diploma ve mesleki tescil şartları önemlidir.",
+    "prepare": "Diploma ve tescil, varsa uzmanlık, KPSS/yerleştirme yöntemi ve tercih kılavuzundaki koşulları güncel duyurudan kontrol et.",
+    "sourceName": "Sağlık Bakanlığı",
+    "sourceUrl": "https://yhgm.saglik.gov.tr/"
+  },
+  {
+    "title": "Eczacılık",
+    "summary": "Kamu eczacıları; hastane ve kamu sağlık birimlerinde ilaç temini, güvenli ilaç kullanımı ve eczacılık hizmetlerinde görev yapar.",
+    "entry": "Alım yöntemi ve kadro şartları kuruma göre değişir. Eczacılık diploması ve mesleki tescil/ruhsat koşulları aranabilir.",
+    "prepare": "Diploma, tescil, KPSS veya kurum alım yöntemi, görev yeri ve özel nitelikleri ilgili ilandan doğrula.",
+    "sourceName": "Sağlık Bakanlığı",
+    "sourceUrl": "https://yhgm.saglik.gov.tr/"
+  },
+  {
+    "title": "Psikolog ve PDR",
+    "summary": "Psikolog ve psikolojik danışmanlar; kamu kurumlarında psikososyal destek, değerlendirme, rehberlik ve danışmanlık hizmetlerinde görev alabilir.",
+    "entry": "Kadro unvanı ve kabul edilen lisans programı kuruma göre değişir. Sağlık, eğitim, adalet ve sosyal hizmet kurumları farklı şartlar koyabilir.",
+    "prepare": "Psikolog ile PDR unvanlarını ayır; tam bölüm adını, görev tanımını, KPSS puan türünü ve varsa özel sertifika şartını kontrol et.",
+    "sourceName": "Kariyer Kapısı",
+    "sourceUrl": "https://kariyerkapisi.gov.tr/"
+  }
+]
