@@ -10,7 +10,7 @@ if(form){
  var labels={1:"Profilini tanıyalım",2:"Hedefini belirleyelim",3:"Son bir bilgi"};
  function show(n){step=n;steps.forEach(function(s){s.classList.toggle("active",Number(s.dataset.fstep)===n)});back.disabled=n===1;next.hidden=n===3;submit.hidden=n!==3;label.textContent="ADIM "+n+" / 3";desc.textContent=labels[n];progress.style.width=(n/3*100)+"%";result.hidden=true}
  function selected(name){var r=form.querySelector('input[name="'+name+'"]:checked');return r?r.value:""}
- function validate(){var box=steps[step-1];if(!box.querySelector("input:checked")){box.classList.remove("nudge");void box.offsetWidth;box.classList.add("nudge");var p=box.querySelector("p");if(p){p.textContent="Devam etmek için seçeneklerden birini işaretle.";p.style.color="#b44b35"}return false}return true}
+ function validate(){var box=steps[step-1];if(!box.querySelector("input:checked")){box.classList.remove("nudge");void box.offsetWidth;box.classList.add("nudge");var p=box.querySelector("p");if(p){if(!p.dataset.text)p.dataset.text=p.textContent;box.onchange=function(){p.textContent=p.dataset.text;p.style.color=""};p.textContent="Devam etmek için seçeneklerden birini işaretle.";p.style.color="#b44b35"}return false}return true}
  back.onclick=function(){if(step>1)show(step-1)};
  next.onclick=function(){if(validate())show(Math.min(3,step+1))};
  form.onsubmit=function(e){e.preventDefault();if(!validate())return;var profile={education:selected("education"),goal:selected("goal"),service:selected("service")};write(KEY,profile);render(profile);form.hidden=true;result.hidden=false;result.scrollIntoView({behavior:"smooth",block:"nearest"})};
@@ -53,4 +53,7 @@ function drawPlan(){var count=0;checks.forEach(function(c){c.checked=!!plan[c.da
 checks.forEach(function(c){c.onchange=function(){plan[c.dataset.plan]=c.checked;write(PLAN,plan);drawPlan()}});
 var reset=el("plan-reset");if(reset)reset.onclick=function(){if(confirm("30 günlük planındaki tüm işaretler silinsin mi?")){plan={};write(PLAN,plan);drawPlan()}};
 if(checks.length)drawPlan();
+var list=[].slice.call(document.querySelectorAll(".guide-checks input")),done=read("khr-tsk-kontrol",[]);
+if(!Array.isArray(done))done=[];
+list.forEach(function(c,i){c.checked=!!done[i];c.onchange=function(){done[i]=c.checked;write("khr-tsk-kontrol",done)}});
 })();
