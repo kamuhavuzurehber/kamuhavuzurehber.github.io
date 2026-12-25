@@ -1,7 +1,7 @@
 (function(){
 var d=document.documentElement,al=function(k){try{return localStorage.getItem(k)}catch(e){return null}},yaz=function(k,v){try{localStorage.setItem(k,v)}catch(e){}};
 d.dataset.theme=al('khr-tema')||'light';
-document.addEventListener('DOMContentLoaded',function(){
+document.addEventListener('DOMContentLoaded',function(){\n var sf=document.querySelector('.search-box');if(sf)sf.addEventListener('submit',function(e){e.preventDefault();var qf=document.getElementById('q');if(qf&&qf.value.trim().length<2)qf.focus()});
  var t=document.getElementById('tema');if(t){t.textContent=d.dataset.theme==='dark'?'☼':'◐';t.onclick=function(){d.dataset.theme=d.dataset.theme==='dark'?'light':'dark';yaz('khr-tema',d.dataset.theme);t.textContent=d.dataset.theme==='dark'?'☼':'◐'}}
  var menu=document.getElementById('menu-toggle'),nav=document.getElementById('ana-menu')||document.querySelector('header nav');
  if(menu&&nav){menu.onclick=function(){var open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Menüyü kapat':'Menüyü aç')};nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')})})}
