@@ -21,6 +21,11 @@ document.addEventListener('DOMContentLoaded',function(){
   if(!r.id)return familyVisuals[r.family]||familyVisuals['İdari, mali ve kariyer meslekleri'];
   var t=String(r.title||'').toLocaleLowerCase('tr-TR');
   var rules=[
+   [/veteriner hekim|veteriner/,'🐑'],[/doktor öğretim üyesi/,'🎓'],[/kur'an kursu öğreticisi/,'🕌'],
+   [/sınıf öğretmeni/,'🍎'],[/okul öncesi öğretmeni/,'🧸'],[/türkçe öğretmeni/,'✍️'],[/matematik öğretmeni/,'➗'],[/fen bilimleri öğretmeni/,'🔬'],[/ingilizce öğretmeni/,'🗣️'],[/özel eğitim öğretmeni/,'🤝'],[/beden eğitimi öğretmeni/,'🏃'],[/meslek dersi öğretmeni/,'🛠️'],[/kütüphaneci/,'📖'],
+   [/inşaat mühendisi|inşaat teknikeri/,'🏗️'],[/jeoloji mühendisi/,'🪨'],[/jeofizik mühendisi/,'🌋'],[/maden mühendisi/,'⛏️'],[/çevre mühendisi|çevre koruma teknikeri/,'🌿'],[/endüstri mühendisi/,'🏭'],[/gıda mühendisi/,'🧫'],[/kimya mühendisi/,'⚗️'],[/ziraat mühendisi|ziraat teknikeri/,'🌾'],[/meteoroloji mühendisi/,'🌦️'],[/su ürünleri mühendisi|balıkçılık teknolojisi mühendisi/,'🐟'],[/uçak bakım teknisyeni/,'✈️'],[/ulaştırma teknikeri/,'🚦'],[/haberleşme teknikeri/,'📡'],[/ameliyathane hizmetleri teknikeri/,'🏥'],
+   [/bilgisayar işletmeni/,'🖥️'],[/bilgisayar mühendisi/,'💻'],[/yazılım mühendisi/,'💾'],[/siber güvenlik uzmanı/,'🔐'],[/bilgisayar teknikeri/,'🖧'],[/makine mühendisi/,'⚙️'],[/gemi makine zabiti/,'⚓'],[/iş makinesi operatörü/,'🚜'],[/eski hükümlü kamu işçisi/,'🧰'],[/makine teknikeri/,'🔧'],[/tekniker/,'🧰'],[/teknisyen/,'🔩'],
+   [/demiryolu trafik kontrolörü/,'🚦'],[/tren teşkil işçisi/,'🚆'],[/makinist/,'🚄'],[/antrenör/,'🏅'],[/sanat tarihçisi/,'🖼️'],[/müze araştırmacısı/,'🏛️'],[/müzisyen|sanatçı/,'🎼'],[/tiyatro sanatçısı/,'🎭'],[/imam-hatip/,'🕌'],[/müezzin-kayyım/,'🎙️'],[/vaiz/,'📖'],[/din hizmetleri uzmanı/,'🕋'],
    [/diş hekimi|diş tabibi/,'🦷'],[/eczacı/,'💊'],[/hemşire/,'🧑‍⚕️'],[/doktor|hekim|tabip/,'🩺'],[/ebe/,'🤱'],[/paramedik|acil tıp|ambulans/,'🚑'],[/veteriner/,'🐑'],[/radyoloji/,'🩻'],[/laboratuvar|biyolog|kimyager/,'🧪'],[/anestezi/,'💉'],[/psikolog|psikolojik danışman|pdr/,'🧠'],[/fizyoterapi/,'🦿'],[/diyetisyen|beslenme/,'🥗'],
    [/çocuk gelişimcisi/,'🧸'],[/odyolog/,'👂'],[/dil ve konuşma terapisti/,'🗣️'],[/ergoterapist/,'🦾'],[/tıbbi sekreter/,'🗂️'],[/sağlık fizikçisi/,'☢️'],
    [/doçent/,'📖'],[/profesör/,'🧑‍🏫'],[/üniversite okutmanı|yabancı dil öğretim elemanı/,'🗣️'],
