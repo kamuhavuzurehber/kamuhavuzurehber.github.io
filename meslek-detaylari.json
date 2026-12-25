@@ -5,7 +5,12 @@
     "entry": "Subay, astsubay ve uzman erbaş alımları farklı statülerdir. Başvuru yöntemi, eğitim düzeyi ve seçim aşamaları her temin ilanında ayrı açıklanır.",
     "prepare": "Hedeflediğin statüyü belirle; öğrenim/bölüm, yaş, sağlık, fiziki yeterlilik ve sınav şartlarını yalnızca ilgili yılın kılavuzundan kontrol et.",
     "sourceName": "Jandarma Genel Komutanlığı",
-    "sourceUrl": "https://www.jandarma.gov.tr/"
+    "sourceUrl": "https://www.jandarma.gov.tr/",
+    "related": [
+      "Jandarma uzman erbaş",
+      "Jandarma astsubayı",
+      "Jandarma subayı"
+    ]
   },
   {
     "title": "Çarşı ve mahalle bekçiliği",
@@ -13,7 +18,10 @@
     "entry": "Alım açıldığında başvuru ve değerlendirme koşulları resmî duyuruda yayımlanır. Polis Akademisi ve ilgili resmî kurum duyuruları takip edilmelidir.",
     "prepare": "İlanın yaş, öğrenim, ikamet, askerlik, sağlık ve fiziki şartlarını tek tek kontrol et; eski dönem şartlarını yeni alıma taşıma.",
     "sourceName": "Polis Akademisi",
-    "sourceUrl": "https://www.pa.edu.tr/"
+    "sourceUrl": "https://www.pa.edu.tr/",
+    "related": [
+      "Çarşı ve mahalle bekçisi"
+    ]
   },
   {
     "title": "Zabıta",
@@ -21,7 +29,10 @@
     "entry": "Belediyeler ihtiyaçlarına göre zabıta memuru ilanı yayımlar. Başvuru yöntemi, KPSS puan türü, unvan ve özel koşullar ilana göre değişir.",
     "prepare": "İlanı yayımlayan belediyenin duyurusunu; diploma/program, KPSS, yaş, boy-kilo ve uygulamalı/ sözlü sınav koşullarıyla birlikte incele.",
     "sourceName": "Belediye ilanları ve Resmî Gazete",
-    "sourceUrl": "https://www.resmigazete.gov.tr/"
+    "sourceUrl": "https://www.resmigazete.gov.tr/",
+    "related": [
+      "Zabıta memuru"
+    ]
   },
   {
     "title": "İtfaiyecilik",
@@ -29,7 +40,10 @@
     "entry": "İtfaiye eri alımları belediyelerce ilan edilir. Mezuniyet alanı, sürücü belgesi, KPSS ve uygulamalı sınav şartları belediyenin ilanına bağlıdır.",
     "prepare": "Kondisyon hazırlığını güvenli ve kademeli yap; başvuru öncesi sağlık, boy-kilo, sürücü belgesi ve uygulamalı sınav maddelerini kontrol et.",
     "sourceName": "Belediye ilanları ve Resmî Gazete",
-    "sourceUrl": "https://www.resmigazete.gov.tr/"
+    "sourceUrl": "https://www.resmigazete.gov.tr/",
+    "related": [
+      "İtfaiye eri"
+    ]
   },
   {
     "title": "Sağlık meslekleri",
@@ -37,7 +51,32 @@
     "entry": "Kamu alımları merkezi yerleştirme, Sağlık Bakanlığı duyurusu veya kurum bazlı ilanla yapılabilir. Her unvanın mezuniyet ve nitelik kodu farklıdır.",
     "prepare": "Diplomanın unvanla eşleşmesini, tescil/ruhsat koşullarını, KPSS puan türünü ve tercih kılavuzundaki nitelik kodlarını doğrula.",
     "sourceName": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
-    "sourceUrl": "https://yhgm.saglik.gov.tr/"
+    "sourceUrl": "https://yhgm.saglik.gov.tr/",
+    "related": [
+      "Uzman hekim",
+      "Pratisyen hekim",
+      "Diş tabibi",
+      "Eczacı",
+      "Hemşire",
+      "Ebe",
+      "Paramedik",
+      "Acil tıp teknisyeni",
+      "Anestezi teknikeri",
+      "Tıbbi laboratuvar teknikeri",
+      "Radyoloji teknikeri",
+      "Ameliyathane hizmetleri teknikeri",
+      "Fizyoterapist",
+      "Diyetisyen",
+      "Psikolog",
+      "Sosyal çalışmacı",
+      "Çocuk gelişimcisi",
+      "Odyolog",
+      "Dil ve konuşma terapisti",
+      "Ergoterapist",
+      "Tıbbi sekreter",
+      "Sağlık fizikçisi",
+      "Biyolog (sağlık)"
+    ]
   },
   {
     "title": "Öğretmenlik",
@@ -45,7 +84,19 @@
     "entry": "Atama ve Akademi kabul süreçleri güncel MEB düzenlemelerine ve ilanlarına bağlıdır. Alan, mezuniyet, sınav ve kontenjan koşulları dönemsel olarak değişebilir.",
     "prepare": "Branşına ait güncel MEB duyurusunu, sınav/puan şartlarını, Akademi veya atama takvimini ve mezuniyet uygunluğunu birlikte kontrol et.",
     "sourceName": "Millî Eğitim Bakanlığı Personel Genel Müdürlüğü",
-    "sourceUrl": "https://personel.meb.gov.tr/"
+    "sourceUrl": "https://personel.meb.gov.tr/",
+    "related": [
+      "Sınıf öğretmeni",
+      "Okul öncesi öğretmeni",
+      "Türkçe öğretmeni",
+      "Matematik öğretmeni",
+      "Fen bilimleri öğretmeni",
+      "İngilizce öğretmeni",
+      "Rehber öğretmen / psikolojik danışman",
+      "Özel eğitim öğretmeni",
+      "Beden eğitimi öğretmeni",
+      "Meslek dersi öğretmeni"
+    ]
   },
   {
     "title": "Adalet personeli",
@@ -53,7 +104,19 @@
     "entry": "Zabıt kâtibi, infaz ve koruma memuru, mübaşir ve diğer unvanlar için Adalet Bakanlığı veya ilgili kurumlar ayrı ilan yayımlar.",
     "prepare": "Unvanın öğrenim şartını, KPSS puanını, klavye/uygulama sınavını, boy-kilo/sağlık ve sözlü sınav koşullarını kendi ilanından kontrol et.",
     "sourceName": "Adalet Bakanlığı Personel Genel Müdürlüğü",
-    "sourceUrl": "https://pgm.adalet.gov.tr/"
+    "sourceUrl": "https://pgm.adalet.gov.tr/",
+    "related": [
+      "Hâkim",
+      "Cumhuriyet savcısı",
+      "Avukat (kamu kurumu)",
+      "Hukuk müşaviri",
+      "İcra müdür yardımcısı",
+      "İcra müdürü",
+      "Adli tıp uzmanı",
+      "Adli destek görevlisi",
+      "Ceza infaz kurumu psikoloğu",
+      "Ceza infaz kurumu sosyal çalışmacısı"
+    ]
   },
   {
     "title": "Mühendislik ve teknik kadrolar",
@@ -61,7 +124,44 @@
     "entry": "Alımlar merkezi yerleştirme veya kurum ilanıyla yapılabilir. Diploma programı, mesleki yetki, deneyim ve sertifika şartları unvana göre farklıdır.",
     "prepare": "Diploma bölüm kodunu ve nitelik kodlarını kontrol et; deneyim, sertifika, yabancı dil ve mesleki belge şartlarını ilan metniyle karşılaştır.",
     "sourceName": "Kariyer Kapısı ve ÖSYM",
-    "sourceUrl": "https://kariyerkapisi.gov.tr/"
+    "sourceUrl": "https://kariyerkapisi.gov.tr/",
+    "related": [
+      "Bilgisayar mühendisi",
+      "Yazılım mühendisi",
+      "Elektrik mühendisi",
+      "Elektrik-elektronik mühendisi",
+      "Makine mühendisi",
+      "İnşaat mühendisi",
+      "Harita mühendisi",
+      "Jeoloji mühendisi",
+      "Jeofizik mühendisi",
+      "Maden mühendisi",
+      "Çevre mühendisi",
+      "Endüstri mühendisi",
+      "Gıda mühendisi",
+      "Kimya mühendisi",
+      "Ziraat mühendisi",
+      "Orman mühendisi",
+      "Meteoroloji mühendisi",
+      "Tekniker",
+      "Teknisyen",
+      "Programcı",
+      "Sistem uzmanı",
+      "Siber güvenlik uzmanı",
+      "CBS uzmanı",
+      "Laborant",
+      "Şehir plancısı",
+      "Mimar",
+      "Peyzaj mimarı",
+      "Enerji sistemleri mühendisi",
+      "Petrol ve doğalgaz mühendisi",
+      "Nükleer enerji mühendisi",
+      "İnşaat teknikeri",
+      "Makine teknikeri",
+      "Elektrik teknikeri",
+      "Bilgisayar teknikeri",
+      "İş sağlığı ve güvenliği uzmanı"
+    ]
   },
   {
     "title": "Memurluk ve büro kadroları",
@@ -69,7 +169,15 @@
     "entry": "Merkezi KPSS yerleştirmesi veya kurum bazlı personel ilanı görülebilir. Unvan ve kurumun aradığı nitelik kodları esas alınır.",
     "prepare": "Öğrenim düzeyini, KPSS puan türünü, sertifika/klavye şartlarını ve tercih kılavuzundaki tüm nitelik kodlarını kontrol et.",
     "sourceName": "ÖSYM ve Kariyer Kapısı",
-    "sourceUrl": "https://www.osym.gov.tr/"
+    "sourceUrl": "https://www.osym.gov.tr/",
+    "related": [
+      "Memur",
+      "Büro personeli",
+      "Veri hazırlama ve kontrol işletmeni",
+      "Bilgisayar işletmeni",
+      "Arşiv uzmanı / arşivci",
+      "Kütüphaneci"
+    ]
   },
   {
     "title": "Sahil Güvenlik",
@@ -77,7 +185,12 @@
     "entry": "Subay, astsubay ve uzman erbaş statülerinin temin yolları ayrıdır. Başvuru koşulları ilgili dönem duyurusunda açıklanır.",
     "prepare": "Statüye göre eğitim, bölüm, yaş, sağlık, fiziki yeterlilik ve deniz hizmetine ilişkin şartları güncel kılavuzdan doğrula.",
     "sourceName": "Sahil Güvenlik Komutanlığı",
-    "sourceUrl": "https://www.sg.gov.tr/"
+    "sourceUrl": "https://www.sg.gov.tr/",
+    "related": [
+      "Sahil Güvenlik uzman erbaş",
+      "Sahil Güvenlik astsubayı",
+      "Sahil Güvenlik subayı"
+    ]
   },
   {
     "title": "Sözleşmeli er / erbaş",
@@ -85,7 +198,10 @@
     "entry": "Temin süreci MSB Personel Temin duyuruları üzerinden yürütülür. Öğrenim, yaş, askerlik, sağlık ve seçim koşulları dönemsel kılavuzda belirlenir.",
     "prepare": "Uzman erbaş statüsüyle karıştırma; sözleşme süresi, özlük hakları, sağlık ve fiziki yeterlilik maddelerini ilgili ilan üzerinden oku.",
     "sourceName": "MSB Personel Temin",
-    "sourceUrl": "https://personeltemin.msb.gov.tr/"
+    "sourceUrl": "https://personeltemin.msb.gov.tr/",
+    "related": [
+      "Sözleşmeli er / erbaş"
+    ]
   },
   {
     "title": "Orman ve doğa koruma",
@@ -93,7 +209,12 @@
     "entry": "Orman Genel Müdürlüğü ve ilgili kurumlar unvana göre personel ilanı yayımlar. Eğitim alanı ve saha koşulları değişebilir.",
     "prepare": "İlanın istediği bölüm, KPSS, sürücü belgesi, saha/seyahat koşulları ve fiziksel şartları kontrol et.",
     "sourceName": "Orman Genel Müdürlüğü",
-    "sourceUrl": "https://www.ogm.gov.tr/"
+    "sourceUrl": "https://www.ogm.gov.tr/",
+    "related": [
+      "Orman muhafaza memuru",
+      "Orman mühendisi",
+      "Yaban hayatı uzmanı"
+    ]
   },
   {
     "title": "Gümrük personeli",
@@ -101,7 +222,10 @@
     "entry": "Ticaret Bakanlığı farklı unvanlar için dönemsel alım yapabilir. KPSS, eğitim, yabancı dil ve fiziki şartlar unvana göre değişir.",
     "prepare": "Başvuracağın unvanı netleştir; bölüm, puan, yaş, yabancı dil, sağlık ve fiziki yeterlilik koşullarını ilan metninden doğrula.",
     "sourceName": "Ticaret Bakanlığı Personel",
-    "sourceUrl": "https://personel.ticaret.gov.tr/"
+    "sourceUrl": "https://personel.ticaret.gov.tr/",
+    "related": [
+      "Gümrük muhafaza memuru"
+    ]
   },
   {
     "title": "Akademik kariyer",
@@ -109,7 +233,15 @@
     "entry": "Üniversiteler akademik kadro ilanlarını kendi duyurularında ve ilgili resmî kanallarda yayımlar. ALES, yabancı dil, mezuniyet ve özel koşullar kadroya göre değişir.",
     "prepare": "İlanın anabilim dalı, mezuniyet, ALES ve yabancı dil şartlarını; başvuru evrakı ve son tarihiyle birlikte kontrol et.",
     "sourceName": "Yükseköğretim Kurulu",
-    "sourceUrl": "https://www.yok.gov.tr/"
+    "sourceUrl": "https://www.yok.gov.tr/",
+    "related": [
+      "Araştırma görevlisi",
+      "Öğretim görevlisi",
+      "Doktor öğretim üyesi",
+      "Doçent",
+      "Profesör",
+      "Üniversite okutmanı / yabancı dil öğretim elemanı"
+    ]
   },
   {
     "title": "Acil sağlık hizmetleri",
@@ -117,7 +249,11 @@
     "entry": "Kadroya göre Sağlık Bakanlığı alımı, merkezi yerleştirme veya kurum ilanı olabilir. Mezuniyet ve mesleki yetki şartları unvana bağlıdır.",
     "prepare": "Diploma programının kadroyla uyumunu, mesleki belge/tescil, KPSS puan türü ve görev şartlarını kontrol et.",
     "sourceName": "Sağlık Bakanlığı",
-    "sourceUrl": "https://yhgm.saglik.gov.tr/"
+    "sourceUrl": "https://yhgm.saglik.gov.tr/",
+    "related": [
+      "Paramedik",
+      "Acil tıp teknisyeni"
+    ]
   },
   {
     "title": "Sosyal hizmetler",
@@ -125,7 +261,13 @@
     "entry": "Aile ve Sosyal Hizmetler Bakanlığı ile diğer kamu kurumları farklı unvanlarda alım yapabilir. Mezuniyet ve görev alanı belirleyicidir.",
     "prepare": "İstenen bölümün tam adını, KPSS puan türünü, saha/seyahat koşullarını ve varsa mesleki belge şartlarını ilanla karşılaştır.",
     "sourceName": "Aile ve Sosyal Hizmetler Bakanlığı",
-    "sourceUrl": "https://www.aile.gov.tr/"
+    "sourceUrl": "https://www.aile.gov.tr/",
+    "related": [
+      "Sosyal çalışmacı",
+      "Psikolog",
+      "Çocuk gelişimcisi",
+      "Ceza infaz kurumu sosyal çalışmacısı"
+    ]
   },
   {
     "title": "Tarım ve veterinerlik",
@@ -133,7 +275,18 @@
     "entry": "Tarım ve Orman Bakanlığı, bağlı kuruluşlar ve diğer kamu kurumları farklı unvanlarda alım yapabilir.",
     "prepare": "Bölüm ve uzmanlık alanı, mesleki yetki, KPSS, sürücü belgesi ve saha görevi şartlarını ilandan doğrula.",
     "sourceName": "Tarım ve Orman Bakanlığı",
-    "sourceUrl": "https://www.tarimorman.gov.tr/"
+    "sourceUrl": "https://www.tarimorman.gov.tr/",
+    "related": [
+      "Veteriner hekim",
+      "Veteriner sağlık teknikeri",
+      "Ziraat teknikeri",
+      "Gıda kontrol görevlisi",
+      "Su ürünleri mühendisi",
+      "Balıkçılık teknolojisi mühendisi",
+      "Çevre koruma teknikeri",
+      "Yaban hayatı uzmanı",
+      "Biyolog"
+    ]
   },
   {
     "title": "Kariyer meslekleri",
@@ -141,7 +294,29 @@
     "entry": "Kurumlar yazılı ve/veya sözlü giriş sınavı açabilir. Mezuniyet alanı, KPSS/ALES, yabancı dil ve yaş koşulları her ilana özgüdür.",
     "prepare": "İlanın kabul ettiği bölüm listesini, sınav konularını, puan türünü, yabancı dil ve yaş koşullarını ayrı ayrı incele.",
     "sourceName": "Kariyer Kapısı",
-    "sourceUrl": "https://kariyerkapisi.gov.tr/"
+    "sourceUrl": "https://kariyerkapisi.gov.tr/",
+    "related": [
+      "Uzman yardımcısı",
+      "Müfettiş yardımcısı",
+      "Denetçi yardımcısı",
+      "Kontrolör yardımcısı",
+      "Kaymakam adayı",
+      "Gelir uzmanı",
+      "Vergi müfettiş yardımcısı",
+      "Sosyal güvenlik denetmen yardımcısı",
+      "Sosyal güvenlik uzmanı",
+      "Diplomat / meslek memuru",
+      "Konsolosluk ve ihtisas memuru",
+      "İl planlama uzmanı",
+      "İnsan kaynakları uzmanı",
+      "Mali hizmetler uzmanı",
+      "Muhasebe yetkilisi",
+      "Arşiv uzmanı / arşivci",
+      "Kütüphaneci",
+      "Mütercim-tercüman",
+      "İstatistikçi",
+      "Ekonomist"
+    ]
   },
   {
     "title": "İnfaz ve koruma memurluğu",
@@ -149,7 +324,10 @@
     "entry": "Alımlar Adalet Bakanlığı ve ilgili kurum duyurularıyla yapılır. Öğrenim, KPSS, yaş, sağlık, boy-kilo ve diğer koşullar ilana bağlıdır.",
     "prepare": "Güncel ilanı esas al; boy-kilo ve sağlık şartları ile sözlü/uygulamalı aşamaları eski ilanlardan kopyalama.",
     "sourceName": "Adalet Bakanlığı Personel Genel Müdürlüğü",
-    "sourceUrl": "https://pgm.adalet.gov.tr/"
+    "sourceUrl": "https://pgm.adalet.gov.tr/",
+    "related": [
+      "İnfaz ve koruma memuru"
+    ]
   },
   {
     "title": "Zabıt kâtipliği",
@@ -157,7 +335,10 @@
     "entry": "Adalet Bakanlığı ilanlarında klavye uygulama sınavı ve sözlü sınav bulunabilir. Klavye yöntemi ve barajlar ilan/kılavuzda belirtilir.",
     "prepare": "Klavye sınavı metni, süre, kelime/doğruluk ölçütü, KPSS ve mezuniyet şartlarını ilgili dönem duyurusundan öğren.",
     "sourceName": "Adalet Bakanlığı Personel Genel Müdürlüğü",
-    "sourceUrl": "https://pgm.adalet.gov.tr/"
+    "sourceUrl": "https://pgm.adalet.gov.tr/",
+    "related": [
+      "Zabıt kâtibi"
+    ]
   },
   {
     "title": "Mübaşirlik",
@@ -165,7 +346,10 @@
     "entry": "Mübaşir alımları ilgili adalet personeli ilanlarında yer alabilir. Öğrenim, KPSS ve diğer koşullar dönem ilanında belirtilir.",
     "prepare": "Başvuru unvanını ve adliye/komisyon tercihini, puan türünü, başvuru evrakını ve sınav aşamalarını kontrol et.",
     "sourceName": "Adalet Bakanlığı Personel Genel Müdürlüğü",
-    "sourceUrl": "https://pgm.adalet.gov.tr/"
+    "sourceUrl": "https://pgm.adalet.gov.tr/",
+    "related": [
+      "Mübaşir"
+    ]
   },
   {
     "title": "Koruma ve güvenlik görevlisi",
@@ -173,7 +357,10 @@
     "entry": "Kamu ilanlarında silahlı/silahsız özel güvenlik kimlik kartı, öğrenim, KPSS ve vardiya şartları aranabilir; her ilan farklıdır.",
     "prepare": "Güvenlik kimlik kartının türü/geçerliliği, boy-kilo veya vardiya şartı varsa bunları ve KPSS koşulunu ilandan doğrula.",
     "sourceName": "Emniyet Genel Müdürlüğü",
-    "sourceUrl": "https://www.egm.gov.tr/"
+    "sourceUrl": "https://www.egm.gov.tr/",
+    "related": [
+      "Koruma ve güvenlik görevlisi"
+    ]
   },
   {
     "title": "Gemi adamı ve denizcilik",
@@ -181,7 +368,12 @@
     "entry": "İşe alım yapan kurum ve pozisyona göre deniz hizmeti, yeterlik belgesi, sağlık raporu ve tecrübe şartları belirlenir.",
     "prepare": "İstenen gemiadamı yeterlik belgesinin sınıfını, sağlık şartlarını, deniz hizmeti ve vardiya koşullarını ilanla karşılaştır.",
     "sourceName": "Ulaştırma ve Altyapı Bakanlığı",
-    "sourceUrl": "https://www.uab.gov.tr/"
+    "sourceUrl": "https://www.uab.gov.tr/",
+    "related": [
+      "Gemi kaptanı",
+      "Gemi makine zabiti",
+      "Liman personeli"
+    ]
   },
   {
     "title": "Pilot ve hava trafik kontrolörü",
@@ -189,7 +381,12 @@
     "entry": "Kamu havacılık kuruluşlarının alımları özel eğitim, lisans, sağlık, yabancı dil ve seçim testleri içerebilir.",
     "prepare": "Lisans/sertifika, uçuş veya mesleki deneyim, sağlık sınıfı, İngilizce ve özel sınav şartlarını ilan üzerinden doğrula.",
     "sourceName": "Devlet Hava Meydanları İşletmesi",
-    "sourceUrl": "https://www.dhmi.gov.tr/"
+    "sourceUrl": "https://www.dhmi.gov.tr/",
+    "related": [
+      "Pilot",
+      "Hava trafik kontrolörü",
+      "Uçak bakım teknisyeni"
+    ]
   },
   {
     "title": "Ulaştırma ve lojistik personeli",
@@ -197,7 +394,14 @@
     "entry": "TCDD, bağlı kuruluşlar ve diğer kamu kurumları farklı meslek unvanları için ilan açabilir. Bazı görevlerde özel sağlık ve yeterlik şartları bulunur.",
     "prepare": "Unvanın görev tanımını, diploma/sertifika, vardiya, sağlık, sürücü belgesi ve KPSS koşullarını kontrol et.",
     "sourceName": "Türkiye Cumhuriyeti Devlet Demiryolları",
-    "sourceUrl": "https://www.tcdd.gov.tr/"
+    "sourceUrl": "https://www.tcdd.gov.tr/",
+    "related": [
+      "Demiryolu trafik kontrolörü",
+      "Tren teşkil işçisi",
+      "Makinist",
+      "Ulaştırma teknikeri",
+      "Lojistik uzmanı"
+    ]
   },
   {
     "title": "Meteoroloji uzmanlığı",
@@ -205,7 +409,10 @@
     "entry": "Alım unvan ve eğitim alanına göre merkezi yerleştirme veya kurum ilanıyla yapılabilir.",
     "prepare": "İstenen meteoroloji/fen alanı bölümünü, KPSS puan türünü, görev yeri ve vardiya koşullarını ilan metninden doğrula.",
     "sourceName": "Meteoroloji Genel Müdürlüğü",
-    "sourceUrl": "https://www.mgm.gov.tr/"
+    "sourceUrl": "https://www.mgm.gov.tr/",
+    "related": [
+      "Meteoroloji mühendisi"
+    ]
   },
   {
     "title": "Harita ve kadastro",
@@ -213,7 +420,11 @@
     "entry": "Kamu kurumlarında tekniker, mühendis ve teknik personel unvanlarıyla alım olabilir. Mezuniyet programı ve nitelik kodları önemlidir.",
     "prepare": "Harita/kadastro programının tam adını, mezuniyet düzeyini, KPSS ve varsa arazi/saha görev koşullarını kontrol et.",
     "sourceName": "Tapu ve Kadastro Genel Müdürlüğü",
-    "sourceUrl": "https://www.tkgm.gov.tr/"
+    "sourceUrl": "https://www.tkgm.gov.tr/",
+    "related": [
+      "Harita mühendisi",
+      "CBS uzmanı"
+    ]
   },
   {
     "title": "İstatistik ve veri uzmanlığı",
@@ -221,7 +432,13 @@
     "entry": "Kamu kurumları istatistik, matematik, ekonometri veya bilişim alanlarında farklı unvanlar açabilir; bölüm listesi ilana bağlıdır.",
     "prepare": "İstenen bölüm, istatistik yazılımı/teknik beceri, yabancı dil ve KPSS veya kurum sınavı koşullarını doğrula.",
     "sourceName": "Türkiye İstatistik Kurumu",
-    "sourceUrl": "https://www.tuik.gov.tr/"
+    "sourceUrl": "https://www.tuik.gov.tr/",
+    "related": [
+      "İstatistikçi",
+      "Veri hazırlama ve kontrol işletmeni",
+      "Sistem uzmanı",
+      "Siber güvenlik uzmanı"
+    ]
   },
   {
     "title": "Maliye ve gelir uzmanlığı",
@@ -229,7 +446,14 @@
     "entry": "Kurumlar uzman yardımcılığı, gelir uzmanlığı ve mali hizmetler kadroları için ayrı alım süreçleri yürütür.",
     "prepare": "Sınav türü, bölüm, KPSS puan türü, yabancı dil ve görevde yükselme/uzmanlık yolunu ilgili kurum ilanından kontrol et.",
     "sourceName": "Gelir İdaresi Başkanlığı",
-    "sourceUrl": "https://www.gib.gov.tr/"
+    "sourceUrl": "https://www.gib.gov.tr/",
+    "related": [
+      "Gelir uzmanı",
+      "Vergi müfettiş yardımcısı",
+      "Mali hizmetler uzmanı",
+      "Muhasebe yetkilisi",
+      "Ekonomist"
+    ]
   },
   {
     "title": "Sosyal güvenlik uzmanlığı",
@@ -237,7 +461,11 @@
     "entry": "Kurumun farklı unvanları için merkezi yerleştirme veya özel giriş sınavı ilanı yayımlanabilir.",
     "prepare": "Unvanın uzman yardımcılığı mı, denetmenlik mi olduğunu ayır; bölüm, puan, yabancı dil ve sınav koşullarını kontrol et.",
     "sourceName": "Sosyal Güvenlik Kurumu",
-    "sourceUrl": "https://www.sgk.gov.tr/"
+    "sourceUrl": "https://www.sgk.gov.tr/",
+    "related": [
+      "Sosyal güvenlik uzmanı",
+      "Sosyal güvenlik denetmen yardımcısı"
+    ]
   },
   {
     "title": "Dışişleri ve diplomasi",
@@ -245,7 +473,11 @@
     "entry": "Meslek memurluğu ve diğer kariyer yolları ayrı sınav ve başvuru şartlarına sahiptir. Yabancı dil ve yazılı/sözlü sınavlar önemlidir.",
     "prepare": "İlanın kabul ettiği bölümleri, yabancı dil düzeyini, yaş ve sınav aşamalarını Dışişleri Bakanlığı duyurusundan doğrula.",
     "sourceName": "Dışişleri Bakanlığı",
-    "sourceUrl": "https://www.mfa.gov.tr/"
+    "sourceUrl": "https://www.mfa.gov.tr/",
+    "related": [
+      "Diplomat / meslek memuru",
+      "Konsolosluk ve ihtisas memuru"
+    ]
   },
   {
     "title": "Hukuk müşavirliği",
@@ -253,7 +485,13 @@
     "entry": "Kurumlar avukat veya hukuk müşaviri kadrosu açabilir. Hukuk diploması, avukatlık ruhsatı, KPSS veya kurum sınavı şartları ilana bağlıdır.",
     "prepare": "Ruhsat, mezuniyet, KPSS puan türü, deneyim ve görev kapsamını ilan metninden doğrula.",
     "sourceName": "Kariyer Kapısı",
-    "sourceUrl": "https://kariyerkapisi.gov.tr/"
+    "sourceUrl": "https://kariyerkapisi.gov.tr/",
+    "related": [
+      "Avukat (kamu kurumu)",
+      "Hukuk müşaviri",
+      "Hâkim",
+      "Cumhuriyet savcısı"
+    ]
   },
   {
     "title": "Din hizmetleri",
@@ -261,7 +499,14 @@
     "entry": "Diyanet alımları unvan bazlı duyurularla yapılır; KPSS, DHBT, hafızlık ve mezuniyet şartları ilana göre değişebilir.",
     "prepare": "Başvuracağın unvanın mezuniyetini, DHBT/puan türünü, hafızlık veya yeterlik belgesi koşulunu duyurudan kontrol et.",
     "sourceName": "Diyanet İşleri Başkanlığı",
-    "sourceUrl": "https://insankaynaklari.diyanet.gov.tr/"
+    "sourceUrl": "https://insankaynaklari.diyanet.gov.tr/",
+    "related": [
+      "İmam-hatip",
+      "Müezzin-kayyım",
+      "Vaiz",
+      "Kur'an kursu öğreticisi",
+      "Din hizmetleri uzmanı"
+    ]
   },
   {
     "title": "Kültür ve sanat personeli",
@@ -269,7 +514,17 @@
     "entry": "Kültür ve Turizm Bakanlığı, bağlı kurumlar ve üniversiteler farklı unvanlarda alım yapabilir.",
     "prepare": "İstenen bölüm, uzmanlık/sertifika, yabancı dil, KPSS ve saha/seyahat şartlarını kurum ilanıyla karşılaştır.",
     "sourceName": "Kültür ve Turizm Bakanlığı",
-    "sourceUrl": "https://www.ktb.gov.tr/"
+    "sourceUrl": "https://www.ktb.gov.tr/",
+    "related": [
+      "Arkeolog",
+      "Sanat tarihçisi",
+      "Müze araştırmacısı",
+      "Restoratör",
+      "Konservatör",
+      "Grafiker",
+      "Müzisyen / sanatçı",
+      "Tiyatro sanatçısı"
+    ]
   },
   {
     "title": "Spor uzmanlığı ve antrenörlük",
@@ -277,7 +532,11 @@
     "entry": "Gençlik ve Spor Bakanlığı ile bağlı kurumların alımlarında bölüm, antrenörlük belgesi, branş ve KPSS şartları ilana göre belirlenir.",
     "prepare": "Branş ve kademe belgesini, mezuniyet, KPSS, spor özgeçmişi ve görev yeri koşullarını duyurudan doğrula.",
     "sourceName": "Gençlik ve Spor Bakanlığı",
-    "sourceUrl": "https://www.gsb.gov.tr/"
+    "sourceUrl": "https://www.gsb.gov.tr/",
+    "related": [
+      "Antrenör",
+      "Spor uzmanı"
+    ]
   },
   {
     "title": "Çevre ve şehircilik",
@@ -285,7 +544,14 @@
     "entry": "Merkezi yerleştirme veya kurum alımlarıyla farklı teknik unvanlar açılabilir. Bölüm ve mesleki yetki şartları önemlidir.",
     "prepare": "Diploma programı, nitelik kodu, mesleki yetki/oda kaydı ve saha görev şartlarını ilanla kontrol et.",
     "sourceName": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
-    "sourceUrl": "https://csb.gov.tr/"
+    "sourceUrl": "https://csb.gov.tr/",
+    "related": [
+      "Çevre mühendisi",
+      "Çevre koruma teknikeri",
+      "Şehir plancısı",
+      "Mimar",
+      "Peyzaj mimarı"
+    ]
   },
   {
     "title": "Enerji ve maden personeli",
@@ -293,7 +559,17 @@
     "entry": "Bakanlık, bağlı kuruluşlar ve kamu işletmeleri mühendislik/teknik unvanlarda alım yapabilir.",
     "prepare": "İstenen mühendislik dalını, saha/yer altı koşullarını, iş güvenliği belgelerini, KPSS veya kurum sınavını doğrula.",
     "sourceName": "Enerji ve Tabii Kaynaklar Bakanlığı",
-    "sourceUrl": "https://www.enerji.gov.tr/"
+    "sourceUrl": "https://www.enerji.gov.tr/",
+    "related": [
+      "Elektrik mühendisi",
+      "Elektrik-elektronik mühendisi",
+      "Jeoloji mühendisi",
+      "Jeofizik mühendisi",
+      "Maden mühendisi",
+      "Enerji sistemleri mühendisi",
+      "Petrol ve doğalgaz mühendisi",
+      "Nükleer enerji mühendisi"
+    ]
   },
   {
     "title": "Posta ve haberleşme",
@@ -301,7 +577,11 @@
     "entry": "PTT ve ilgili kurumlar kendi personel alım duyurularını yayımlar; tüm pozisyonlar merkezi KPSS ile alınmayabilir.",
     "prepare": "İşverenin statüsünü, çalışma koşullarını, öğrenim, sürücü belgesi ve sınav şartlarını doğrudan kurum duyurusundan kontrol et.",
     "sourceName": "PTT",
-    "sourceUrl": "https://www.ptt.gov.tr/"
+    "sourceUrl": "https://www.ptt.gov.tr/",
+    "related": [
+      "Posta dağıtım görevlisi",
+      "Haberleşme teknikeri"
+    ]
   },
   {
     "title": "Tarım işçisi ve teknisyeni",
@@ -309,7 +589,12 @@
     "entry": "Tarım kurumları ve kamu işletmeleri işçi veya memur statüsünde farklı alımlar yapabilir. Başvuru kanalı statüye göre değişir.",
     "prepare": "İlanın işçi/memur statüsünü, meslek kodunu, eğitim, deneyim, sürücü belgesi ve İŞKUR başvuru koşullarını incele.",
     "sourceName": "İŞKUR",
-    "sourceUrl": "https://www.iskur.gov.tr/"
+    "sourceUrl": "https://www.iskur.gov.tr/",
+    "related": [
+      "Ziraat teknikeri",
+      "Veteriner sağlık teknikeri",
+      "Gıda kontrol görevlisi"
+    ]
   },
   {
     "title": "Laboratuvar ve biyolog",
@@ -317,7 +602,12 @@
     "entry": "Sağlık, tarım, çevre ve araştırma kurumları farklı unvan ve bölüm koşullarıyla alım yapabilir.",
     "prepare": "Mezuniyet programı, laboratuvar deneyimi, mesleki belge, KPSS puan türü ve görev alanını ilanla karşılaştır.",
     "sourceName": "ÖSYM ve ilgili kurum duyuruları",
-    "sourceUrl": "https://www.osym.gov.tr/"
+    "sourceUrl": "https://www.osym.gov.tr/",
+    "related": [
+      "Biyolog",
+      "Laborant",
+      "Tıbbi laboratuvar teknikeri"
+    ]
   },
   {
     "title": "Diş hekimliği",
@@ -325,7 +615,10 @@
     "entry": "Kamuya giriş, Sağlık Bakanlığı alımı veya ilgili merkezi yerleştirme/kurum duyurusuyla yürüyebilir. Diploma ve mesleki tescil şartları önemlidir.",
     "prepare": "Diploma ve tescil, varsa uzmanlık, KPSS/yerleştirme yöntemi ve tercih kılavuzundaki koşulları güncel duyurudan kontrol et.",
     "sourceName": "Sağlık Bakanlığı",
-    "sourceUrl": "https://yhgm.saglik.gov.tr/"
+    "sourceUrl": "https://yhgm.saglik.gov.tr/",
+    "related": [
+      "Diş tabibi"
+    ]
   },
   {
     "title": "Eczacılık",
@@ -333,7 +626,10 @@
     "entry": "Alım yöntemi ve kadro şartları kuruma göre değişir. Eczacılık diploması ve mesleki tescil/ruhsat koşulları aranabilir.",
     "prepare": "Diploma, tescil, KPSS veya kurum alım yöntemi, görev yeri ve özel nitelikleri ilgili ilandan doğrula.",
     "sourceName": "Sağlık Bakanlığı",
-    "sourceUrl": "https://yhgm.saglik.gov.tr/"
+    "sourceUrl": "https://yhgm.saglik.gov.tr/",
+    "related": [
+      "Eczacı"
+    ]
   },
   {
     "title": "Psikolog ve PDR",
@@ -341,6 +637,10 @@
     "entry": "Kadro unvanı ve kabul edilen lisans programı kuruma göre değişir. Sağlık, eğitim, adalet ve sosyal hizmet kurumları farklı şartlar koyabilir.",
     "prepare": "Psikolog ile PDR unvanlarını ayır; tam bölüm adını, görev tanımını, KPSS puan türünü ve varsa özel sertifika şartını kontrol et.",
     "sourceName": "Kariyer Kapısı",
-    "sourceUrl": "https://kariyerkapisi.gov.tr/"
+    "sourceUrl": "https://kariyerkapisi.gov.tr/",
+    "related": [
+      "Psikolog",
+      "Rehber öğretmen / psikolojik danışman"
+    ]
   }
 ]
