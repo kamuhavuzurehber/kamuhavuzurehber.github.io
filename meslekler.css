@@ -17,3 +17,37 @@
 .catalog-item:focus-within{outline:2px solid var(--orange);outline-offset:3px}
 @media(hover:none){.catalog-item:hover{transform:none;box-shadow:none}.catalog-item:hover::after{left:-75%}}
 @media(prefers-reduced-motion:reduce){.catalog-item,.catalog-item::before,.catalog-item::after,.catalog-item h2,.catalog-family,.catalog-item summary{animation:none!important;transition:none!important}.catalog-item:hover{transform:none}}
+
+
+/* Katalog kartları: görünür, belirgin ama hafif hareket */
+@keyframes khCatalogRise {
+  0% { opacity: 0; transform: translate3d(0,22px,0) scale(.975); }
+  65% { opacity: 1; transform: translate3d(0,-2px,0) scale(1.005); }
+  100% { opacity: 1; transform: translate3d(0,0,0) scale(1); }
+}
+.catalog-page .catalog-item {
+  animation: khCatalogRise .62s cubic-bezier(.2,.7,.2,1) both;
+  animation-delay: calc((var(--card-order,0) % 12) * 55ms);
+  transform-origin: 50% 80%;
+  will-change: transform, opacity;
+  box-shadow: 0 3px 12px rgba(16,29,41,.035);
+}
+.catalog-page .catalog-item:hover {
+  transform: translateY(-8px) scale(1.018);
+  box-shadow: 0 18px 34px rgba(16,29,41,.14);
+  border-color: var(--orange);
+  z-index: 2;
+}
+.catalog-page .catalog-item::before {
+  width: 4px;
+  box-shadow: 0 0 14px color-mix(in srgb,var(--orange) 45%,transparent);
+}
+.catalog-page .catalog-item h2 { transition: color .22s ease, transform .22s ease; }
+.catalog-page .catalog-item:hover h2 { transform: translateX(3px); }
+@media (hover:none) {
+  .catalog-page .catalog-item:hover { transform:none; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .catalog-page .catalog-item { animation:none!important; will-change:auto; }
+  .catalog-page .catalog-item:hover { transform:none; }
+}
