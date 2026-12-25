@@ -165,8 +165,8 @@
       "what": "Millî Savunma Üniversitesi üzerinden subay/astsubay yetişme yolu.",
       "pathway": "Subay, astsubay ve uzman erbaş/er statülerinin temin yolları birbirinden ayrıdır. Eğitim, yaş, sağlık, fiziki yeterlilik, askerlik ve sınav şartları ilgili dönem kılavuzunda belirlenir.",
       "route": "özel mevzuat / kurum temini",
-      "sourceName": "MSB Personel Temin",
-      "sourceUrl": "https://personeltemin.msb.gov.tr/",
+      "sourceName": "Millî Savunma Üniversitesi",
+      "sourceUrl": "https://www.msu.edu.tr/",
       "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
     },
     {
@@ -869,8 +869,8 @@
       "what": "Mülki idare amirliği mesleğine giriş süreci.",
       "pathway": "Kariyer mesleklerinde KPSS A puanı ve kurumun yazılı/sözlü sınavı; diğer kadrolarda KPSS B merkezi veya kurum alımı söz konusu olabilir. Her ilanın puan türü ve özel şartı ayrı okunmalıdır.",
       "route": "KPSS A / KPSS B / kurum sınavı",
-      "sourceName": "Kariyer Kapısı",
-      "sourceUrl": "https://kariyerkapisi.gov.tr/",
+      "sourceName": "İçişleri Bakanlığı",
+      "sourceUrl": "https://www.icisleri.gov.tr/",
       "status": "Genel kariyer bilgisi · Güncel ilanla doğrulanmalı"
     },
     {
