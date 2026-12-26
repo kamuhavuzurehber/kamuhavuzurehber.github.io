@@ -4,3 +4,5 @@
 .detail-hero:before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(10,27,42,.96) 0%,rgba(10,27,42,.82) 48%,rgba(10,27,42,.38) 100%),linear-gradient(0deg,rgba(10,27,42,.55),transparent 70%)}
 .detail-hero-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;opacity:.88}
 .detail-hero>*:not(.detail-hero-image){position:relative;z-index:1}
+
+.detail-image-credit{position:relative;z-index:2;margin:10px 0 0;color:#e2e8f0;font-size:11px;font-weight:700;text-shadow:0 1px 4px #000}
