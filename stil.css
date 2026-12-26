@@ -54,3 +54,6 @@ body:not(.home):not(:has(.hero)) main{max-width:980px;margin:0 auto;padding:35px
 .career-card[role="button"]{cursor:pointer}
 .career-card[role="button"]:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
 @media(max-width:600px){.detail-modal{padding:12px}.modal-panel{padding:30px 22px;max-height:calc(100vh - 24px)}.modal-panel h2{font-size:29px}}
+
+/* KamuHavuzu ekosistem köprüsü */
+.kh-community-link{display:inline-flex!important;align-items:center;justify-content:center;gap:9px;padding:10px 16px!important;border:1px solid #d97959!important;border-radius:999px!important;background:#d97959!important;color:#fff!important;text-decoration:none!important;font-size:10px!important;font-weight:850!important;letter-spacing:.1px;white-space:nowrap;box-shadow:0 7px 20px #d9795930;transition:transform .22s,box-shadow .22s,background .22s}.kh-community-link:hover{background:#bd6044!important;color:#fff!important;transform:translateY(-2px);box-shadow:0 11px 26px #d9795945}.kh-community-link b{font-size:15px;font-weight:500}@media(max-width:760px){.site-header nav .kh-community-link,header nav .kh-community-link{align-self:flex-start;margin-top:2px;padding:11px 16px!important;font-size:11px!important}}
