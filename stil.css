@@ -57,3 +57,7 @@ body:not(.home):not(:has(.hero)) main{max-width:980px;margin:0 auto;padding:35px
 
 /* KamuHavuzu ekosistem köprüsü */
 .kh-community-link{display:inline-flex!important;align-items:center;justify-content:center;gap:9px;padding:10px 16px!important;border:1px solid #d97959!important;border-radius:999px!important;background:#d97959!important;color:#fff!important;text-decoration:none!important;font-size:10px!important;font-weight:850!important;letter-spacing:.1px;white-space:nowrap;box-shadow:0 7px 20px #d9795930;transition:transform .22s,box-shadow .22s,background .22s}.kh-community-link:hover{background:#bd6044!important;color:#fff!important;transform:translateY(-2px);box-shadow:0 11px 26px #d9795945}.kh-community-link b{font-size:15px;font-weight:500}@media(max-width:760px){.site-header nav .kh-community-link,header nav .kh-community-link{align-self:flex-start;margin-top:2px;padding:11px 16px!important;font-size:11px!important}}
+
+/* Ana sayfa ekosistem köprüsü: sağ üst sabit konum */
+body.home .site-header>.kh-community-link{position:fixed!important;top:14px;right:18px;z-index:1200;margin:0!important}
+@media(max-width:760px){body.home .site-header>.kh-community-link{top:14px;right:68px;padding:8px 11px!important;font-size:9px!important}}
