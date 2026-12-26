@@ -67,8 +67,18 @@
 @media(max-width:600px){.catalog-page{padding:22px 15px 55px}.catalog-hero{padding:25px 19px;border-radius:18px}.catalog-featured{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.featured-career{min-height:190px;padding:13px}.catalog-families{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.family-tile{min-height:85px;padding:12px}.family-tile strong{font-size:12px}.catalog-controls{grid-template-columns:1fr;padding:15px}.catalog-controls #catalog-result{grid-column:auto}.catalog-grid{grid-template-columns:1fr}.catalog-live-panel{align-items:flex-start;flex-direction:column}.catalog-live-panel a{width:100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){.catalog-item,.family-tile,.featured-career{animation:none!important;transition:none!important}.catalog-item:hover,.family-tile:hover,.featured-career:hover{transform:none}}
 
-/* Meslek kataloğunda görsel/emoji kullanılmaz; sade metin tabanlı profesyonel kartlar. */
-.catalog-media,.family-media,.catalog-role-glyph{display:none!important}
-.catalog-item,.featured-career{padding-top:18px}
-.family-tile{padding-top:15px}
 .catalog-hero .lead{color:#e0eaf0!important}
+
+/* Meslek görselleri: fotoğraf yüklenmezse sembol yerine sade renkli zemin gösterilir. */
+.catalog-media{position:relative;display:block;height:132px;margin:-18px -18px 15px;overflow:hidden;background:linear-gradient(135deg,#173f5d,#477b79)}
+.catalog-media img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .5s}
+.catalog-item:hover .catalog-media img{transform:scale(1.045)}
+.catalog-media>span{position:absolute;left:12px;bottom:10px;color:#fff;font-size:10px;font-weight:850;letter-spacing:.08em;text-shadow:0 1px 5px #0008}
+.catalog-media.media-fallback{background:linear-gradient(135deg,#173f5d,#477b79)}
+.featured-career .catalog-media{height:112px;margin:-17px -17px 13px}
+.featured-career .catalog-media>span{color:#fff}
+.family-tile{padding-right:82px;min-height:100px}
+.family-media{position:absolute;right:10px;top:50%;transform:translateY(-50%);display:block;width:62px;height:62px;overflow:hidden;border-radius:12px;background:linear-gradient(135deg,#173f5d,#477b79)}
+.family-media img{width:100%;height:100%;object-fit:cover;display:block}
+.family-media.media-fallback{background:linear-gradient(135deg,#173f5d,#477b79)}
+@media(max-width:600px){.catalog-media{height:150px}.family-tile{padding-right:72px}.family-media{width:52px;height:52px}}
