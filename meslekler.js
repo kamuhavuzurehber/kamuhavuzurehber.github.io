@@ -2,7 +2,7 @@
 document.addEventListener('DOMContentLoaded',function(){
  var grid=document.getElementById('catalog-grid'),search=document.getElementById('catalog-search'),family=document.getElementById('catalog-family'),route=document.getElementById('catalog-route'),result=document.getElementById('catalog-result'),count=document.getElementById('catalog-count'),featured=document.getElementById('catalog-featured'),familiesBox=document.getElementById('catalog-families');
  if(!grid)return;var records=[];
- function norm(s){return String(s||'').toLocaleLowerCase('tr-TR').normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+ function norm(s){return String(s||'').toLocaleLowerCase('tr-TR').replace(/ı/g,'i').normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
  var initialQ='';try{initialQ=new URLSearchParams(window.location.search).get('q')||'';search.value=initialQ}catch(e){}
  function routeMatches(r,v){if(!v)return true;var s=norm(r.route+' '+r.pathway);if(v==='KPSS')return s.indexOf('kpss')>-1;if(v==='Kurum sınavı')return /kurum sinavi|yazili.sozlu sinav|yarisma sinavi/.test(s);if(v==='Özel mevzuat')return /ozel mevzuat|personel temin kilavuzu/.test(s);if(v==='Akademik ilan')return /akademik|universite/.test(s);if(v==='İŞKUR')return /iskur|kamu isci/.test(s);return true}
  function draw(){var q=norm(search.value),f=family.value,v=route.value,shown=0;grid.querySelectorAll('.catalog-item').forEach(function(el){var r=records[Number(el.dataset.index)],hay=norm(r.title+' '+r.family+' '+r.what+' '+r.pathway+' '+r.sourceName+' '+r.route);var ok=(!q||hay.indexOf(q)>-1)&&(!f||r.family===f)&&routeMatches(r,v);el.hidden=!ok;if(ok)shown++});result.textContent=shown+' meslek gösteriliyor';var no=grid.querySelector('.catalog-empty');if(no)no.hidden=shown!==0}
