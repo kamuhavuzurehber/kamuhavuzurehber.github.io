@@ -68,3 +68,6 @@ body.home .site-header>.kh-community-link{position:fixed!important;top:14px;righ
 
 /* Sade başlıklı sayfalar (polis, yol haritası): dar ekranda menü taşmasın */
 @media(max-width:560px){body>header:not(.site-header){height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;gap:8px}body>header:not(.site-header) nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}}
+
+/* Daha dar masaüstü ekranlarında genişleyen üst menüyü dengede tut */
+@media(min-width:761px) and (max-width:1050px){.site-header nav{gap:12px}.site-header nav a{font-size:10px}.site-header{gap:14px}}
