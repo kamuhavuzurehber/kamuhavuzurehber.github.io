@@ -9144,5 +9144,1283 @@
         "a": "Okutman unvanı 2018'de kaldırıldı. Güncel ilanlarda çoğunlukla öğretim görevlisi ve yabancı dil öğretim görevlisi unvanı kullanılır."
       }
     ]
+  },
+  "kh-064": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2802 sayılı Kanun ve 2025 hâkim/savcı yardımcılığı ilanı; 2026 HMGS duyuruları kontrol edildi",
+    "summary": "Hâkim; bağımsız ve tarafsız yargı yetkisi kapsamında uyuşmazlıkları kanuna göre çözen, delilleri değerlendirerek karar veren yargı mensubudur. Yeni sistemde mesleğe giriş hâkim yardımcılığı ve eğitim süreci üzerinden yürütülür.",
+    "entryType": "Adli veya idari yargı hâkim yardımcılığı giriş sınavı, mülakat ve meslek öncesi eğitim",
+    "education": "Adli yargı için hukuk fakültesi mezuniyeti gerekir. İdari yargıda hukuk fakültesi mezunlarının yanında kanunda sayılan bazı siyasal bilgiler, idari bilimler, iktisat ve maliye alanı mezunlarına sınırlı kontenjan ayrılabilir. Yabancı diploma için denklik/eksik ders koşulları vardır.",
+    "kpss": "KPSS değil, Adli Yargı Hâkim ve Savcı Yardımcılığı veya İdari Yargı Hâkim Yardımcılığı giriş sınavı uygulanır. Hukuk Mesleklerine Giriş Sınavı (HMGS) veya İdari Yargı Ön Sınavı (İYÖS) koşulu, mezuniyet tarihi ve yürürlükteki kanuna göre ayrıca kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak.",
+      "2802 sayılı Kanunda belirtilen yaş şartını taşımak; genel hâkim yardımcılığı yolunda sınav yılının 1 Ocak tarihi esas alınır.",
+      "Adli yargı için hukuk fakültesi mezunu olmak; idari yargıda kanunun izin verdiği sınırlı diğer bölüm kontenjanlarını karşılamak.",
+      "HMGS/İYÖS veya kanundaki geçiş istisnası şartını sağlamak.",
+      "Giriş sınavı, mülakat, sağlık ve güvenlik şartlarını taşımak."
+    ],
+    "specialRequirements": [
+      "Avukatlık mesleğinden adli yargı hâkim-savcı yardımcılığına geçiş ayrı başvuru yoludur; fiilî avukatlık süresi ve yaş koşulu farklı olabilir.",
+      "HMGS/İYÖS zorunluluğu mezuniyet tarihi ve yasal geçiş hükümlerine göre değişebilir; eski mezuniyetler için otomatik aynı şart uygulanmaz.",
+      "Hâkim yardımcılığı sınavı, mülakat ve meslek öncesi eğitim süreçleri tamamlanmadan hâkimlik görevi başlamaz."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Hukuk veya ilgili bölüm diploması",
+        "where": "e-Devlet mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği öğrenim programı."
+      },
+      {
+        "name": "HMGS/İYÖS veya KPSS/ALES sonucu (ilana göre)",
+        "where": "ÖSYM AİS",
+        "note": "Sınav türü ve puan şartı statüye göre değişir."
+      },
+      {
+        "name": "Adli sicil ve beyanlar",
+        "where": "e-Devlet / kurumun başvuru sistemi",
+        "note": "İlgili mevzuat ve ilan."
+      },
+      {
+        "name": "Baro levha kaydı/ruhsat (gerekiyorsa)",
+        "where": "İlgili baro",
+        "note": "Avukatlık şartı bulunan kadrolarda."
+      }
+    ],
+    "applicationSteps": [
+      "2802 sayılı Kanunun güncel hâkim yardımcılığı şartlarını incele.",
+      "Mezuniyet tarihine göre HMGS/İYÖS gerekip gerekmediğini kontrol et.",
+      "Adalet Bakanlığı ilanı ve ÖSYM sınav kılavuzunu takip et.",
+      "ÖSYM AİS üzerinden doğru sınav türüne başvur.",
+      "Yazılı sınav, mülakat ve meslek öncesi eğitim aşamalarını tamamla.",
+      "Atama, görev yeri ve yargı çevresi işlemlerini Bakanlık duyurularından takip et."
+    ],
+    "examStages": [
+      {
+        "name": "HMGS/İYÖS (gerekiyorsa)",
+        "detail": "Hukuk mesleklerine giriş veya idari yargı ön sınavı; muafiyet/geçiş koşulları mevzuata bağlıdır."
+      },
+      {
+        "name": "Yazılı yarışma sınavı",
+        "detail": "Adli veya idari yargı alan bilgisi ve ortak hukuk konuları üzerinden yapılır."
+      },
+      {
+        "name": "Mülakat",
+        "detail": "Bakanlık sınav kurulu tarafından ilgili mevzuattaki ölçütlerle değerlendirme yapılır."
+      },
+      {
+        "name": "Hâkim yardımcılığı eğitimi",
+        "detail": "Meslek öncesi eğitim ve görev stajı süreçleri başarıyla tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Hukuk ve ceza mahkemeleri",
+        "İdare ve vergi mahkemeleri",
+        "Bölge adliye/idare ve yüksek yargıya giden dosya süreçleri"
+      ],
+      "schedule": "Duruşma takvimi, dosya yoğunluğu ve karar yazımı çalışma temposunu etkiler; mesleki hazırlık ve dosya incelemesi mesai dışına taşabilir.",
+      "easy": "Usul ve dosya yönetimi tecrübesi arttıkça duruşma ve karar süreçleri daha sistematik yürütülür.",
+      "hard": "Bağımsız karar sorumluluğu, yoğun dosya yükü, süreler ve insan hayatını etkileyen sonuçlar yüksek dikkat gerektirir.",
+      "responsibilities": [
+        "Anayasa ve kanunlara uygun, bağımsız ve tarafsız karar vermek.",
+        "Tarafların dinlenilmesi ve adil yargılanma güvencelerini korumak.",
+        "Delilleri ve hukuki iddiaları usulüne uygun değerlendirmek.",
+        "Kararları gerekçeli ve zamanında yazmak."
+      ]
+    },
+    "limits": [
+      "Hâkimlik siyasi veya idari talimatla karar verme görevi değildir; bağımsızlık ve tarafsızlık esastır.",
+      "Mesleğe giriş sınavını kazanmak, belirli şehirde görev garantisi vermez."
+    ],
+    "preparation": [
+      "Anayasa, medeni hukuk, ceza hukuku, usul hukuku, idare ve vergi hukukunu planlı çalış.",
+      "HMGS/İYÖS ve giriş sınavı kılavuzlarını ayrı ayrı incele.",
+      "Karar okuma, hukuki gerekçe yazma ve mevzuat yorumlama pratiği yap.",
+      "Mülakat için hukuk gündemi ve mesleki etik konularını takip et."
+    ],
+    "officialSources": [
+      {
+        "name": "2802 sayılı Hâkimler ve Savcılar Kanunu",
+        "url": "https://mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=2802&MevzuatTertip=5&MevzuatTur=1",
+        "why": "Hâkim ve savcı yardımcılığına atanma şartları."
+      },
+      {
+        "name": "ÖSYM 2026 HMGS/İYÖS duyurusu",
+        "url": "https://osym.gov.tr/2026-hmgs2-ile-iyos-basvurularin-alinmasi",
+        "why": "Hukuk mesleklerine giriş ve idari yargı ön sınavı süreçleri."
+      },
+      {
+        "name": "Adalet Bakanlığı Personel Genel Müdürlüğü",
+        "url": "https://pgm.adalet.gov.tr/",
+        "why": "Hâkim/savcı yardımcılığı ve personel alım duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "Sınav başvuruları, kılavuzlar ve sonuçlar."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Hâkim olmak için HMGS şart mı?",
+        "a": "Mezuniyet tarihi ve yasal geçiş hükümlerine göre değişir; güncel 2802 sayılı Kanun ve ÖSYM kılavuzu esas alınmalıdır."
+      },
+      {
+        "q": "KPSS ile hâkim olunur mu?",
+        "a": "Hayır. Hâkim yardımcılığı için özel giriş sınavı ve meslek öncesi eğitim yolu uygulanır."
+      }
+    ]
+  },
+  "kh-065": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2802 sayılı Kanun ve 2025 hâkim/savcı yardımcılığı ilanı; 2026 HMGS duyuruları kontrol edildi",
+    "summary": "Cumhuriyet savcısı; suç şüphesinin öğrenilmesinden itibaren soruşturmayı yürütmek, delilleri toplamak, kamu davası açılıp açılmayacağını değerlendirmek ve kanunla verilen adli görevleri yerine getirmekle sorumlu yargı mensubudur. Yeni sistemde mesleğe giriş savcı yardımcılığı üzerinden yürür.",
+    "entryType": "Adli yargı hâkim ve savcı yardımcılığı giriş sınavı, mülakat ve meslek öncesi eğitim",
+    "education": "Adli yargı için hukuk fakültesi mezuniyeti gerekir. İdari yargıda hukuk fakültesi mezunlarının yanında kanunda sayılan bazı siyasal bilgiler, idari bilimler, iktisat ve maliye alanı mezunlarına sınırlı kontenjan ayrılabilir. Yabancı diploma için denklik/eksik ders koşulları vardır.",
+    "kpss": "KPSS değil, Adli Yargı Hâkim ve Savcı Yardımcılığı veya İdari Yargı Hâkim Yardımcılığı giriş sınavı uygulanır. Hukuk Mesleklerine Giriş Sınavı (HMGS) veya İdari Yargı Ön Sınavı (İYÖS) koşulu, mezuniyet tarihi ve yürürlükteki kanuna göre ayrıca kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak.",
+      "2802 sayılı Kanunda belirtilen yaş şartını taşımak; genel hâkim yardımcılığı yolunda sınav yılının 1 Ocak tarihi esas alınır.",
+      "Adli yargı için hukuk fakültesi mezunu olmak; idari yargıda kanunun izin verdiği sınırlı diğer bölüm kontenjanlarını karşılamak.",
+      "HMGS/İYÖS veya kanundaki geçiş istisnası şartını sağlamak.",
+      "Giriş sınavı, mülakat, sağlık ve güvenlik şartlarını taşımak."
+    ],
+    "specialRequirements": [
+      "Avukatlık mesleğinden adli yargı hâkim-savcı yardımcılığına geçiş ayrı başvuru yoludur; fiilî avukatlık süresi ve yaş koşulu farklı olabilir.",
+      "HMGS/İYÖS zorunluluğu mezuniyet tarihi ve yasal geçiş hükümlerine göre değişebilir; eski mezuniyetler için otomatik aynı şart uygulanmaz.",
+      "Hâkim yardımcılığı sınavı, mülakat ve meslek öncesi eğitim süreçleri tamamlanmadan hâkimlik görevi başlamaz."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Hukuk veya ilgili bölüm diploması",
+        "where": "e-Devlet mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği öğrenim programı."
+      },
+      {
+        "name": "HMGS/İYÖS veya KPSS/ALES sonucu (ilana göre)",
+        "where": "ÖSYM AİS",
+        "note": "Sınav türü ve puan şartı statüye göre değişir."
+      },
+      {
+        "name": "Adli sicil ve beyanlar",
+        "where": "e-Devlet / kurumun başvuru sistemi",
+        "note": "İlgili mevzuat ve ilan."
+      },
+      {
+        "name": "Baro levha kaydı/ruhsat (gerekiyorsa)",
+        "where": "İlgili baro",
+        "note": "Avukatlık şartı bulunan kadrolarda."
+      }
+    ],
+    "applicationSteps": [
+      "2802 sayılı Kanunun güncel hâkim yardımcılığı şartlarını incele.",
+      "Mezuniyet tarihine göre HMGS/İYÖS gerekip gerekmediğini kontrol et.",
+      "Adalet Bakanlığı ilanı ve ÖSYM sınav kılavuzunu takip et.",
+      "ÖSYM AİS üzerinden doğru sınav türüne başvur.",
+      "Yazılı sınav, mülakat ve meslek öncesi eğitim aşamalarını tamamla.",
+      "Atama, görev yeri ve yargı çevresi işlemlerini Bakanlık duyurularından takip et."
+    ],
+    "examStages": [
+      {
+        "name": "HMGS/İYÖS (gerekiyorsa)",
+        "detail": "Hukuk mesleklerine giriş veya idari yargı ön sınavı; muafiyet/geçiş koşulları mevzuata bağlıdır."
+      },
+      {
+        "name": "Yazılı yarışma sınavı",
+        "detail": "Adli veya idari yargı alan bilgisi ve ortak hukuk konuları üzerinden yapılır."
+      },
+      {
+        "name": "Mülakat",
+        "detail": "Bakanlık sınav kurulu tarafından ilgili mevzuattaki ölçütlerle değerlendirme yapılır."
+      },
+      {
+        "name": "Hâkim yardımcılığı eğitimi",
+        "detail": "Meslek öncesi eğitim ve görev stajı süreçleri başarıyla tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Cumhuriyet başsavcılıkları",
+        "Soruşturma büroları ve adli kolluk koordinasyonu",
+        "Duruşma ve kamu davası süreçleri"
+      ],
+      "schedule": "Nöbet, acil soruşturma, gözaltı ve adli işlemler nedeniyle çalışma saatleri değişebilir.",
+      "easy": "Soruşturma iş akışı ve dosya yönetimi tecrübesi arttıkça işlemler daha düzenli yürütülür.",
+      "hard": "Acil kararlar, ağır suç dosyaları, delil güvenliği, mağdur ve şüpheli hakları ile yüksek sorumluluk.",
+      "responsibilities": [
+        "Suç şüphesini hukuka uygun şekilde soruşturmak.",
+        "Lehe ve aleyhe delilleri toplamak ve değerlendirmek.",
+        "Kamu davası açılması veya kovuşturmaya yer olmadığı kararını mevzuata göre değerlendirmek.",
+        "Adli kolluk işlemlerini hukuka uygun biçimde koordine etmek.",
+        "Mağdur, şüpheli ve diğer kişilerin haklarını korumak."
+      ]
+    },
+    "limits": [
+      "Hâkimlik siyasi veya idari talimatla karar verme görevi değildir; bağımsızlık ve tarafsızlık esastır.",
+      "Mesleğe giriş sınavını kazanmak, belirli şehirde görev garantisi vermez."
+    ],
+    "preparation": [
+      "Anayasa, medeni hukuk, ceza hukuku, usul hukuku, idare ve vergi hukukunu planlı çalış.",
+      "HMGS/İYÖS ve giriş sınavı kılavuzlarını ayrı ayrı incele.",
+      "Karar okuma, hukuki gerekçe yazma ve mevzuat yorumlama pratiği yap.",
+      "Mülakat için hukuk gündemi ve mesleki etik konularını takip et."
+    ],
+    "officialSources": [
+      {
+        "name": "2802 sayılı Hâkimler ve Savcılar Kanunu",
+        "url": "https://mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=2802&MevzuatTertip=5&MevzuatTur=1",
+        "why": "Hâkim ve savcı yardımcılığına atanma şartları."
+      },
+      {
+        "name": "ÖSYM 2026 HMGS/İYÖS duyurusu",
+        "url": "https://osym.gov.tr/2026-hmgs2-ile-iyos-basvurularin-alinmasi",
+        "why": "Hukuk mesleklerine giriş ve idari yargı ön sınavı süreçleri."
+      },
+      {
+        "name": "Adalet Bakanlığı Personel Genel Müdürlüğü",
+        "url": "https://pgm.adalet.gov.tr/",
+        "why": "Hâkim/savcı yardımcılığı ve personel alım duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "Sınav başvuruları, kılavuzlar ve sonuçlar."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Savcı olmak için hâkimlik sınavı mı?",
+        "a": "Adli yargı hâkim ve savcı yardımcılığı ortak giriş sınavı yolu uygulanır; tercih ve atama ayrıntıları güncel ilana bağlıdır."
+      },
+      {
+        "q": "Savcılar sadece duruşmaya mı girer?",
+        "a": "Hayır. Soruşturma, delil toplama, adli kolluk koordinasyonu ve kamu davası süreçleri mesleğin önemli parçasıdır."
+      }
+    ]
+  },
+  "kh-066": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "ÖSYM HMGS 2026 ve 1136 sayılı Avukatlık Kanunu süreçleri kontrol edildi",
+    "summary": "Kamu kurumu avukatı; kurumun taraf olduğu davaları takip eder, hukuki görüş ve mütalaa hazırlar, sözleşme ve idari işlemlerin hukuka uygunluğuna katkı verir. İşin kapsamı kurumun teşkilatına ve avukat kadrosunun görev tanımına bağlıdır.",
+    "entryType": "Kurumun avukat kadrosu ilanı, KPSS/kurum sınavı ve avukatlık ruhsatı koşulları",
+    "education": "Hukuk fakültesi lisans mezuniyeti ve avukatlık mesleğini icra için gerekli staj/ruhsat koşulları gerekir. 24 Ekim 2019 sonrası hukuk mezunları için avukatlık stajına başlama öncesinde HMGS şartı, kanuni geçiş hükümleriyle birlikte kontrol edilmelidir.",
+    "kpss": "Kamu avukatlığı ilanlarında KPSS puanı veya kurum sınavı şartı kadroya göre değişir. HMGS, avukatlık mesleğine giriş/ruhsat sürecinin ayrı koşuludur; kamu kadrosu için istenen KPSS veya kurum sınavının yerine geçmez.",
+    "ordinaryRequirements": [
+      "Hukuk fakültesi mezunu olmak.",
+      "Avukatlık ruhsatı veya ilan/kanunun aradığı avukatlık mesleği koşulunu sağlamak.",
+      "İlanın istediği KPSS puan türü, puan yılı ve taban puanını karşılamak.",
+      "Kurumun genel memuriyet şartları ve varsa yaş/deneyim/uzmanlık şartlarını taşımak.",
+      "Kurumun başvuru, mülakat ve belge teslim sürecini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Bazı kamu avukatı kadroları avukatlık ruhsatını başvuru tarihinde zorunlu tutar; diploma tek başına yeterli değildir.",
+      "HMGS ve avukatlık stajı/ruhsat süreci mezuniyet tarihine göre değişebilir.",
+      "Kurumlar hukuk alanı, deneyim, yabancı dil veya belirli hukuk dallarında uzmanlık şartı koyabilir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Hukuk veya ilgili bölüm diploması",
+        "where": "e-Devlet mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği öğrenim programı."
+      },
+      {
+        "name": "HMGS/İYÖS veya KPSS/ALES sonucu (ilana göre)",
+        "where": "ÖSYM AİS",
+        "note": "Sınav türü ve puan şartı statüye göre değişir."
+      },
+      {
+        "name": "Adli sicil ve beyanlar",
+        "where": "e-Devlet / kurumun başvuru sistemi",
+        "note": "İlgili mevzuat ve ilan."
+      },
+      {
+        "name": "Baro levha kaydı/ruhsat (gerekiyorsa)",
+        "where": "İlgili baro",
+        "note": "Avukatlık şartı bulunan kadrolarda."
+      },
+      {
+        "name": "Avukatlık ruhsatı ve baro kaydı",
+        "where": "Ruhsat alınan baro",
+        "note": "İlanın istediği güncel kayıt/ruhsat belgesi."
+      },
+      {
+        "name": "Mesleki deneyim belgesi (istenirse)",
+        "where": "Baro, önceki işveren veya ilgili kurum",
+        "note": "Kurum ilanı deneyim şartı koyarsa."
+      }
+    ],
+    "applicationSteps": [
+      "Kamu kurumunun avukat kadrosu ilanını ve özel şartlarını bul.",
+      "Hukuk diploması, HMGS geçiş koşulu, staj ve ruhsat durumunu kontrol et.",
+      "KPSS veya kurum sınavı şartını ilandan öğren.",
+      "Başvuruyu Kariyer Kapısı veya kurumun gösterdiği sistemden yap.",
+      "Yazılı/sözlü sınav ve belge kontrolü süreçlerini takip et.",
+      "Atama sonrası kurumun dava takip, görüş ve temsil iş akışını öğren."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS/kurum ön değerlendirmesi",
+        "detail": "Puan, ruhsat, mezuniyet ve özel koşullar kontrol edilir."
+      },
+      {
+        "name": "Yazılı veya sözlü sınav",
+        "detail": "Kurumun ilan ettiği hukuk alanları ve değerlendirme ölçütleri uygulanır."
+      },
+      {
+        "name": "Atama",
+        "detail": "Başarı sırası ve belge kontrolü sonrası kurum avukatlığına atama yapılır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İdari ve adli yargıda kurum davaları",
+        "İcra takipleri ve alacak süreçleri",
+        "Sözleşme ve ihale hukuku",
+        "Kurum içi hukuki görüş ve mevzuat incelemesi"
+      ],
+      "schedule": "Duruşma takvimi, dava süreleri ve kurum içi iş akışı çalışma temposunu belirler.",
+      "easy": "Kurum mevzuatı ve standart sözleşme/dava süreçleri öğrenildikçe tekrar eden işler hızlanır.",
+      "hard": "Süre kaçırma riski, çok sayıda dosya, değişen mevzuat ve kurumlar arası koordinasyon zorlayıcıdır.",
+      "responsibilities": [
+        "Kurumun hak ve menfaatlerini hukuka uygun temsil etmek.",
+        "Dava ve icra takiplerini süresinde yürütmek.",
+        "Hukuki görüşleri mevzuata ve içtihada dayalı hazırlamak.",
+        "Kamu yararı, etik ve gizlilik ilkelerine uymak."
+      ]
+    },
+    "limits": [
+      "Kamu avukatı kurumun hukuki temsilini yapar; kurumun karar organı yerine geçmez.",
+      "HMGS, ruhsat, KPSS ve kurum sınavı farklı aşamalardır; birbirinin yerine geçmez."
+    ],
+    "preparation": [
+      "HMGS/ruhsat sürecini mezuniyet tarihine göre kontrol et.",
+      "KPSS veya kurum sınavının hukuk alanı dağılımını incele.",
+      "İdare hukuku, ihale, sözleşme, icra-iflas ve dava usulü alanlarında pratik yap.",
+      "Hukuki mütalaa ve dilekçe yazma becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "ÖSYM 2026 HMGS/2 duyurusu",
+        "url": "https://osym.gov.tr/2026-hmgs2-ile-iyos-basvurularin-alinmasi",
+        "why": "HMGS sınav takvimi ve başvuru."
+      },
+      {
+        "name": "1136 sayılı Avukatlık Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1136.htm",
+        "why": "Avukatlık stajı, ruhsat ve mesleğe kabul."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kamu kurumu avukat kadrosu ilanları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Kamu avukatı olmak için HMGS yeterli mi?",
+        "a": "Hayır. HMGS mesleğe giriş/ruhsat sürecinin parçasıdır; kamu kadrosu için ayrıca ilandaki KPSS veya kurum sınavı ve ruhsat şartı aranabilir."
+      },
+      {
+        "q": "Her hukuk mezunu kamu avukatı ilanına başvurabilir mi?",
+        "a": "Hayır. Ruhsat, KPSS, deneyim ve kurumun özel şartları kontrol edilmelidir."
+      }
+    ]
+  },
+  "kh-067": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "ÖSYM HMGS 2026 ve 1136 sayılı Avukatlık Kanunu süreçleri kontrol edildi",
+    "summary": "Hukuk müşaviri; kamu kurumunun karar, sözleşme, ihale, idari işlem ve uyuşmazlık süreçlerine hukuki görüş sağlayan uzman hukuk personelidir. Kadro bazı kurumlarda avukatlık ruhsatı ve mesleki deneyim, bazılarında hukuk uzmanlığı ve kurum içi kariyer şartlarıyla doldurulabilir.",
+    "entryType": "Kurumun hukuk müşaviri kadro/pozisyon ilanı veya kurum içi görevde yükselme/atama",
+    "education": "Genellikle hukuk fakültesi mezuniyeti aranır. Avukatlık ruhsatı, kamu hizmeti deneyimi, uzmanlık veya yabancı dil koşulları kurumun özel ilanında belirlenir.",
+    "kpss": "Kamu avukatlığı ilanlarında KPSS puanı veya kurum sınavı şartı kadroya göre değişir. HMGS, avukatlık mesleğine giriş/ruhsat sürecinin ayrı koşuludur; kamu kadrosu için istenen KPSS veya kurum sınavının yerine geçmez.",
+    "ordinaryRequirements": [
+      "Hukuk fakültesi mezunu olmak.",
+      "İlanın istediği avukatlık ruhsatı, deneyim ve varsa uzmanlık koşullarını taşımak.",
+      "KPSS veya kurum sınavı şartını ilgili ilana göre sağlamak.",
+      "Genel kamu personeli şartlarını ve başvuru evrakını tamamlamak."
+    ],
+    "specialRequirements": [
+      "Hukuk müşaviri kadrosu her kurumda aynı görev ve giriş şartına sahip değildir; bazıları avukatlık ruhsatı ister, bazıları kurum içi kariyer kadrosu olabilir.",
+      "İhale, sözleşme, idare hukuku veya belirli düzenleyici alanlarda deneyim istenebilir.",
+      "Kadro ilanındaki unvan, derece ve görev tanımını avukat kadrosuyla karıştırma."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Hukuk veya ilgili bölüm diploması",
+        "where": "e-Devlet mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği öğrenim programı."
+      },
+      {
+        "name": "HMGS/İYÖS veya KPSS/ALES sonucu (ilana göre)",
+        "where": "ÖSYM AİS",
+        "note": "Sınav türü ve puan şartı statüye göre değişir."
+      },
+      {
+        "name": "Adli sicil ve beyanlar",
+        "where": "e-Devlet / kurumun başvuru sistemi",
+        "note": "İlgili mevzuat ve ilan."
+      },
+      {
+        "name": "Baro levha kaydı/ruhsat (gerekiyorsa)",
+        "where": "İlgili baro",
+        "note": "Avukatlık şartı bulunan kadrolarda."
+      },
+      {
+        "name": "Avukatlık ruhsatı ve baro kaydı",
+        "where": "Ruhsat alınan baro",
+        "note": "İlanın istediği güncel kayıt/ruhsat belgesi."
+      },
+      {
+        "name": "Mesleki deneyim belgesi (istenirse)",
+        "where": "Baro, önceki işveren veya ilgili kurum",
+        "note": "Kurum ilanı deneyim şartı koyarsa."
+      }
+    ],
+    "applicationSteps": [
+      "Kamu kurumunun avukat kadrosu ilanını ve özel şartlarını bul.",
+      "Hukuk diploması, HMGS geçiş koşulu, staj ve ruhsat durumunu kontrol et.",
+      "KPSS veya kurum sınavı şartını ilandan öğren.",
+      "Başvuruyu Kariyer Kapısı veya kurumun gösterdiği sistemden yap.",
+      "Yazılı/sözlü sınav ve belge kontrolü süreçlerini takip et.",
+      "Atama sonrası kurumun dava takip, görüş ve temsil iş akışını öğren."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS/kurum ön değerlendirmesi",
+        "detail": "Puan, ruhsat, mezuniyet ve özel koşullar kontrol edilir."
+      },
+      {
+        "name": "Yazılı veya sözlü sınav",
+        "detail": "Kurumun ilan ettiği hukuk alanları ve değerlendirme ölçütleri uygulanır."
+      },
+      {
+        "name": "Atama",
+        "detail": "Başarı sırası ve belge kontrolü sonrası kurum avukatlığına atama yapılır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İdari işlem ve düzenleyici kararların hukuki incelemesi",
+        "Sözleşme ve ihale dokümanlarının değerlendirilmesi",
+        "Kurum içi hukuki mütalaa ve mevzuat görüşleri",
+        "Dava ve uyuşmazlık süreçlerinde ilgili hukuk birimiyle koordinasyon"
+      ],
+      "schedule": "Çoğunlukla idari mesai düzeni; ihale, dava ve acil hukuki görüş dönemlerinde yoğunluk artabilir.",
+      "easy": "Kurumun faaliyet alanı ve mevzuat envanteri öğrenildikçe tekrar eden hukuki incelemeler sistematikleşir.",
+      "hard": "Karmaşık mevzuat, kısa görüş süreleri ve kurum kararlarının hukuki sonuçlarına ilişkin sorumluluk.",
+      "responsibilities": [
+        "Kurum faaliyetlerini hukuka uygunluk yönünden incelemek.",
+        "Sözleşme, ihale ve idari işlem süreçlerine hukuki görüş vermek.",
+        "Mevzuat değişikliklerini takip edip ilgili birimleri bilgilendirmek.",
+        "Gizlilik, tarafsızlık ve kamu yararı ilkelerine uymak."
+      ]
+    },
+    "limits": [
+      "Kamu avukatı kurumun hukuki temsilini yapar; kurumun karar organı yerine geçmez.",
+      "HMGS, ruhsat, KPSS ve kurum sınavı farklı aşamalardır; birbirinin yerine geçmez."
+    ],
+    "preparation": [
+      "HMGS/ruhsat sürecini mezuniyet tarihine göre kontrol et.",
+      "KPSS veya kurum sınavının hukuk alanı dağılımını incele.",
+      "İdare hukuku, ihale, sözleşme, icra-iflas ve dava usulü alanlarında pratik yap.",
+      "Hukuki mütalaa ve dilekçe yazma becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "ÖSYM 2026 HMGS/2 duyurusu",
+        "url": "https://osym.gov.tr/2026-hmgs2-ile-iyos-basvurularin-alinmasi",
+        "why": "HMGS sınav takvimi ve başvuru."
+      },
+      {
+        "name": "1136 sayılı Avukatlık Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1136.htm",
+        "why": "Avukatlık stajı, ruhsat ve mesleğe kabul."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kamu kurumu avukat kadrosu ilanları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Hukuk müşaviri olmak için avukatlık ruhsatı şart mı?",
+        "a": "Kurum ve kadro mevzuatına göre değişir; ilan metni belirleyicidir."
+      },
+      {
+        "q": "KPSS gerekiyor mu?",
+        "a": "Kadroya ve kuruma göre KPSS veya kurum içi/özel sınav şartı olabilir."
+      }
+    ]
+  },
+  "kh-068": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "ÖSYM 2026 İcra Müdür ve İcra Müdür Yardımcıları Seçme Sınavı duyurusu kontrol edildi",
+    "summary": "İcra müdür yardımcısı; icra dairelerinde takip, haciz, satış, tahsilat ve dosya işlemlerinin mevzuata uygun yürütülmesinde görev alır. İcra müdürüyle birlikte dairenin günlük işleyişini ve personel/işlem süreçlerini yürütür.",
+    "entryType": "Adalet Bakanlığı açıktan icra müdür ve icra müdür yardımcılığı seçme sınavı veya mevzuata göre görevde yükselme",
+    "education": "İcra müdür ve müdür yardımcılığı sınavında hukuk fakültesi, adalet meslek yüksekokulu, meslek yüksekokullarının adalet bölümü veya adalet meslek eğitimi ön lisans mezuniyeti kabul edilen yollardır; güncel yönetmelik ve sınav kılavuzu esas alınır.",
+    "kpss": "KPSS değil, Adalet Bakanlığı İcra Müdür ve İcra Müdür Yardımcılarını Seçme Sınavı uygulanır. 2026 sınavı ÖSYM tarafından yapılmış, yazılı ve sözlü sınav süreci öngörülmüştür.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak.",
+      "Sınav yılının 1 Ocak günü itibarıyla 35 yaşını doldurmamış olmak (2026 ilanı için).",
+      "Hukuk fakültesi veya ilgili adalet ön lisans programlarından mezun olmak.",
+      "Genel kamu görevi ve adli sicil şartlarını taşımak.",
+      "ÖSYM başvuru ve sınav şartlarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "2026 sınavı 5 Aralık 2026 tarihinde yapılmıştır; başvuru ve sınav tarihleri yeni dönem için yeniden ilan edilir.",
+      "İcra müdür yardımcılığına giriş ile icra müdürlüğüne yükselme/atama yolları mevzuata göre farklılaşabilir.",
+      "Adalet ön lisans programı dışındaki bölümler otomatik kabul edilmez; kılavuzdaki diploma koşulu incelenmelidir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Hukuk veya ilgili bölüm diploması",
+        "where": "e-Devlet mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği öğrenim programı."
+      },
+      {
+        "name": "HMGS/İYÖS veya KPSS/ALES sonucu (ilana göre)",
+        "where": "ÖSYM AİS",
+        "note": "Sınav türü ve puan şartı statüye göre değişir."
+      },
+      {
+        "name": "Adli sicil ve beyanlar",
+        "where": "e-Devlet / kurumun başvuru sistemi",
+        "note": "İlgili mevzuat ve ilan."
+      },
+      {
+        "name": "Baro levha kaydı/ruhsat (gerekiyorsa)",
+        "where": "İlgili baro",
+        "note": "Avukatlık şartı bulunan kadrolarda."
+      }
+    ],
+    "applicationSteps": [
+      "Adalet Bakanlığı ve ÖSYM'nin icra müdür/müdür yardımcılığı ilanını takip et.",
+      "Diploma programı ve yaş şartını kontrol et.",
+      "ÖSYM AİS üzerinden sınav başvurusunu tamamla.",
+      "Yazılı sınav ve sözlü sınav aşamalarını takip et.",
+      "Başarı listesi, belge teslimi ve atama sürecini Bakanlık duyurularından izle."
+    ],
+    "examStages": [
+      {
+        "name": "Yazılı seçme sınavı",
+        "detail": "ÖSYM tarafından hukuk ve icra-iflas mevzuatı ağırlıklı sınav yapılır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "İlgili mevzuat ve ilan uyarınca adayların bilgi ve yeterlilikleri değerlendirilir."
+      },
+      {
+        "name": "Atama ve göreve başlama",
+        "detail": "Başarı sırası, boş kadro ve belge kontrolü doğrultusunda atama yapılır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İcra dairesi takip ve dosya işlemleri",
+        "Haciz ve satış süreçlerinin idari hazırlığı",
+        "Tahsilat, ödeme ve dosya kayıtları",
+        "Vatandaş, avukat ve kurumlarla işlem iletişimi"
+      ],
+      "schedule": "İcra dairesinin yoğunluğuna ve yasal süre takvimine bağlı olarak tempo artabilir.",
+      "easy": "Dosya yönetimi, UYAP ve standart takip prosedürleri öğrenildikçe günlük iş akışı hızlanır.",
+      "hard": "Yüksek dosya hacmi, itiraz ve şikâyetler, para/emanet işlemlerinde hata riski ve yasal süre baskısı.",
+      "responsibilities": [
+        "İcra işlemlerini kanun ve yönetmeliklere uygun yürütmek.",
+        "Dosya, tahsilat ve ödeme kayıtlarını doğru tutmak.",
+        "Taraflara eşit davranmak ve usul güvencelerini korumak.",
+        "İşlem ve kararları yetki sınırları içinde almak."
+      ]
+    },
+    "limits": [
+      "İcra müdür yardımcısı yargısal karar veren hâkim değildir; icra dairesi işlemlerini mevzuat çerçevesinde yürütür.",
+      "İcra işlemlerinde her adım kanuni süre ve usul kurallarına bağlıdır."
+    ],
+    "preparation": [
+      "İcra ve İflas Kanunu, medeni usul ve temel borçlar hukukunu çalış.",
+      "ÖSYM'nin 2026-İcra kılavuzu ve sonraki sınavların konu dağılımını incele.",
+      "UYAP ve icra dairesi işleyişine ilişkin temel kavramları öğren.",
+      "Sınav başvurusu için diploma ve yaş koşullarını erkenden kontrol et."
+    ],
+    "officialSources": [
+      {
+        "name": "ÖSYM 2026 İcra sınavı başvuru duyurusu",
+        "url": "https://www.osym.gov.tr/2026-adalet-bakanligi-icra-mudur-ve-icra-mudur-yardimcilarini-secme-sinavi-basvurularin-alinmasi",
+        "why": "2026 sınav takvimi ve başvuru kanalı."
+      },
+      {
+        "name": "Adalet Bakanlığı Personel Genel Müdürlüğü",
+        "url": "https://pgm.adalet.gov.tr/",
+        "why": "İcra personeli ve atama duyuruları."
+      },
+      {
+        "name": "Adalet Bakanlığı mevzuatı",
+        "url": "https://www.mevzuat.gov.tr/",
+        "why": "İcra personeli sınav/atama yönetmelikleri."
+      }
+    ],
+    "faq": [
+      {
+        "q": "İcra müdür yardımcısı olmak için KPSS gerekir mi?",
+        "a": "2026 açıktan alımında özel seçme sınavı uygulanmıştır; KPSS-B merkezi yerleştirmesi değildir."
+      },
+      {
+        "q": "Hangi bölümler kabul ediliyor?",
+        "a": "Hukuk fakültesi ve ilgili adalet ön lisans programları; kesin liste güncel sınav kılavuzundadır."
+      }
+    ]
+  },
+  "kh-069": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "ÖSYM 2026 İcra Müdür ve İcra Müdür Yardımcıları Seçme Sınavı duyurusu kontrol edildi",
+    "summary": "İcra müdürü; icra dairesinin işlemlerini, personel ve iş akışını, haciz/satış/tahsilat süreçlerini ve mevzuata uygun dosya yönetimini yöneten kamu görevlisidir. İcra müdürlüğüne giriş, açıktan sınav veya mevzuattaki görevde yükselme yollarına göre değişebilir.",
+    "entryType": "Adalet Bakanlığı açıktan icra müdür ve müdür yardımcılığı seçme sınavı veya görevde yükselme/atama",
+    "education": "İcra müdür ve müdür yardımcılığı sınavında hukuk fakültesi, adalet meslek yüksekokulu, meslek yüksekokullarının adalet bölümü veya adalet meslek eğitimi ön lisans mezuniyeti kabul edilen yollardır; güncel yönetmelik ve sınav kılavuzu esas alınır.",
+    "kpss": "KPSS değil, Adalet Bakanlığı İcra Müdür ve İcra Müdür Yardımcılarını Seçme Sınavı uygulanır. 2026 sınavı ÖSYM tarafından yapılmış, yazılı ve sözlü sınav süreci öngörülmüştür.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak.",
+      "Sınav yılının 1 Ocak günü itibarıyla 35 yaşını doldurmamış olmak (2026 ilanı için).",
+      "Hukuk fakültesi veya ilgili adalet ön lisans programlarından mezun olmak.",
+      "Genel kamu görevi ve adli sicil şartlarını taşımak.",
+      "ÖSYM başvuru ve sınav şartlarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "2026 sınavı 5 Aralık 2026 tarihinde yapılmıştır; başvuru ve sınav tarihleri yeni dönem için yeniden ilan edilir.",
+      "İcra müdür yardımcılığına giriş ile icra müdürlüğüne yükselme/atama yolları mevzuata göre farklılaşabilir.",
+      "Adalet ön lisans programı dışındaki bölümler otomatik kabul edilmez; kılavuzdaki diploma koşulu incelenmelidir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Hukuk veya ilgili bölüm diploması",
+        "where": "e-Devlet mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği öğrenim programı."
+      },
+      {
+        "name": "HMGS/İYÖS veya KPSS/ALES sonucu (ilana göre)",
+        "where": "ÖSYM AİS",
+        "note": "Sınav türü ve puan şartı statüye göre değişir."
+      },
+      {
+        "name": "Adli sicil ve beyanlar",
+        "where": "e-Devlet / kurumun başvuru sistemi",
+        "note": "İlgili mevzuat ve ilan."
+      },
+      {
+        "name": "Baro levha kaydı/ruhsat (gerekiyorsa)",
+        "where": "İlgili baro",
+        "note": "Avukatlık şartı bulunan kadrolarda."
+      }
+    ],
+    "applicationSteps": [
+      "Adalet Bakanlığı ve ÖSYM'nin icra müdür/müdür yardımcılığı ilanını takip et.",
+      "Diploma programı ve yaş şartını kontrol et.",
+      "ÖSYM AİS üzerinden sınav başvurusunu tamamla.",
+      "Yazılı sınav ve sözlü sınav aşamalarını takip et.",
+      "Başarı listesi, belge teslimi ve atama sürecini Bakanlık duyurularından izle."
+    ],
+    "examStages": [
+      {
+        "name": "Yazılı seçme sınavı",
+        "detail": "ÖSYM tarafından hukuk ve icra-iflas mevzuatı ağırlıklı sınav yapılır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "İlgili mevzuat ve ilan uyarınca adayların bilgi ve yeterlilikleri değerlendirilir."
+      },
+      {
+        "name": "Atama ve göreve başlama",
+        "detail": "Başarı sırası, boş kadro ve belge kontrolü doğrultusunda atama yapılır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İcra dairesi iş ve personel yönetimi",
+        "Takip, haciz, satış ve tahsilat süreçlerinin denetimi",
+        "Dosya ve emanet hesaplarının kontrolü",
+        "Şikâyet, itiraz ve kurumlar arası koordinasyon"
+      ],
+      "schedule": "İcra dairesinin yoğunluğuna ve yasal süre takvimine bağlı olarak tempo artabilir.",
+      "easy": "Dosya yönetimi, UYAP ve standart takip prosedürleri öğrenildikçe günlük iş akışı hızlanır.",
+      "hard": "Yüksek dosya hacmi, itiraz ve şikâyetler, para/emanet işlemlerinde hata riski ve yasal süre baskısı.",
+      "responsibilities": [
+        "İcra işlemlerini kanun ve yönetmeliklere uygun yürütmek.",
+        "Dosya, tahsilat ve ödeme kayıtlarını doğru tutmak.",
+        "Taraflara eşit davranmak ve usul güvencelerini korumak.",
+        "İşlem ve kararları yetki sınırları içinde almak."
+      ]
+    },
+    "limits": [
+      "İcra müdür yardımcısı yargısal karar veren hâkim değildir; icra dairesi işlemlerini mevzuat çerçevesinde yürütür.",
+      "İcra işlemlerinde her adım kanuni süre ve usul kurallarına bağlıdır."
+    ],
+    "preparation": [
+      "İcra ve İflas Kanunu, medeni usul ve temel borçlar hukukunu çalış.",
+      "ÖSYM'nin 2026-İcra kılavuzu ve sonraki sınavların konu dağılımını incele.",
+      "UYAP ve icra dairesi işleyişine ilişkin temel kavramları öğren.",
+      "Sınav başvurusu için diploma ve yaş koşullarını erkenden kontrol et."
+    ],
+    "officialSources": [
+      {
+        "name": "ÖSYM 2026 İcra sınavı başvuru duyurusu",
+        "url": "https://www.osym.gov.tr/2026-adalet-bakanligi-icra-mudur-ve-icra-mudur-yardimcilarini-secme-sinavi-basvurularin-alinmasi",
+        "why": "2026 sınav takvimi ve başvuru kanalı."
+      },
+      {
+        "name": "Adalet Bakanlığı Personel Genel Müdürlüğü",
+        "url": "https://pgm.adalet.gov.tr/",
+        "why": "İcra personeli ve atama duyuruları."
+      },
+      {
+        "name": "Adalet Bakanlığı mevzuatı",
+        "url": "https://www.mevzuat.gov.tr/",
+        "why": "İcra personeli sınav/atama yönetmelikleri."
+      }
+    ],
+    "faq": [
+      {
+        "q": "İcra müdürü ile müdür yardımcısı aynı sınav mı?",
+        "a": "2026 seçme sınavı icra müdürü ve müdür yardımcısı unvanlarını birlikte kapsıyordu; atama ve yükselme hükümleri güncel yönetmelikten kontrol edilmelidir."
+      }
+    ]
+  },
+  "kh-070": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı uzmanlık mevzuatı ve Adli Tıp Kurumu personel temin kanalları kontrol edildi",
+    "summary": "Adli tıp uzmanı; ölüm, yaralanma, toksikoloji, biyolojik örnek ve diğer tıbbi bulguları bilimsel yöntemlerle değerlendirerek adli mercilere uzman görüşü sunar. Meslek, hekimlik ve adli bilimlerin kesişiminde yüksek tarafsızlık ve raporlama sorumluluğu taşır.",
+    "entryType": "Tıp fakültesi sonrası adli tıp uzmanlık eğitimi; Adli Tıp Kurumu veya sağlık kurumlarının uzman hekim kadro ilanı",
+    "education": "Tıp fakültesi mezuniyeti, TUS ve Adli Tıp uzmanlık eğitimi/uzmanlık belgesi gerekir. Adli Tıp Kurumunda uzmanlık dışı farklı meslek kadroları da bulunabilir; bu rehber yalnızca adli tıp uzman hekimini kapsar.",
+    "kpss": "Adli tıp uzmanlığına giriş TUS ve uzmanlık eğitimi üzerinden yürür; uzman hekim olarak kamu kadrosuna yerleşme ise kurumun ilan ve atama usulüne bağlıdır. KPSS-B tek başına uzmanlık belgesinin yerine geçmez.",
+    "ordinaryRequirements": [
+      "Tıp fakültesi mezunu olmak ve hekimlik yapma koşullarını taşımak.",
+      "TUS ve uzmanlık eğitimini ilgili mevzuata göre tamamlamak.",
+      "Adli tıp uzmanlık belgesi ve gerekli mesleki tescile sahip olmak.",
+      "Adli Tıp Kurumu veya sağlık kurumu ilanındaki özel şartları karşılamak.",
+      "Tarafsızlık, gizlilik ve bilimsel etik yükümlülüklerine uymak."
+    ],
+    "specialRequirements": [
+      "Adli Tıp Kurumu uzman hekim kadrosu ile üniversite/sağlık Bakanlığı adli tıp uzmanı kadrosu farklı işveren ve atama süreçlerine sahip olabilir.",
+      "Adli raporlar yargı sürecinde delil değerlendirmesini etkileyebilir; yöntem, kayıt ve gerekçe titizliği çok önemlidir.",
+      "Bazı görevler otopsi, olay yeri inceleme, laboratuvar veya toksikoloji gibi alt alanlarda uzmanlaşma gerektirir."
+    ],
+    "documents": [
+      {
+        "name": "Tıp fakültesi diploması",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "Hekimlik temel eğitimi."
+      },
+      {
+        "name": "TUS ve uzmanlık belgesi",
+        "where": "ÖSYM ve Sağlık Bakanlığı Tescil birimleri",
+        "note": "Adli tıp uzmanlığı."
+      },
+      {
+        "name": "Uzmanlık tescil belgesi",
+        "where": "Sağlık Bakanlığı",
+        "note": "İlanın istediği uzmanlık kaydı."
+      },
+      {
+        "name": "Kimlik, adli sicil ve başvuru evrakı",
+        "where": "e-Devlet / kurum başvuru sistemi",
+        "note": "İlgili personel ilanına göre."
+      }
+    ],
+    "applicationSteps": [
+      "Tıp fakültesi mezuniyeti sonrası TUS ile Adli Tıp uzmanlık programına yerleş.",
+      "Uzmanlık eğitimini ve uzmanlık sınavını tamamla; uzmanlık tescilini yaptır.",
+      "Adli Tıp Kurumu, Sağlık Bakanlığı ve üniversite uzman hekim ilanlarını takip et.",
+      "İlanın uzmanlık, deneyim, yabancı dil ve görev yeri şartlarını kontrol et.",
+      "Başvuruyu ilanda belirtilen Kariyer Kapısı veya kurum sisteminden yap.",
+      "Atama sonrası adli raporlama, bilirkişilik ve kurumsal prosedürlere uy."
+    ],
+    "examStages": [
+      {
+        "name": "TUS",
+        "detail": "Adli Tıp uzmanlık eğitimine yerleşmek için ÖSYM TUS süreci uygulanır."
+      },
+      {
+        "name": "Uzmanlık eğitimi ve bitirme",
+        "detail": "Uzmanlık eğitimi ve ilgili değerlendirmeler tamamlanır."
+      },
+      {
+        "name": "Kamu uzman kadro başvurusu",
+        "detail": "Kurum ilanında varsa yazılı/sözlü değerlendirme ve belge kontrolü yapılır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Adli otopsi ve ölüm incelemeleri",
+        "Canlı muayene ve yaralanma değerlendirmesi",
+        "Toksikoloji, biyoloji ve laboratuvar incelemeleri",
+        "Adli rapor ve bilirkişi görüşleri"
+      ],
+      "schedule": "Otopsi ve acil adli vakalar nedeniyle nöbet veya mesai dışı görev olabilir; birim ve kurum düzeni belirleyicidir.",
+      "easy": "Standart rapor formatları, bilimsel protokoller ve uzman ekip iş bölümü inceleme süreçlerini düzenler.",
+      "hard": "Travmatik vakalar, adli sorumluluk, raporların hukuki etkisi ve yüksek bilimsel doğruluk ihtiyacı.",
+      "responsibilities": [
+        "Tıbbi bulguları bilimsel yöntemlerle değerlendirmek.",
+        "Adli raporları tarafsız, gerekçeli ve zamanında düzenlemek.",
+        "Örnek ve delil bütünlüğünü korumak.",
+        "Gizlilik, etik ve mevzuat yükümlülüklerine uymak."
+      ]
+    },
+    "limits": [
+      "Adli tıp uzmanı yargısal karar vermez; bilimsel tıbbi görüş sunar.",
+      "Raporun kapsamı, inceleme yöntemi ve delil zinciri mevzuatla belirlenir."
+    ],
+    "preparation": [
+      "Tıp fakültesi, TUS ve adli tıp uzmanlık yolunu planla.",
+      "Patoloji, anatomi, toksikoloji ve adli raporlama alanlarında bilimsel temel oluştur.",
+      "Adli Tıp Kurumu ve Sağlık Bakanlığı uzman kadro duyurularını takip et.",
+      "Bilimsel yazım, tarafsız raporlama ve delil güvenliği ilkelerini öğren."
+    ],
+    "officialSources": [
+      {
+        "name": "ÖSYM TUS",
+        "url": "https://www.osym.gov.tr/",
+        "why": "Tıpta Uzmanlık Eğitimi Giriş Sınavı."
+      },
+      {
+        "name": "Adli Tıp Kurumu",
+        "url": "https://www.atk.gov.tr/",
+        "why": "Adli tıp hizmetleri ve personel duyuruları."
+      },
+      {
+        "name": "Sağlık Bakanlığı YHGM",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Uzman hekim kadro ve atama duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Adli tıp uzmanı olmak için hukuk okumak gerekir mi?",
+        "a": "Hayır. Adli tıp uzmanı hekimdir; tıp fakültesi ve adli tıp uzmanlık eğitimi gerekir."
+      },
+      {
+        "q": "Adli tıp uzmanı hâkim yerine karar verir mi?",
+        "a": "Hayır. Bilimsel tıbbi rapor sunar; hukuki kararı mahkeme verir."
+      }
+    ]
+  },
+  "kh-071": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Adli Destek ve Mağdur Hizmetleri Yönetmeliği ve 2026 Adalet Bakanlığı personel ilanları kontrol edildi",
+    "summary": "Adli destek görevlisi; adli süreçlerde çocuk, mağdur, tanık ve kırılgan durumdaki kişilerin ihtiyaçlarına uygun psikososyal destek, adli görüşme ve yönlendirme hizmetleri sunar. Unvan çoğunlukla psikolog, pedagog veya sosyal çalışmacı kadroları üzerinden istihdam edilir.",
+    "entryType": "Adalet Bakanlığı adli destek ve mağdur hizmetleri müdürlükleri için psikolog/pedagog/sosyal çalışmacı personel ilanı",
+    "education": "Adli Destek ve Mağdur Hizmetleri Yönetmeliği kapsamında adli destek görevlisi olarak psikolog, pedagog ve sosyal çalışmacılar görev yapar. İlgili kadro için psikoloji, çocuk gelişimi/pedagojiye kaynak program veya sosyal hizmet lisans mezuniyeti ve ilanın özel şartları aranır.",
+    "kpss": "KPSS puan türü ve taban puanı pozisyonun öğrenim düzeyi ve ilgili Adalet Bakanlığı ilanında belirlenir. 2026 merkez teşkilatı ilanında psikolog ve sosyal çalışmacı pozisyonları bulunmuştur; her kadronun puan ve mezuniyet koşulu ek tabloda açıklanır.",
+    "ordinaryRequirements": [
+      "Psikolog, pedagog veya sosyal çalışmacı kadrosu için ilgili lisans programından mezun olmak.",
+      "Adalet Bakanlığı ilanındaki KPSS puan türü ve taban puanını sağlamak.",
+      "Genel kamu personeli şartlarını ve yaş/askerlik koşullarını taşımak.",
+      "Gizlilik, çocuk koruma, mağdur hakları ve mesleki etik kurallarına uymak."
+    ],
+    "specialRequirements": [
+      "Adli destek görevlisi tek bir diploma/unvan değildir; yönetmelikte sayılan meslek kadroları üzerinden atanır.",
+      "Çocuk ve mağdurla adli görüşme için ilgili eğitim, yöntem ve görevlendirme koşulları aranabilir.",
+      "Adli görüşme odası, sosyal inceleme ve adli yardım yönlendirmesi farklı uzmanlık süreçleridir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Hukuk veya ilgili bölüm diploması",
+        "where": "e-Devlet mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği öğrenim programı."
+      },
+      {
+        "name": "HMGS/İYÖS veya KPSS/ALES sonucu (ilana göre)",
+        "where": "ÖSYM AİS",
+        "note": "Sınav türü ve puan şartı statüye göre değişir."
+      },
+      {
+        "name": "Adli sicil ve beyanlar",
+        "where": "e-Devlet / kurumun başvuru sistemi",
+        "note": "İlgili mevzuat ve ilan."
+      },
+      {
+        "name": "Baro levha kaydı/ruhsat (gerekiyorsa)",
+        "where": "İlgili baro",
+        "note": "Avukatlık şartı bulunan kadrolarda."
+      },
+      {
+        "name": "Mesleki diploma/alan belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "Psikolog, pedagog veya sosyal çalışmacı kadrosunun ilgili programı."
+      },
+      {
+        "name": "Mesleki eğitim/sertifika (ilan isterse)",
+        "where": "Yetkili eğitim kurumu",
+        "note": "Adli görüşme veya çocuk/mağdur destek eğitimleri; zorunluluk ilanla belirlenir."
+      }
+    ],
+    "applicationSteps": [
+      "Adalet Bakanlığının Personel Genel Müdürlüğü ve Adli Destek ve Mağdur Hizmetleri Dairesi duyurularını takip et.",
+      "Hangi meslek kadrosu üzerinden başvuru yapılacağını ve diploma koşulunu kontrol et.",
+      "KPSS puan türü, görev yeri ve kontenjanı ek tablodan doğrula.",
+      "Kariyer Kapısı veya ilanın gösterdiği sistemden başvur.",
+      "Sözlü/uygulamalı sınav ve belge kontrollerini tamamla.",
+      "Atama sonrası mesleki eğitim, adli görüşme ve raporlama prosedürlerine uy."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS ve diploma ön değerlendirmesi",
+        "detail": "İlgili meslek kadrosu ve nitelik şartları incelenir."
+      },
+      {
+        "name": "Sözlü/uygulamalı sınav",
+        "detail": "İlan ve Adalet Bakanlığı mevzuatında öngörülen değerlendirme yapılır."
+      },
+      {
+        "name": "Atama ve görevlendirme",
+        "detail": "Başarı, belge ve güvenlik kontrolleri sonrası ilgili adli destek biriminde görevlendirme yapılır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Adli görüşme odaları",
+        "Çocuk ve mağdur destek süreçleri",
+        "Sosyal inceleme ve psikososyal değerlendirme",
+        "Aile mahkemeleri ve Cumhuriyet başsavcılıklarıyla koordinasyon"
+      ],
+      "schedule": "Adli dosya takvimi, görüşme randevuları ve acil koruma ihtiyaçlarına göre değişir.",
+      "easy": "Standart görüşme protokolleri ve ekip koordinasyonu hizmet akışını kolaylaştırır.",
+      "hard": "Travmatik olay anlatıları, çocuk ve mağdur hassasiyeti, gizlilik ve yoğun dosya takibi.",
+      "responsibilities": [
+        "Mağdur ve çocukların ihtiyaçlarına uygun psikososyal destek sağlamak.",
+        "Adli görüşmeleri yaş ve gelişim düzeyine uygun yürütmek.",
+        "Sosyal inceleme raporlarını mevzuat ve etik çerçevede hazırlamak.",
+        "Kişisel verileri ve görüşme gizliliğini korumak.",
+        "Gerekli durumlarda uygun destek ve koruma hizmetlerine yönlendirmek."
+      ]
+    },
+    "limits": [
+      "Adli destek görevlisi hukuki karar vermez ve terapi/klinik müdahale yetkisi kendi mesleki yeterliliğinin dışına çıkamaz.",
+      "Görüşmelerin amacı, kapsamı ve rapor paylaşımı ilgili yönetmelikle sınırlıdır."
+    ],
+    "preparation": [
+      "İlgili meslek lisans programı ve KPSS şartını tamamla.",
+      "Adli Destek ve Mağdur Hizmetleri Yönetmeliğini oku.",
+      "Çocuk hakları, mağdur hakları, travma bilgisi, görüşme ve raporlama becerilerini geliştir.",
+      "Gizlilik, tarafsızlık ve etik ilkeleri öğren."
+    ],
+    "officialSources": [
+      {
+        "name": "Adli Destek ve Mağdur Hizmetleri Yönetmeliği",
+        "url": "https://mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=38565&MevzuatTertip=5&MevzuatTur=7",
+        "why": "Adli destek görevlilerinin psikolog, pedagog ve sosyal çalışmacı statüsünü ve hizmetlerini tanımlar."
+      },
+      {
+        "name": "Adalet Bakanlığı Personel Genel Müdürlüğü – 2026 merkez personel ilanı",
+        "url": "https://pgm.adalet.gov.tr/Home/SayfaDetay/2026sozlesmelimerkez",
+        "why": "Psikolog ve sosyal çalışmacı pozisyonları için 2026 ilan örneği."
+      },
+      {
+        "name": "Adalet Bakanlığı Adli Destek ve Mağdur Hizmetleri Dairesi",
+        "url": "https://magdur.adalet.gov.tr/",
+        "why": "Adli destek hizmetlerinin kurumsal açıklamaları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru kanalı."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Adli destek görevlisi olmak için hangi bölüm gerekir?",
+        "a": "Yönetmelikte psikolog, pedagog ve sosyal çalışmacı kadroları üzerinden hizmet verilir; her kadronun mezuniyet şartı ayrıdır."
+      },
+      {
+        "q": "Adli destek görevlisi avukat mı?",
+        "a": "Hayır. Psikososyal ve adli destek hizmeti sunan uzman personeldir."
+      }
+    ]
+  },
+  "kh-072": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Ceza infaz kurumu görev mevzuatı ve 2026 Adalet Bakanlığı personel alım sistemi kontrol edildi",
+    "summary": "Ceza infaz kurumu psikoloğu; hükümlü ve tutukluların psikososyal ihtiyaçlarının değerlendirilmesi, iyileştirme ve topluma yeniden kazandırma çalışmalarında uzmanlık hizmeti sunar. Psikososyal değerlendirme, psikolojik görüşme, risk ve ihtiyaç belirleme, bireysel/grup programları ve iyileştirme çalışmalarına katkı sağlar.",
+    "entryType": "Ceza ve Tevkifevleri Genel Müdürlüğü sözleşmeli personel ilanı veya ilgili kurum uzman personel alımı",
+    "education": "Psikoloji lisans mezuniyeti gerekir; klinik psikolog unvanı gerektiren işlemler ayrıca ilgili mevzuat ve yetkinlik koşullarına tabidir.",
+    "kpss": "KPSS puan türü ve taban puanı ilgili CTE ilanında pozisyonun öğrenim düzeyine göre belirlenir. 2026 personel alımında İKM ve farklı unvanlar için ayrı KPSS şartları uygulanmıştır; psikolog ve sosyal çalışmacı kadroları için yeni ilan ek tablosu esas alınmalıdır.",
+    "ordinaryRequirements": [
+      "İlgili lisans programından mezun olmak.",
+      "İlanın belirttiği KPSS puan türü ve taban puanını sağlamak.",
+      "657 sayılı Kanun ve sözleşmeli personel genel şartlarını taşımak.",
+      "Ceza infaz kurumu ortamında görev yapmaya engel sağlık durumu bulunmamak.",
+      "Güvenlik/arşiv araştırması ve kurumun özel koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Ceza infaz kurumu psikoloğu ile sosyal çalışmacısının görevleri ve mesleki müdahale sınırları farklıdır.",
+      "Kurum ortamı güvenlik kuralları, ziyaretçi/mahpus mahremiyeti ve çok disiplinli ekip çalışması gerektirir.",
+      "Kadro, görev yeri, vardiya ve KPSS şartları her CTE ilanında yeniden kontrol edilmelidir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Lisans diploması",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "Psikoloji veya Sosyal Hizmet lisans programı."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili puan türü ve yıl."
+      },
+      {
+        "name": "Adli sicil ve askerlik beyanı",
+        "where": "e-Devlet / kurum sistemi",
+        "note": "İlanın istediği kapsam."
+      },
+      {
+        "name": "Mesleki sertifika/deneyim belgesi (istenirse)",
+        "where": "Yetkili kurum veya önceki işveren",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      }
+    ],
+    "applicationSteps": [
+      "CTE personel alım duyurusunda psikolog veya sosyal çalışmacı pozisyonunun açılıp açılmadığını kontrol et.",
+      "İlan ekindeki mezuniyet, KPSS ve görev yeri koşullarını incele.",
+      "e-Devlet/Kariyer Kapısı üzerinden ilanın gösterdiği başvuru ekranını kullan.",
+      "Sözlü sınav ve belge kontrolü duyurularını ilgili adalet komisyonundan takip et.",
+      "Atama sonrası ceza infaz kurumu güvenlik, etik ve mesleki çalışma prosedürlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS ve belge değerlendirmesi",
+        "detail": "Puan, diploma ve genel şartlar incelenir."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "İlgili CTE ilanında belirlenen mesleki bilgi ve değerlendirme ölçütleri uygulanır."
+      },
+      {
+        "name": "Güvenlik ve atama",
+        "detail": "Arşiv araştırması, sağlık ve belge süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Bireysel psikolojik değerlendirme ve görüşme",
+        "Bağımlılık, öfke kontrolü ve uyum programları",
+        "İyileştirme kurulları ve tahliye sonrası hazırlık",
+        "Kriz ve psikososyal destek çalışmaları"
+      ],
+      "schedule": "Kurumun çalışma ve ziyaret düzenine göre planlanır; acil olaylar, kurul toplantıları ve programlar mesai düzenini etkileyebilir.",
+      "easy": "Standart değerlendirme, kayıt ve iyileştirme programları ekip içinde düzenli takip edilebilir.",
+      "hard": "Kapalı kurum ortamı, travmatik yaşam öyküleri, güvenlik prosedürleri, yüksek vaka yükü ve gizlilik sorumluluğu.",
+      "responsibilities": [
+        "Psikososyal değerlendirme, psikolojik görüşme, risk ve ihtiyaç belirleme, bireysel/grup programları ve iyileştirme çalışmalarına katkı sağlar.",
+        "Mesleki etik, insan hakları ve mahremiyet ilkelerini korumak.",
+        "Kurum personeli ve ilgili kamu kurumlarıyla koordinasyon kurmak.",
+        "Değerlendirme ve müdahaleleri kayıt altına almak."
+      ]
+    },
+    "limits": [
+      "Psikolog ve sosyal çalışmacı görevleri kendi mesleki yetkinlik ve mevzuat sınırları içindedir.",
+      "Güvenlik ve infaz kararları kurumun yetkili idari personeline aittir; uzmanlar mesleki görüş sunar."
+    ],
+    "preparation": [
+      "İlgili lisans programı ve KPSS koşulunu kontrol et.",
+      "İnfaz mevzuatı, insan hakları, travma, bağımlılık ve psikososyal destek alanlarında temel bilgi edin.",
+      "Ceza infaz kurumu çalışma ortamı ve güvenlik prosedürlerini öğren.",
+      "Raporlama, etik ve kriz iletişimi becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Adalet Bakanlığı CTE",
+        "url": "https://cte.adalet.gov.tr/",
+        "why": "Ceza infaz kurumu personel ilanları ve görev alanları."
+      },
+      {
+        "name": "Adalet Bakanlığı Personel Genel Müdürlüğü",
+        "url": "https://pgm.adalet.gov.tr/",
+        "why": "Personel alım duyuruları."
+      },
+      {
+        "name": "Ceza infaz kurumu psikolog ve sosyal çalışmacı görev düzenlemeleri",
+        "url": "https://mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=38662&MevzuatTertip=5&MevzuatTur=7",
+        "why": "Psikolog ve sosyal çalışmacı görev örnekleri."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "İlanın yönlendirdiği başvuru sistemi."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Ceza infaz kurumu psikoloğu olmak için psikoloji mezunu olmak yeterli mi?",
+        "a": "Lisans mezuniyetinin yanında KPSS, ilan özel şartları ve güvenlik/sağlık koşulları da aranır."
+      },
+      {
+        "q": "Sosyal çalışmacı ile psikolog aynı işi mi yapar?",
+        "a": "Hayır. Mesleki eğitimleri ve görev kapsamları farklıdır; birlikte disiplinler arası çalışabilirler."
+      }
+    ]
+  },
+  "kh-073": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Ceza infaz kurumu görev mevzuatı ve 2026 Adalet Bakanlığı personel alım sistemi kontrol edildi",
+    "summary": "Ceza infaz kurumu sosyal çalışmacısı; hükümlü ve tutukluların psikososyal ihtiyaçlarının değerlendirilmesi, iyileştirme ve topluma yeniden kazandırma çalışmalarında uzmanlık hizmeti sunar. Hükümlü/tutukluların aile, sosyal çevre, ekonomik ve toplumsal ihtiyaçlarını değerlendirir; sosyal inceleme, destek planı ve topluma yeniden uyum çalışmalarını yürütür.",
+    "entryType": "Ceza ve Tevkifevleri Genel Müdürlüğü sözleşmeli personel ilanı veya ilgili kurum uzman personel alımı",
+    "education": "Sosyal Hizmet lisans programı mezuniyeti gerekir.",
+    "kpss": "KPSS puan türü ve taban puanı ilgili CTE ilanında pozisyonun öğrenim düzeyine göre belirlenir. 2026 personel alımında İKM ve farklı unvanlar için ayrı KPSS şartları uygulanmıştır; psikolog ve sosyal çalışmacı kadroları için yeni ilan ek tablosu esas alınmalıdır.",
+    "ordinaryRequirements": [
+      "İlgili lisans programından mezun olmak.",
+      "İlanın belirttiği KPSS puan türü ve taban puanını sağlamak.",
+      "657 sayılı Kanun ve sözleşmeli personel genel şartlarını taşımak.",
+      "Ceza infaz kurumu ortamında görev yapmaya engel sağlık durumu bulunmamak.",
+      "Güvenlik/arşiv araştırması ve kurumun özel koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Ceza infaz kurumu psikoloğu ile sosyal çalışmacısının görevleri ve mesleki müdahale sınırları farklıdır.",
+      "Kurum ortamı güvenlik kuralları, ziyaretçi/mahpus mahremiyeti ve çok disiplinli ekip çalışması gerektirir.",
+      "Kadro, görev yeri, vardiya ve KPSS şartları her CTE ilanında yeniden kontrol edilmelidir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Lisans diploması",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "Psikoloji veya Sosyal Hizmet lisans programı."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili puan türü ve yıl."
+      },
+      {
+        "name": "Adli sicil ve askerlik beyanı",
+        "where": "e-Devlet / kurum sistemi",
+        "note": "İlanın istediği kapsam."
+      },
+      {
+        "name": "Mesleki sertifika/deneyim belgesi (istenirse)",
+        "where": "Yetkili kurum veya önceki işveren",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      }
+    ],
+    "applicationSteps": [
+      "CTE personel alım duyurusunda psikolog veya sosyal çalışmacı pozisyonunun açılıp açılmadığını kontrol et.",
+      "İlan ekindeki mezuniyet, KPSS ve görev yeri koşullarını incele.",
+      "e-Devlet/Kariyer Kapısı üzerinden ilanın gösterdiği başvuru ekranını kullan.",
+      "Sözlü sınav ve belge kontrolü duyurularını ilgili adalet komisyonundan takip et.",
+      "Atama sonrası ceza infaz kurumu güvenlik, etik ve mesleki çalışma prosedürlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS ve belge değerlendirmesi",
+        "detail": "Puan, diploma ve genel şartlar incelenir."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "İlgili CTE ilanında belirlenen mesleki bilgi ve değerlendirme ölçütleri uygulanır."
+      },
+      {
+        "name": "Güvenlik ve atama",
+        "detail": "Arşiv araştırması, sağlık ve belge süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Sosyal inceleme ve ihtiyaç değerlendirmesi",
+        "Aile ve sosyal çevreyle iletişim",
+        "Sosyal yardım ve kamu hizmetlerine yönlendirme",
+        "Tahliye öncesi ve sonrası topluma uyum planı"
+      ],
+      "schedule": "Kurumun çalışma ve ziyaret düzenine göre planlanır; acil olaylar, kurul toplantıları ve programlar mesai düzenini etkileyebilir.",
+      "easy": "Standart değerlendirme, kayıt ve iyileştirme programları ekip içinde düzenli takip edilebilir.",
+      "hard": "Ağır sosyal vakalar, aile sorunları, kurum güvenlik prosedürleri, çok sayıda vaka ve kurumlar arası koordinasyon.",
+      "responsibilities": [
+        "Hükümlü/tutukluların aile, sosyal çevre, ekonomik ve toplumsal ihtiyaçlarını değerlendirir; sosyal inceleme, destek planı ve topluma yeniden uyum çalışmalarını yürütür.",
+        "Mesleki etik, insan hakları ve mahremiyet ilkelerini korumak.",
+        "Kurum personeli ve ilgili kamu kurumlarıyla koordinasyon kurmak.",
+        "Değerlendirme ve müdahaleleri kayıt altına almak."
+      ]
+    },
+    "limits": [
+      "Psikolog ve sosyal çalışmacı görevleri kendi mesleki yetkinlik ve mevzuat sınırları içindedir.",
+      "Güvenlik ve infaz kararları kurumun yetkili idari personeline aittir; uzmanlar mesleki görüş sunar."
+    ],
+    "preparation": [
+      "İlgili lisans programı ve KPSS koşulunu kontrol et.",
+      "İnfaz mevzuatı, insan hakları, travma, bağımlılık ve psikososyal destek alanlarında temel bilgi edin.",
+      "Ceza infaz kurumu çalışma ortamı ve güvenlik prosedürlerini öğren.",
+      "Raporlama, etik ve kriz iletişimi becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Adalet Bakanlığı CTE",
+        "url": "https://cte.adalet.gov.tr/",
+        "why": "Ceza infaz kurumu personel ilanları ve görev alanları."
+      },
+      {
+        "name": "Adalet Bakanlığı Personel Genel Müdürlüğü",
+        "url": "https://pgm.adalet.gov.tr/",
+        "why": "Personel alım duyuruları."
+      },
+      {
+        "name": "Ceza infaz kurumu psikolog ve sosyal çalışmacı görev düzenlemeleri",
+        "url": "https://mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=38662&MevzuatTertip=5&MevzuatTur=7",
+        "why": "Psikolog ve sosyal çalışmacı görev örnekleri."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "İlanın yönlendirdiği başvuru sistemi."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Ceza infaz kurumu psikoloğu olmak için psikoloji mezunu olmak yeterli mi?",
+        "a": "Lisans mezuniyetinin yanında KPSS, ilan özel şartları ve güvenlik/sağlık koşulları da aranır."
+      },
+      {
+        "q": "Sosyal çalışmacı ile psikolog aynı işi mi yapar?",
+        "a": "Hayır. Mesleki eğitimleri ve görev kapsamları farklıdır; birlikte disiplinler arası çalışabilirler."
+      }
+    ]
   }
 }
