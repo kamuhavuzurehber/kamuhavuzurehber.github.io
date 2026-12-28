@@ -747,5 +747,898 @@
         "a": "Hayır. Zabıta belediyenin görev ve yetki alanında çalışan yerel idare personelidir; genel kollukla aynı yetkilere sahip değildir."
       }
     ]
+  },
+  "kh-001": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 PMYO resmî giriş duyurusu ve Polis Akademisi kaynakları kontrol edildi",
+    "summary": "Polis memuru; Emniyet Genel Müdürlüğü teşkilatında kamu düzeni ve güvenliğinin korunması, suçun önlenmesi, olaylara müdahale, trafik ve asayiş hizmetleri gibi alanlarda görev yapar. Polislik tek bir masa başı iş değildir; birim, şehir, vardiya ve görev yerine göre saha riski ve çalışma temposu önemli ölçüde değişir.",
+    "entryType": "Polis Akademisi üzerinden PMYO, POMEM veya ilgili mevzuatta açılan diğer polis eğitim programları",
+    "education": "PMYO yolu lise ve dengi okul mezunlarına yöneliktir; eğitimini başarıyla tamamlayanlar polis memuru olarak atanır. POMEM yolu ön lisans/lisans mezunlarına yönelik dönemsel alımlarla açılır. Her dönem hangi mezuniyetin, sınavın ve kontenjanın kabul edildiği ilanla belirlenir.",
+    "kpss": "PMYO için KPSS değil, ilgili yılın YKS-TYT puanı kullanılır. 2026 PMYO duyurusunda TYT ham puan şartı ve özel kontenjan koşulları ayrıca açıklanmıştır. POMEM alımlarında ise ilgili dönem kılavuzunda belirtilen KPSS puan türü/yılı ve taban puan esas alınır; PMYO şartlarını POMEM'e taşımayın.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak.",
+      "Başvurulan PMYO/POMEM programının ilan ettiği mezuniyet şartını taşımak.",
+      "İlgili yılın TYT veya KPSS puan şartını sağlamak.",
+      "Polis eğitim kurumları için yürürlükteki sağlık, yaş, fiziki yeterlilik ve güvenlik koşullarını karşılamak.",
+      "Silah taşımaya ve silahlı görev yapmaya hukuki/sağlık yönünden engeli bulunmamak.",
+      "İlan ve Polis Akademisi mevzuatında belirtilen diğer şartları taşımak."
+    ],
+    "specialRequirements": [
+      "2026 PMYO duyurusunda lise mezuniyeti, TYT puanı, yaş, boy ve beden kitle indeksi gibi ölçütler ilan özelinde düzenlenmiştir; bu değerler sonraki dönem için otomatik geçerli değildir.",
+      "POMEM'de mezuniyet, KPSS, yaş, boy-kilo, sağlık ve kontenjan koşulları dönem kılavuzundan kontrol edilir.",
+      "Sağlık şartları Polis Akademisi sağlık yönetmeliği ve ilgili sağlık kurulu değerlendirmesine tabidir; internet listelerinden kendine kesin elenme/uygunluk sonucu çıkarma.",
+      "Ön sağlık, fiziki yeterlilik, mülakat ve eğitim aşamalarının sırası ve değerlendirme biçimi programa göre değişebilir."
+    ],
+    "documents": [
+      {
+        "name": "T.C. kimlik ve başvuru bilgileri",
+        "where": "e-Devlet / kimlik kartı",
+        "note": "Kimlik ve iletişim bilgilerinin başvuru ekranıyla uyumlu olması."
+      },
+      {
+        "name": "Mezuniyet belgesi",
+        "where": "e-Devlet mezuniyet belgesi veya mezun olunan okul",
+        "note": "İlanın istediği öğrenim düzeyi ve program."
+      },
+      {
+        "name": "Sınav/puan belgesi",
+        "where": "ÖSYM AİS veya ilgili sınav kurumu",
+        "note": "Yalnızca ilgili alım kılavuzunun istediği sınav ve puan türü."
+      },
+      {
+        "name": "Askerlik durum belgesi (gerekiyorsa)",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "Erkek adaylar için ilgili temin statüsünün şartlarına göre."
+      },
+      {
+        "name": "Adli sicil ve arşiv kaydı",
+        "where": "e-Devlet – Adli Sicil Kaydı",
+        "note": "Kılavuzun istediği kapsam ve tarihte."
+      },
+      {
+        "name": "Sağlık ve fiziki yeterlilik belgeleri",
+        "where": "Yetkili sağlık kuruluşu / kurumun sevk edeceği hastane",
+        "note": "Önceden özel rapor alma; hangi aşamada ve hangi formatta istendiğini kılavuzdan doğrula."
+      }
+    ],
+    "applicationSteps": [
+      "Polis Akademisinin resmî duyurularında PMYO/POMEM başvuru ilanını ve ek kılavuzu bul.",
+      "Önce hangi yoldan başvurabileceğini belirle: lise mezunu için PMYO; ön lisans/lisans mezunu için ilgili dönem açılmışsa POMEM.",
+      "İlanın mezuniyet, sınav, yaş, boy-kilo, sağlık ve güvenlik şartlarını kendi belgelerinle tek tek karşılaştır.",
+      "Başvuruyu yalnızca ilanda gösterilen Polis Akademisi/e-Devlet ekranından, son gün ve saatten önce tamamla.",
+      "Ön sağlık ve fiziki yeterlilik sınavına, ilandaki kıyafet/evrak talimatına uygun katıl.",
+      "Mülakat, sağlık kurulu, güvenlik soruşturması/arşiv araştırması ve eğitim sürecine ilişkin duyuruları resmî kanaldan takip et.",
+      "Eğitim ve başarı şartlarını tamamlayan adayların atama işlemleri ilgili mevzuat ve kontenjana göre yürütülür."
+    ],
+    "examStages": [
+      {
+        "name": "Başvuru ve ön değerlendirme",
+        "detail": "Programın eğitim, sınav puanı, yaş ve diğer başvuru şartları kontrol edilir."
+      },
+      {
+        "name": "Ön sağlık ve fiziki yeterlilik",
+        "detail": "Adayın sağlık/fiziki koşulları ve ilgili programın parkur veya yeterlilik ölçütleri kontrol edilir; puanlama ve barajlar dönem kılavuzunda açıklanır."
+      },
+      {
+        "name": "Sözlü mülakat",
+        "detail": "İlgili programın mevzuatında tanımlanan ölçütlerle yapılır; değerlendirme başlıkları ve başarı eşiği güncel kılavuzdan okunmalıdır."
+      },
+      {
+        "name": "Sağlık kurulu ve güvenlik süreçleri",
+        "detail": "Başarılı adayların sağlık şartları ve mevzuatta öngörülen güvenlik/arşiv süreçleri tamamlanır."
+      },
+      {
+        "name": "Eğitim ve atama",
+        "detail": "Polis eğitim kurumunda başarıyla eğitim tamamlanması, ilgili statüye atama için gereklidir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Asayiş ve devriye hizmetleri",
+        "Trafik denetimi ve trafik olayları",
+        "Çocuk, aile, narkotik, kaçakçılık veya siber gibi uzmanlık birimleri (birim ve atama şartına göre)",
+        "Toplumsal olay, koruma, olay yeri ve önleyici hizmetler"
+      ],
+      "schedule": "Vardiya, gece, hafta sonu ve resmî tatil çalışması görülebilir. Çalışma düzeni görev yapılan birim ve amirlik planına göre değişir.",
+      "easy": "Ekip çalışması, hizmet içi eğitim ve birim tecrübesi görevlerin daha sistemli yürütülmesini sağlar.",
+      "hard": "Riskli olaylar, vardiya düzensizliği, yüksek dikkat ihtiyacı, vatandaşla gerilimli temas ve fiziksel/psikolojik yük işin zor taraflarıdır.",
+      "responsibilities": [
+        "Kanun ve amir talimatları çerçevesinde kamu düzeni ve güvenliğini sağlamak.",
+        "Kişilerin temel haklarına, ölçülülük ve hukuka uygunluk ilkelerine uymak.",
+        "Olayları usulüne uygun kayıt altına almak ve delil güvenliğini korumak.",
+        "Vatandaşla tarafsız ve saygılı iletişim kurmak.",
+        "Yetki sınırlarını aşmamak ve gerektiğinde sağlık/acil yardım birimleriyle koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Polislikte yetkiler kanunla sınırlıdır; arama, yakalama, zor kullanma ve kimlik kontrolü gibi işlemler kendi kanuni şartlarına tabidir.",
+      "Mesleğe kabul, tek başına belirli bir şubede veya şehirde görev garantisi vermez."
+    ],
+    "preparation": [
+      "PMYO hedefinde TYT; POMEM hedefinde ilgili dönem KPSS koşuluna çalış.",
+      "Koşu, çeviklik ve temel kuvveti kademeli geliştir; sakatlanma riskini artıran ani yüklenmelerden kaçın.",
+      "Sağlık şartlarını resmî yönetmelikten incele; teşhis ve uygunluk kararını yetkili sağlık kurulu verir.",
+      "Mülakat için güncel kamu gündemi, temel anayasa bilgisi, iletişim ve kendini ifade etme becerisi geliştir.",
+      "Başvuru takvimini ve belge duyurularını yalnızca pa.edu.tr üzerinden izle."
+    ],
+    "officialSources": [
+      {
+        "name": "2026 PMYO giriş sınavı duyurusu – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260807.pdf",
+        "why": "2026 PMYO öğrenci alımı ve o döneme ait koşullar."
+      },
+      {
+        "name": "Polis Akademisi Başkanlığı",
+        "url": "https://pa.edu.tr/",
+        "why": "PMYO/POMEM ve diğer polis eğitim programlarının güncel duyuruları."
+      },
+      {
+        "name": "Polis Akademisi İç Güvenlik Fakültesi",
+        "url": "https://igf.pa.edu.tr/",
+        "why": "Komiser yardımcılığına giden lisans eğitim programı."
+      },
+      {
+        "name": "e-Devlet",
+        "url": "https://www.turkiye.gov.tr/",
+        "why": "İlanın istediği mezuniyet ve diğer barkodlu belgeler."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Polis olmak için KPSS şart mı?",
+        "a": "PMYO için TYT kullanılır. POMEM alımlarında ilgili dönem KPSS şartı bulunabilir. Başvuru yolu ve ilan belirleyicidir."
+      },
+      {
+        "q": "PMYO ile POMEM arasındaki fark nedir?",
+        "a": "PMYO lise mezunlarına yönelik yüksekokul yoludur; POMEM ön lisans/lisans mezunlarına yönelik dönemsel polis meslek eğitimi yoludur."
+      },
+      {
+        "q": "Polis olunca istediğim şehirde çalışabilir miyim?",
+        "a": "Tercih ve atama süreçleri bulunabilir ancak kesin şehir veya birim garantisi yoktur; ihtiyaç ve mevzuat belirleyicidir."
+      }
+    ]
+  },
+  "kh-002": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Polis Akademisi İç Güvenlik Fakültesi 2026 resmî duyurusu kontrol edildi",
+    "summary": "Komiser yardımcılığına giden İç Güvenlik Fakültesi yolu, polis teşkilatında amirlik mesleğine yönelik lisans eğitimidir. Mezuniyet ve atama sonrasında görev; personel ve operasyon yönetimi, kamu düzeni hizmetlerinin planlanması, denetim ve mevzuata uygun karar süreçlerini kapsar.",
+    "entryType": "Polis Akademisi İç Güvenlik Fakültesi giriş sınavı veya mevzuatın öngördüğü diğer amirlik temin yolları",
+    "education": "2026 İç Güvenlik Fakültesi 3. dönem duyurusunda lise ve dengi okul mezunlarının öğrenci adaylığına başvurusu düzenlenmiştir. Eğitim sonunda başarılı olanların komiser yardımcısı olarak atanacağı açıklanmıştır. Dış kaynaktan veya meslek içinden başka amir temin yolları ayrı mevzuat ve ilanlara bağlıdır.",
+    "kpss": "2026 İç Güvenlik Fakültesi öğrenci alım duyurusunda başvuru lise mezuniyet ve ilgili yıl üniversite sınavı koşulları üzerinden yürütülmüştür; KPSS şartı bu öğrenci alım yolu için aranmaz. Başka amirlik temin yollarında farklı koşullar bulunabilir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak.",
+      "İlgili öğrenci alımında lise ve dengi okul mezunu olmak.",
+      "İlanın belirlediği yaş, sağlık, silah taşıma ve diğer özel koşulları taşımak.",
+      "Polis eğitim kurumlarına giriş mevzuatındaki engel hâllerden birini taşımamak.",
+      "İlgili yılın sınav puanı ve başvuru koşullarını sağlamak."
+    ],
+    "specialRequirements": [
+      "2026 İç Güvenlik Fakültesi duyurusunda sınav yılının 1 Ocak tarihi esas alınarak yaş sınırı, sağlık ve silahlı görev uygunluğu gibi şartlar açıklanmıştır; bir sonraki dönemde yaş ve puan koşulu değişebilir.",
+      "Fakülte öğrenci alımı ile polis memurluğundan amirliğe yükselme süreçleri birbirinden farklıdır; başvuru yolunu karıştırma.",
+      "Mezuniyet, eğitim başarı şartları ve atama süreci ilgili fakülte ve Polis Akademisi mevzuatına bağlıdır."
+    ],
+    "documents": [
+      {
+        "name": "T.C. kimlik ve başvuru bilgileri",
+        "where": "e-Devlet / kimlik kartı",
+        "note": "Kimlik ve iletişim bilgilerinin başvuru ekranıyla uyumlu olması."
+      },
+      {
+        "name": "Mezuniyet belgesi",
+        "where": "e-Devlet mezuniyet belgesi veya mezun olunan okul",
+        "note": "İlanın istediği öğrenim düzeyi ve program."
+      },
+      {
+        "name": "Sınav/puan belgesi",
+        "where": "ÖSYM AİS veya ilgili sınav kurumu",
+        "note": "Yalnızca ilgili alım kılavuzunun istediği sınav ve puan türü."
+      },
+      {
+        "name": "Askerlik durum belgesi (gerekiyorsa)",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "Erkek adaylar için ilgili temin statüsünün şartlarına göre."
+      },
+      {
+        "name": "Adli sicil ve arşiv kaydı",
+        "where": "e-Devlet – Adli Sicil Kaydı",
+        "note": "Kılavuzun istediği kapsam ve tarihte."
+      },
+      {
+        "name": "Sağlık ve fiziki yeterlilik belgeleri",
+        "where": "Yetkili sağlık kuruluşu / kurumun sevk edeceği hastane",
+        "note": "Önceden özel rapor alma; hangi aşamada ve hangi formatta istendiğini kılavuzdan doğrula."
+      }
+    ],
+    "applicationSteps": [
+      "Polis Akademisi ve İç Güvenlik Fakültesi resmî duyurularında ilgili dönem giriş sınavı kılavuzunu bul.",
+      "Lise mezuniyet, sınav puanı, yaş, sağlık ve silah taşıma şartlarını kılavuzla karşılaştır.",
+      "e-Devlet üzerinden açılan başvuru ekranında kişisel ve eğitim bilgilerini doğrula.",
+      "Sınav ve fiziki/sağlık aşamalarına ilişkin çağrı tarihlerini takip et.",
+      "Fakülte eğitimini ve mezuniyet için öngörülen şartları tamamla.",
+      "Atama ve göreve başlama sürecinde istenen sağlık, güvenlik ve belge işlemlerini yerine getir."
+    ],
+    "examStages": [
+      {
+        "name": "Giriş başvurusu ve puan sıralaması",
+        "detail": "İlgili yılın öğrenci temin kılavuzundaki sınav puanı ve kontenjan esasları uygulanır."
+      },
+      {
+        "name": "Fiziki yeterlilik ve mülakat",
+        "detail": "İlgili kılavuzda tanımlanan aşamalar ve puanlama esas alınır."
+      },
+      {
+        "name": "Sağlık ve güvenlik değerlendirmesi",
+        "detail": "Silahlı kolluk görevi için mevzuattaki sağlık ve diğer uygunluk koşulları incelenir."
+      },
+      {
+        "name": "Fakülte eğitimi ve atama",
+        "detail": "Eğitim başarıyla tamamlanmadan komiser yardımcılığına atanma gerçekleşmez."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Karakol ve ilçe emniyet amirlikleri",
+        "Asayiş ve trafik birimleri",
+        "Operasyon ve personel koordinasyonu",
+        "İdari planlama, denetim ve raporlama"
+      ],
+      "schedule": "Amirlik görevinde de gece, hafta sonu ve acil olay sorumluluğu bulunabilir; görev birimi ve rütbe sorumluluğu çalışma düzenini etkiler.",
+      "easy": "Planlama, ekip yönetimi ve mevzuat bilgisi geliştikçe karar süreçleri daha tutarlı yürütülebilir.",
+      "hard": "Personel ve olay sorumluluğu, hızlı karar, hukuki sonuç doğuran işlemler ve yoğun mesai önemli baskı unsurlarıdır.",
+      "responsibilities": [
+        "Ekibin görevini hukuka ve hizmet standartlarına uygun planlamak.",
+        "Personelin görev ve disiplin süreçlerini mevzuata göre yürütmek.",
+        "Olaylara ilişkin karar ve koordinasyonu yetki sınırları içinde sağlamak.",
+        "İnsan hakları, ölçülülük ve hesap verebilirlik ilkelerini gözetmek."
+      ]
+    },
+    "limits": [
+      "Komiser yardımcılığı amirlik mesleğidir; her mezunun belirli bir birime veya şehre atanacağı garanti edilmez.",
+      "Amirlik yetkisi sınırsız değildir; işlem ve emirler kanuna, yönetmeliğe ve hiyerarşik yetki sınırlarına uygun olmalıdır."
+    ],
+    "preparation": [
+      "İlgili yıl YKS/TYT ve fakülte giriş kılavuzunu esas al.",
+      "Fiziki yeterlilik ve sağlık şartlarını erken incele.",
+      "Temel anayasa, vatandaşlık, güncel olaylar ve ifade becerilerine çalış.",
+      "Ekip çalışması, sorumluluk alma ve stres altında karar verme becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "2026 İç Güvenlik Fakültesi 3. dönem giriş sınavı duyurusu",
+        "url": "https://igf.pa.edu.tr/2026-yili-ic-guvenlik-fakultesi-3-donem-giris-sinavi-duyurusu-duyurular.html",
+        "why": "Komiser yardımcılığına giden 2026 öğrenci temin yolunun resmî şartları."
+      },
+      {
+        "name": "Polis Akademisi Başkanlığı",
+        "url": "https://pa.edu.tr/",
+        "why": "Güncel öğrenci temini ve amirlik duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Komiser yardımcısı olmak için doğrudan KPSS mi gerekiyor?",
+        "a": "İç Güvenlik Fakültesi 2026 öğrenci temin yolunda KPSS yerine ilgili öğrenci giriş sınavı koşulları uygulanmıştır. Meslek içi veya farklı temin yolları ayrı olabilir."
+      },
+      {
+        "q": "Lise mezunu başvurabilir mi?",
+        "a": "2026 İç Güvenlik Fakültesi duyurusu lise ve dengi okul mezunlarını öğrenci adaylığı için kabul ediyordu. Sonraki dönem kılavuzu yeniden kontrol edilmelidir."
+      }
+    ]
+  },
+  "kh-005": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 JSGA resmî temin duyurusu ve ilgili kurum portalları kontrol edildi; kişisel eşikler dönem kılavuzuna bağlı",
+    "summary": "Jandarma astsubayı; Asayiş ve karakol hizmetleri alanında askerî disiplin, hiyerarşi, eğitim ve görev yeterliliği çerçevesinde hizmet yürütür. Görev yeri, branş, sınıf ve operasyonel ihtiyaçlar günlük çalışma biçimini belirler.",
+    "entryType": "JSGA/Jandarma personel temin sistemi üzerinden yıllık muvazzaf astsubay temini.",
+    "education": "Jandarma astsubay temininde öğrenim düzeyi ve mezun olunan program, ilgili yılın muvazzaf astsubay temin kılavuzunda sınıf/branş bazında açıklanır. 2026 JSGA duyurusunda Jandarma muvazzaf astsubay temin kılavuzu yayımlanmıştır.",
+    "kpss": "Bu personel temin yolu genel KPSS-B merkezi yerleştirmesi değildir. İlgili yılın kurum temin kılavuzunda belirtilen mezuniyet, YKS/KPSS/ALES/yabancı dil veya diğer sınav şartlarından hangisi aranıyorsa yalnızca o dönem için geçerlidir; her branşta aynı sınav şartı bulunmaz.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak ve ilgili askerî personel statüsünün kanuni koşullarını taşımak.",
+      "Kılavuzda belirtilen yaş, öğrenim ve branş koşullarını sağlamak.",
+      "Askerî sağlık yeteneği ve fiziki yeterlilik şartlarını karşılamak.",
+      "Güvenlik soruşturması/arşiv araştırması ve adli sicil yönünden ilgili mevzuattaki koşulları taşımak.",
+      "Askerlik durumuna ilişkin koşulu ilgili statü kılavuzuna göre karşılamak.",
+      "Başvurunun elektronik ortamda ve süresi içinde tamamlanması."
+    ],
+    "specialRequirements": [
+      "Yaş hesabı, mezuniyet programları, sınıf/branş kontenjanı, boy-kilo, sağlık, spor ve mülakat koşulları temin yılı ve kuvvet/komutanlık kılavuzunda farklılaşır.",
+      "2026 JSGA duyurusu Jandarma muvazzaf astsubaylığı ile Sahil Güvenlik sözleşmeli subay/astsubay temin kılavuzlarını ayrı ayrı yayımlamıştır; tek bir genel koşul listesi kullanma.",
+      "Jandarma subaylığı, Jandarma astsubaylığı ve Sahil Güvenlik personel temini ayrı statü ve kılavuzlardır; başvuru ekranında doğru kuvvet ve statüyü seç.",
+      "Askerî sağlık kurulu raporu istenen aşama ve hastane sevki kurum talimatına bağlıdır; kendiliğinden alınmış raporun kabul edileceğini varsayma."
+    ],
+    "documents": [
+      {
+        "name": "T.C. kimlik ve başvuru bilgileri",
+        "where": "e-Devlet / kimlik kartı",
+        "note": "Kimlik ve iletişim bilgilerinin başvuru ekranıyla uyumlu olması."
+      },
+      {
+        "name": "Mezuniyet belgesi",
+        "where": "e-Devlet mezuniyet belgesi veya mezun olunan okul",
+        "note": "İlanın istediği öğrenim düzeyi ve program."
+      },
+      {
+        "name": "Sınav/puan belgesi",
+        "where": "ÖSYM AİS veya ilgili sınav kurumu",
+        "note": "Yalnızca ilgili alım kılavuzunun istediği sınav ve puan türü."
+      },
+      {
+        "name": "Askerlik durum belgesi (gerekiyorsa)",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "Erkek adaylar için ilgili temin statüsünün şartlarına göre."
+      },
+      {
+        "name": "Adli sicil ve arşiv kaydı",
+        "where": "e-Devlet – Adli Sicil Kaydı",
+        "note": "Kılavuzun istediği kapsam ve tarihte."
+      },
+      {
+        "name": "Sağlık ve fiziki yeterlilik belgeleri",
+        "where": "Yetkili sağlık kuruluşu / kurumun sevk edeceği hastane",
+        "note": "Önceden özel rapor alma; hangi aşamada ve hangi formatta istendiğini kılavuzdan doğrula."
+      }
+    ],
+    "applicationSteps": [
+      "JSGA resmî duyurularından hedeflediğin komutanlık, statü ve branşın güncel temin kılavuzunu indir.",
+      "Kılavuzdaki yaş hesabı, diploma/program, sınav puanı, askerlik, sağlık ve boy-kilo koşullarını ayrı bir kontrol listesine dönüştür.",
+      "Jandarma için PTM/JSGA sisteminde; Sahil Güvenlik için duyuruda belirtilen temin ekranında e-Devlet ile başvuru yap.",
+      "Başvuru kaydını ve yüklenen belgeleri kontrol ederek başvuru çıktısını sakla.",
+      "Çağrıldığında fiziki yeterlilik, mülakat, sağlık ve güvenlik aşamalarına kılavuzdaki usulle katıl.",
+      "Sonuç ve atama/temel eğitim çağrılarını kurumun resmî sayfasından takip et."
+    ],
+    "examStages": [
+      {
+        "name": "Elektronik başvuru ve belge kontrolü",
+        "detail": "Kılavuzdaki özel koşullar, eğitim ve sınav belgeleri kontrol edilir."
+      },
+      {
+        "name": "Fiziki yeterlilik",
+        "detail": "Koşu, kuvvet veya branşa özgü ölçümler kılavuzdaki test ve puanlama esaslarına göre yapılır."
+      },
+      {
+        "name": "Mülakat/mesleki değerlendirme",
+        "detail": "Kılavuzun belirlediği genel kültür, mesleki bilgi, ifade ve uygunluk ölçütleri uygulanır."
+      },
+      {
+        "name": "Sağlık kurulu ve güvenlik incelemesi",
+        "detail": "Askerî sağlık yeteneği ve güvenlik koşulları ilgili mevzuat çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Eğitim ve atama",
+        "detail": "Statünün gerektirdiği askerî eğitim başarıyla tamamlanır; atama ve görev yeri hizmet ihtiyacına göre belirlenir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Asayiş ve karakol hizmetleri",
+        "Trafik, kaçakçılık ve organize suçlarla mücadele birimleri",
+        "Sınır ve kırsal alan güvenliği",
+        "Haberleşme, lojistik, bakım ve teknik sınıflar"
+      ],
+      "schedule": "Nöbet, vardiya, tatbikat, saha görevi, eğitim ve görev yeri değişikliği söz konusu olabilir. Çalışma düzeni birlik, gemi/karakol, görev ve harekât temposuna göre değişir.",
+      "easy": "Düzenli eğitim, ekip disiplini, görev standardı ve kurum içi mesleki gelişim belirli bir iş akışı oluşturur.",
+      "hard": "Fiziksel ve psikolojik dayanıklılık, hiyerarşik sorumluluk, tayin, aileden uzak kalma ve gerektiğinde yüksek riskli görevler zorlayıcı olabilir.",
+      "responsibilities": [
+        "Emir-komuta zincirine ve hukuka uygun görev talimatlarına uymak.",
+        "Branş ve sınıfının gerektirdiği teknik/operasyonel görevleri yerine getirmek.",
+        "Silah, araç, haberleşme ve diğer teçhizatı emniyetli kullanmak.",
+        "Gizlilik, disiplin, insan hakları ve görev güvenliği kurallarını korumak.",
+        "Hizmet içi eğitim, tatbikat ve yeterlilik süreçlerini sürdürmek."
+      ]
+    },
+    "limits": [
+      "Personel statüsü, özlük hakları ve görev yetkileri subay/astsubay/uzman erbaş/sözleşmeli er statüsüne göre farklıdır.",
+      "Görev yeri ve branş tercihi her zaman garanti edilmez; kurum ihtiyacı ve kılavuz belirleyicidir."
+    ],
+    "preparation": [
+      "Güncel kılavuzun yaş, boy-kilo ve branş koşullarını ilk iş olarak kontrol et.",
+      "Fiziki yeterlilik için koşu, kuvvet ve hareketlilik antrenmanını kademeli uygula.",
+      "Mezuniyet ve sınav belgelerini başvuru öncesinde hazırla.",
+      "Mülakat için kurumun görev alanı, temel mevzuat ve güncel gelişmelere çalış.",
+      "Askerî yaşamın disiplin, tayin ve vardiya koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Jandarma ve Sahil Güvenlik Akademisi – 2026 subay/astsubay temini",
+        "url": "https://jsga.edu.tr/2026-yiili-muvazzafsozlesmeli-subayastsubay-temini",
+        "why": "2026 Jandarma ve Sahil Güvenlik subay/astsubay temin duyuruları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Jandarma Genel Komutanlığı",
+        "url": "https://www.jandarma.gov.tr/",
+        "why": "Jandarma personel ve görev duyuruları."
+      },
+      {
+        "name": "Sahil Güvenlik Komutanlığı",
+        "url": "https://www.sg.gov.tr/",
+        "why": "Sahil Güvenlik personel ve görev duyuruları."
+      },
+      {
+        "name": "Jandarma ve Sahil Güvenlik Akademisi",
+        "url": "https://jsga.edu.tr/",
+        "why": "Subay/astsubay öğrenci ve personel temin kılavuzları."
+      },
+      {
+        "name": "Jandarma Personel Temin Sistemi",
+        "url": "https://vatandas.jandarma.gov.tr/PTM/Giris",
+        "why": "Jandarma personel temin başvuru ekranı."
+      }
+    ],
+    "faq": [
+      {
+        "q": "KPSS ile mi alım yapılıyor?",
+        "a": "Her temin yolunda değil. İlgili statü ve branşın yıllık kılavuzunda hangi sınav türü isteniyorsa o geçerlidir."
+      },
+      {
+        "q": "Boy-kilo ve yaş şartı sabit mi?",
+        "a": "Hayır. Statü, branş ve temin yılına göre değişebilir; kılavuzdaki hesaplama esasını kullan."
+      },
+      {
+        "q": "Başvuru sonrası sağlık raporunu kendim alabilir miyim?",
+        "a": "Kurumun sevk ve rapor talimatı esas alınır; yetkisiz veya yanlış zamanda alınmış rapor kabul edilmeyebilir."
+      }
+    ]
+  },
+  "kh-006": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 JSGA resmî temin duyurusu ve ilgili kurum portalları kontrol edildi; kişisel eşikler dönem kılavuzuna bağlı",
+    "summary": "Jandarma subayı; Birlik ve karakol komutanlığı alanında askerî disiplin, hiyerarşi, eğitim ve görev yeterliliği çerçevesinde hizmet yürütür. Görev yeri, branş, sınıf ve operasyonel ihtiyaçlar günlük çalışma biçimini belirler.",
+    "entryType": "JSGA üzerinden açılan muvazzaf veya sözleşmeli subay temin kılavuzu.",
+    "education": "Subay temininde lisans programı ve branş uyumu, ilgili yılın JSGA kılavuzunda belirlenir. Öğrenim alanı ve diploma denkliği için kılavuzun program listesi esas alınır.",
+    "kpss": "Bu personel temin yolu genel KPSS-B merkezi yerleştirmesi değildir. İlgili yılın kurum temin kılavuzunda belirtilen mezuniyet, YKS/KPSS/ALES/yabancı dil veya diğer sınav şartlarından hangisi aranıyorsa yalnızca o dönem için geçerlidir; her branşta aynı sınav şartı bulunmaz.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak ve ilgili askerî personel statüsünün kanuni koşullarını taşımak.",
+      "Kılavuzda belirtilen yaş, öğrenim ve branş koşullarını sağlamak.",
+      "Askerî sağlık yeteneği ve fiziki yeterlilik şartlarını karşılamak.",
+      "Güvenlik soruşturması/arşiv araştırması ve adli sicil yönünden ilgili mevzuattaki koşulları taşımak.",
+      "Askerlik durumuna ilişkin koşulu ilgili statü kılavuzuna göre karşılamak.",
+      "Başvurunun elektronik ortamda ve süresi içinde tamamlanması."
+    ],
+    "specialRequirements": [
+      "Yaş hesabı, mezuniyet programları, sınıf/branş kontenjanı, boy-kilo, sağlık, spor ve mülakat koşulları temin yılı ve kuvvet/komutanlık kılavuzunda farklılaşır.",
+      "2026 JSGA duyurusu Jandarma muvazzaf astsubaylığı ile Sahil Güvenlik sözleşmeli subay/astsubay temin kılavuzlarını ayrı ayrı yayımlamıştır; tek bir genel koşul listesi kullanma.",
+      "Jandarma subaylığı, Jandarma astsubaylığı ve Sahil Güvenlik personel temini ayrı statü ve kılavuzlardır; başvuru ekranında doğru kuvvet ve statüyü seç.",
+      "Askerî sağlık kurulu raporu istenen aşama ve hastane sevki kurum talimatına bağlıdır; kendiliğinden alınmış raporun kabul edileceğini varsayma."
+    ],
+    "documents": [
+      {
+        "name": "T.C. kimlik ve başvuru bilgileri",
+        "where": "e-Devlet / kimlik kartı",
+        "note": "Kimlik ve iletişim bilgilerinin başvuru ekranıyla uyumlu olması."
+      },
+      {
+        "name": "Mezuniyet belgesi",
+        "where": "e-Devlet mezuniyet belgesi veya mezun olunan okul",
+        "note": "İlanın istediği öğrenim düzeyi ve program."
+      },
+      {
+        "name": "Sınav/puan belgesi",
+        "where": "ÖSYM AİS veya ilgili sınav kurumu",
+        "note": "Yalnızca ilgili alım kılavuzunun istediği sınav ve puan türü."
+      },
+      {
+        "name": "Askerlik durum belgesi (gerekiyorsa)",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "Erkek adaylar için ilgili temin statüsünün şartlarına göre."
+      },
+      {
+        "name": "Adli sicil ve arşiv kaydı",
+        "where": "e-Devlet – Adli Sicil Kaydı",
+        "note": "Kılavuzun istediği kapsam ve tarihte."
+      },
+      {
+        "name": "Sağlık ve fiziki yeterlilik belgeleri",
+        "where": "Yetkili sağlık kuruluşu / kurumun sevk edeceği hastane",
+        "note": "Önceden özel rapor alma; hangi aşamada ve hangi formatta istendiğini kılavuzdan doğrula."
+      }
+    ],
+    "applicationSteps": [
+      "JSGA resmî duyurularından hedeflediğin komutanlık, statü ve branşın güncel temin kılavuzunu indir.",
+      "Kılavuzdaki yaş hesabı, diploma/program, sınav puanı, askerlik, sağlık ve boy-kilo koşullarını ayrı bir kontrol listesine dönüştür.",
+      "Jandarma için PTM/JSGA sisteminde; Sahil Güvenlik için duyuruda belirtilen temin ekranında e-Devlet ile başvuru yap.",
+      "Başvuru kaydını ve yüklenen belgeleri kontrol ederek başvuru çıktısını sakla.",
+      "Çağrıldığında fiziki yeterlilik, mülakat, sağlık ve güvenlik aşamalarına kılavuzdaki usulle katıl.",
+      "Sonuç ve atama/temel eğitim çağrılarını kurumun resmî sayfasından takip et."
+    ],
+    "examStages": [
+      {
+        "name": "Elektronik başvuru ve belge kontrolü",
+        "detail": "Kılavuzdaki özel koşullar, eğitim ve sınav belgeleri kontrol edilir."
+      },
+      {
+        "name": "Fiziki yeterlilik",
+        "detail": "Koşu, kuvvet veya branşa özgü ölçümler kılavuzdaki test ve puanlama esaslarına göre yapılır."
+      },
+      {
+        "name": "Mülakat/mesleki değerlendirme",
+        "detail": "Kılavuzun belirlediği genel kültür, mesleki bilgi, ifade ve uygunluk ölçütleri uygulanır."
+      },
+      {
+        "name": "Sağlık kurulu ve güvenlik incelemesi",
+        "detail": "Askerî sağlık yeteneği ve güvenlik koşulları ilgili mevzuat çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Eğitim ve atama",
+        "detail": "Statünün gerektirdiği askerî eğitim başarıyla tamamlanır; atama ve görev yeri hizmet ihtiyacına göre belirlenir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Birlik ve karakol komutanlığı",
+        "Asayiş ve operasyon planlaması",
+        "Personel, eğitim ve idari yönetim",
+        "Branşa göre teknik ve uzmanlık görevleri"
+      ],
+      "schedule": "Nöbet, vardiya, tatbikat, saha görevi, eğitim ve görev yeri değişikliği söz konusu olabilir. Çalışma düzeni birlik, gemi/karakol, görev ve harekât temposuna göre değişir.",
+      "easy": "Düzenli eğitim, ekip disiplini, görev standardı ve kurum içi mesleki gelişim belirli bir iş akışı oluşturur.",
+      "hard": "Fiziksel ve psikolojik dayanıklılık, hiyerarşik sorumluluk, tayin, aileden uzak kalma ve gerektiğinde yüksek riskli görevler zorlayıcı olabilir.",
+      "responsibilities": [
+        "Emir-komuta zincirine ve hukuka uygun görev talimatlarına uymak.",
+        "Branş ve sınıfının gerektirdiği teknik/operasyonel görevleri yerine getirmek.",
+        "Silah, araç, haberleşme ve diğer teçhizatı emniyetli kullanmak.",
+        "Gizlilik, disiplin, insan hakları ve görev güvenliği kurallarını korumak.",
+        "Hizmet içi eğitim, tatbikat ve yeterlilik süreçlerini sürdürmek."
+      ]
+    },
+    "limits": [
+      "Personel statüsü, özlük hakları ve görev yetkileri subay/astsubay/uzman erbaş/sözleşmeli er statüsüne göre farklıdır.",
+      "Görev yeri ve branş tercihi her zaman garanti edilmez; kurum ihtiyacı ve kılavuz belirleyicidir."
+    ],
+    "preparation": [
+      "Güncel kılavuzun yaş, boy-kilo ve branş koşullarını ilk iş olarak kontrol et.",
+      "Fiziki yeterlilik için koşu, kuvvet ve hareketlilik antrenmanını kademeli uygula.",
+      "Mezuniyet ve sınav belgelerini başvuru öncesinde hazırla.",
+      "Mülakat için kurumun görev alanı, temel mevzuat ve güncel gelişmelere çalış.",
+      "Askerî yaşamın disiplin, tayin ve vardiya koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Jandarma ve Sahil Güvenlik Akademisi – 2026 subay/astsubay temini",
+        "url": "https://jsga.edu.tr/2026-yiili-muvazzafsozlesmeli-subayastsubay-temini",
+        "why": "2026 Jandarma ve Sahil Güvenlik subay/astsubay temin duyuruları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Jandarma Genel Komutanlığı",
+        "url": "https://www.jandarma.gov.tr/",
+        "why": "Jandarma personel ve görev duyuruları."
+      },
+      {
+        "name": "Sahil Güvenlik Komutanlığı",
+        "url": "https://www.sg.gov.tr/",
+        "why": "Sahil Güvenlik personel ve görev duyuruları."
+      },
+      {
+        "name": "Jandarma ve Sahil Güvenlik Akademisi",
+        "url": "https://jsga.edu.tr/",
+        "why": "Subay/astsubay öğrenci ve personel temin kılavuzları."
+      },
+      {
+        "name": "Jandarma Personel Temin Sistemi",
+        "url": "https://vatandas.jandarma.gov.tr/PTM/Giris",
+        "why": "Jandarma personel temin başvuru ekranı."
+      }
+    ],
+    "faq": [
+      {
+        "q": "KPSS ile mi alım yapılıyor?",
+        "a": "Her temin yolunda değil. İlgili statü ve branşın yıllık kılavuzunda hangi sınav türü isteniyorsa o geçerlidir."
+      },
+      {
+        "q": "Boy-kilo ve yaş şartı sabit mi?",
+        "a": "Hayır. Statü, branş ve temin yılına göre değişebilir; kılavuzdaki hesaplama esasını kullan."
+      },
+      {
+        "q": "Başvuru sonrası sağlık raporunu kendim alabilir miyim?",
+        "a": "Kurumun sevk ve rapor talimatı esas alınır; yetkisiz veya yanlış zamanda alınmış rapor kabul edilmeyebilir."
+      }
+    ]
+  },
+  "kh-008": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 JSGA resmî temin duyurusu ve ilgili kurum portalları kontrol edildi; kişisel eşikler dönem kılavuzuna bağlı",
+    "summary": "Sahil Güvenlik astsubayı; Sahil devriyesi ve deniz güvenliği alanında askerî disiplin, hiyerarşi, eğitim ve görev yeterliliği çerçevesinde hizmet yürütür. Görev yeri, branş, sınıf ve operasyonel ihtiyaçlar günlük çalışma biçimini belirler.",
+    "entryType": "JSGA üzerinden Sahil Güvenlik sözleşmeli astsubay temini.",
+    "education": "Sahil Güvenlik astsubay temininde öğrenim düzeyi ve branş programı ilgili yılın sözleşmeli astsubay kılavuzunda belirtilir. 2026 JSGA duyurusu Sahil Güvenlik sözleşmeli astsubay kılavuzunu ayrıca yayımlamıştır.",
+    "kpss": "Bu personel temin yolu genel KPSS-B merkezi yerleştirmesi değildir. İlgili yılın kurum temin kılavuzunda belirtilen mezuniyet, YKS/KPSS/ALES/yabancı dil veya diğer sınav şartlarından hangisi aranıyorsa yalnızca o dönem için geçerlidir; her branşta aynı sınav şartı bulunmaz.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak ve ilgili askerî personel statüsünün kanuni koşullarını taşımak.",
+      "Kılavuzda belirtilen yaş, öğrenim ve branş koşullarını sağlamak.",
+      "Askerî sağlık yeteneği ve fiziki yeterlilik şartlarını karşılamak.",
+      "Güvenlik soruşturması/arşiv araştırması ve adli sicil yönünden ilgili mevzuattaki koşulları taşımak.",
+      "Askerlik durumuna ilişkin koşulu ilgili statü kılavuzuna göre karşılamak.",
+      "Başvurunun elektronik ortamda ve süresi içinde tamamlanması."
+    ],
+    "specialRequirements": [
+      "Yaş hesabı, mezuniyet programları, sınıf/branş kontenjanı, boy-kilo, sağlık, spor ve mülakat koşulları temin yılı ve kuvvet/komutanlık kılavuzunda farklılaşır.",
+      "2026 JSGA duyurusu Jandarma muvazzaf astsubaylığı ile Sahil Güvenlik sözleşmeli subay/astsubay temin kılavuzlarını ayrı ayrı yayımlamıştır; tek bir genel koşul listesi kullanma.",
+      "Jandarma subaylığı, Jandarma astsubaylığı ve Sahil Güvenlik personel temini ayrı statü ve kılavuzlardır; başvuru ekranında doğru kuvvet ve statüyü seç.",
+      "Askerî sağlık kurulu raporu istenen aşama ve hastane sevki kurum talimatına bağlıdır; kendiliğinden alınmış raporun kabul edileceğini varsayma."
+    ],
+    "documents": [
+      {
+        "name": "T.C. kimlik ve başvuru bilgileri",
+        "where": "e-Devlet / kimlik kartı",
+        "note": "Kimlik ve iletişim bilgilerinin başvuru ekranıyla uyumlu olması."
+      },
+      {
+        "name": "Mezuniyet belgesi",
+        "where": "e-Devlet mezuniyet belgesi veya mezun olunan okul",
+        "note": "İlanın istediği öğrenim düzeyi ve program."
+      },
+      {
+        "name": "Sınav/puan belgesi",
+        "where": "ÖSYM AİS veya ilgili sınav kurumu",
+        "note": "Yalnızca ilgili alım kılavuzunun istediği sınav ve puan türü."
+      },
+      {
+        "name": "Askerlik durum belgesi (gerekiyorsa)",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "Erkek adaylar için ilgili temin statüsünün şartlarına göre."
+      },
+      {
+        "name": "Adli sicil ve arşiv kaydı",
+        "where": "e-Devlet – Adli Sicil Kaydı",
+        "note": "Kılavuzun istediği kapsam ve tarihte."
+      },
+      {
+        "name": "Sağlık ve fiziki yeterlilik belgeleri",
+        "where": "Yetkili sağlık kuruluşu / kurumun sevk edeceği hastane",
+        "note": "Önceden özel rapor alma; hangi aşamada ve hangi formatta istendiğini kılavuzdan doğrula."
+      }
+    ],
+    "applicationSteps": [
+      "JSGA resmî duyurularından hedeflediğin komutanlık, statü ve branşın güncel temin kılavuzunu indir.",
+      "Kılavuzdaki yaş hesabı, diploma/program, sınav puanı, askerlik, sağlık ve boy-kilo koşullarını ayrı bir kontrol listesine dönüştür.",
+      "Jandarma için PTM/JSGA sisteminde; Sahil Güvenlik için duyuruda belirtilen temin ekranında e-Devlet ile başvuru yap.",
+      "Başvuru kaydını ve yüklenen belgeleri kontrol ederek başvuru çıktısını sakla.",
+      "Çağrıldığında fiziki yeterlilik, mülakat, sağlık ve güvenlik aşamalarına kılavuzdaki usulle katıl.",
+      "Sonuç ve atama/temel eğitim çağrılarını kurumun resmî sayfasından takip et."
+    ],
+    "examStages": [
+      {
+        "name": "Elektronik başvuru ve belge kontrolü",
+        "detail": "Kılavuzdaki özel koşullar, eğitim ve sınav belgeleri kontrol edilir."
+      },
+      {
+        "name": "Fiziki yeterlilik",
+        "detail": "Koşu, kuvvet veya branşa özgü ölçümler kılavuzdaki test ve puanlama esaslarına göre yapılır."
+      },
+      {
+        "name": "Mülakat/mesleki değerlendirme",
+        "detail": "Kılavuzun belirlediği genel kültür, mesleki bilgi, ifade ve uygunluk ölçütleri uygulanır."
+      },
+      {
+        "name": "Sağlık kurulu ve güvenlik incelemesi",
+        "detail": "Askerî sağlık yeteneği ve güvenlik koşulları ilgili mevzuat çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Eğitim ve atama",
+        "detail": "Statünün gerektirdiği askerî eğitim başarıyla tamamlanır; atama ve görev yeri hizmet ihtiyacına göre belirlenir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Sahil devriyesi ve deniz güvenliği",
+        "Arama-kurtarma ve denizde emniyet",
+        "Kaçakçılığın önlenmesi ve denetim",
+        "Gemi makineleri, haberleşme ve teknik sınıflar"
+      ],
+      "schedule": "Nöbet, vardiya, tatbikat, saha görevi, eğitim ve görev yeri değişikliği söz konusu olabilir. Çalışma düzeni birlik, gemi/karakol, görev ve harekât temposuna göre değişir.",
+      "easy": "Düzenli eğitim, ekip disiplini, görev standardı ve kurum içi mesleki gelişim belirli bir iş akışı oluşturur.",
+      "hard": "Fiziksel ve psikolojik dayanıklılık, hiyerarşik sorumluluk, tayin, aileden uzak kalma ve gerektiğinde yüksek riskli görevler zorlayıcı olabilir.",
+      "responsibilities": [
+        "Emir-komuta zincirine ve hukuka uygun görev talimatlarına uymak.",
+        "Branş ve sınıfının gerektirdiği teknik/operasyonel görevleri yerine getirmek.",
+        "Silah, araç, haberleşme ve diğer teçhizatı emniyetli kullanmak.",
+        "Gizlilik, disiplin, insan hakları ve görev güvenliği kurallarını korumak.",
+        "Hizmet içi eğitim, tatbikat ve yeterlilik süreçlerini sürdürmek."
+      ]
+    },
+    "limits": [
+      "Personel statüsü, özlük hakları ve görev yetkileri subay/astsubay/uzman erbaş/sözleşmeli er statüsüne göre farklıdır.",
+      "Görev yeri ve branş tercihi her zaman garanti edilmez; kurum ihtiyacı ve kılavuz belirleyicidir."
+    ],
+    "preparation": [
+      "Güncel kılavuzun yaş, boy-kilo ve branş koşullarını ilk iş olarak kontrol et.",
+      "Fiziki yeterlilik için koşu, kuvvet ve hareketlilik antrenmanını kademeli uygula.",
+      "Mezuniyet ve sınav belgelerini başvuru öncesinde hazırla.",
+      "Mülakat için kurumun görev alanı, temel mevzuat ve güncel gelişmelere çalış.",
+      "Askerî yaşamın disiplin, tayin ve vardiya koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Jandarma ve Sahil Güvenlik Akademisi – 2026 subay/astsubay temini",
+        "url": "https://jsga.edu.tr/2026-yiili-muvazzafsozlesmeli-subayastsubay-temini",
+        "why": "2026 Jandarma ve Sahil Güvenlik subay/astsubay temin duyuruları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Jandarma Genel Komutanlığı",
+        "url": "https://www.jandarma.gov.tr/",
+        "why": "Jandarma personel ve görev duyuruları."
+      },
+      {
+        "name": "Sahil Güvenlik Komutanlığı",
+        "url": "https://www.sg.gov.tr/",
+        "why": "Sahil Güvenlik personel ve görev duyuruları."
+      },
+      {
+        "name": "Jandarma ve Sahil Güvenlik Akademisi",
+        "url": "https://jsga.edu.tr/",
+        "why": "Subay/astsubay öğrenci ve personel temin kılavuzları."
+      },
+      {
+        "name": "Jandarma Personel Temin Sistemi",
+        "url": "https://vatandas.jandarma.gov.tr/PTM/Giris",
+        "why": "Jandarma personel temin başvuru ekranı."
+      }
+    ],
+    "faq": [
+      {
+        "q": "KPSS ile mi alım yapılıyor?",
+        "a": "Her temin yolunda değil. İlgili statü ve branşın yıllık kılavuzunda hangi sınav türü isteniyorsa o geçerlidir."
+      },
+      {
+        "q": "Boy-kilo ve yaş şartı sabit mi?",
+        "a": "Hayır. Statü, branş ve temin yılına göre değişebilir; kılavuzdaki hesaplama esasını kullan."
+      },
+      {
+        "q": "Başvuru sonrası sağlık raporunu kendim alabilir miyim?",
+        "a": "Kurumun sevk ve rapor talimatı esas alınır; yetkisiz veya yanlış zamanda alınmış rapor kabul edilmeyebilir."
+      }
+    ]
+  },
+  "kh-009": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 JSGA resmî temin duyurusu ve ilgili kurum portalları kontrol edildi; kişisel eşikler dönem kılavuzuna bağlı",
+    "summary": "Sahil Güvenlik subayı; Sahil güvenlik botu ve gemi görevleri alanında askerî disiplin, hiyerarşi, eğitim ve görev yeterliliği çerçevesinde hizmet yürütür. Görev yeri, branş, sınıf ve operasyonel ihtiyaçlar günlük çalışma biçimini belirler.",
+    "entryType": "JSGA üzerinden Sahil Güvenlik sözleşmeli subay temini.",
+    "education": "Sahil Güvenlik subay temininde lisans programı, branş ve mesleki yeterlilik şartları ilgili yılın sözleşmeli subay kılavuzunda açıklanır. 2026 JSGA duyurusunda bu kılavuz ayrı yayımlanmıştır.",
+    "kpss": "Bu personel temin yolu genel KPSS-B merkezi yerleştirmesi değildir. İlgili yılın kurum temin kılavuzunda belirtilen mezuniyet, YKS/KPSS/ALES/yabancı dil veya diğer sınav şartlarından hangisi aranıyorsa yalnızca o dönem için geçerlidir; her branşta aynı sınav şartı bulunmaz.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak ve ilgili askerî personel statüsünün kanuni koşullarını taşımak.",
+      "Kılavuzda belirtilen yaş, öğrenim ve branş koşullarını sağlamak.",
+      "Askerî sağlık yeteneği ve fiziki yeterlilik şartlarını karşılamak.",
+      "Güvenlik soruşturması/arşiv araştırması ve adli sicil yönünden ilgili mevzuattaki koşulları taşımak.",
+      "Askerlik durumuna ilişkin koşulu ilgili statü kılavuzuna göre karşılamak.",
+      "Başvurunun elektronik ortamda ve süresi içinde tamamlanması."
+    ],
+    "specialRequirements": [
+      "Yaş hesabı, mezuniyet programları, sınıf/branş kontenjanı, boy-kilo, sağlık, spor ve mülakat koşulları temin yılı ve kuvvet/komutanlık kılavuzunda farklılaşır.",
+      "2026 JSGA duyurusu Jandarma muvazzaf astsubaylığı ile Sahil Güvenlik sözleşmeli subay/astsubay temin kılavuzlarını ayrı ayrı yayımlamıştır; tek bir genel koşul listesi kullanma.",
+      "Jandarma subaylığı, Jandarma astsubaylığı ve Sahil Güvenlik personel temini ayrı statü ve kılavuzlardır; başvuru ekranında doğru kuvvet ve statüyü seç.",
+      "Askerî sağlık kurulu raporu istenen aşama ve hastane sevki kurum talimatına bağlıdır; kendiliğinden alınmış raporun kabul edileceğini varsayma."
+    ],
+    "documents": [
+      {
+        "name": "T.C. kimlik ve başvuru bilgileri",
+        "where": "e-Devlet / kimlik kartı",
+        "note": "Kimlik ve iletişim bilgilerinin başvuru ekranıyla uyumlu olması."
+      },
+      {
+        "name": "Mezuniyet belgesi",
+        "where": "e-Devlet mezuniyet belgesi veya mezun olunan okul",
+        "note": "İlanın istediği öğrenim düzeyi ve program."
+      },
+      {
+        "name": "Sınav/puan belgesi",
+        "where": "ÖSYM AİS veya ilgili sınav kurumu",
+        "note": "Yalnızca ilgili alım kılavuzunun istediği sınav ve puan türü."
+      },
+      {
+        "name": "Askerlik durum belgesi (gerekiyorsa)",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "Erkek adaylar için ilgili temin statüsünün şartlarına göre."
+      },
+      {
+        "name": "Adli sicil ve arşiv kaydı",
+        "where": "e-Devlet – Adli Sicil Kaydı",
+        "note": "Kılavuzun istediği kapsam ve tarihte."
+      },
+      {
+        "name": "Sağlık ve fiziki yeterlilik belgeleri",
+        "where": "Yetkili sağlık kuruluşu / kurumun sevk edeceği hastane",
+        "note": "Önceden özel rapor alma; hangi aşamada ve hangi formatta istendiğini kılavuzdan doğrula."
+      }
+    ],
+    "applicationSteps": [
+      "JSGA resmî duyurularından hedeflediğin komutanlık, statü ve branşın güncel temin kılavuzunu indir.",
+      "Kılavuzdaki yaş hesabı, diploma/program, sınav puanı, askerlik, sağlık ve boy-kilo koşullarını ayrı bir kontrol listesine dönüştür.",
+      "Jandarma için PTM/JSGA sisteminde; Sahil Güvenlik için duyuruda belirtilen temin ekranında e-Devlet ile başvuru yap.",
+      "Başvuru kaydını ve yüklenen belgeleri kontrol ederek başvuru çıktısını sakla.",
+      "Çağrıldığında fiziki yeterlilik, mülakat, sağlık ve güvenlik aşamalarına kılavuzdaki usulle katıl.",
+      "Sonuç ve atama/temel eğitim çağrılarını kurumun resmî sayfasından takip et."
+    ],
+    "examStages": [
+      {
+        "name": "Elektronik başvuru ve belge kontrolü",
+        "detail": "Kılavuzdaki özel koşullar, eğitim ve sınav belgeleri kontrol edilir."
+      },
+      {
+        "name": "Fiziki yeterlilik",
+        "detail": "Koşu, kuvvet veya branşa özgü ölçümler kılavuzdaki test ve puanlama esaslarına göre yapılır."
+      },
+      {
+        "name": "Mülakat/mesleki değerlendirme",
+        "detail": "Kılavuzun belirlediği genel kültür, mesleki bilgi, ifade ve uygunluk ölçütleri uygulanır."
+      },
+      {
+        "name": "Sağlık kurulu ve güvenlik incelemesi",
+        "detail": "Askerî sağlık yeteneği ve güvenlik koşulları ilgili mevzuat çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Eğitim ve atama",
+        "detail": "Statünün gerektirdiği askerî eğitim başarıyla tamamlanır; atama ve görev yeri hizmet ihtiyacına göre belirlenir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Sahil güvenlik botu ve gemi görevleri",
+        "Deniz arama-kurtarma koordinasyonu",
+        "Deniz yetki alanlarında denetim ve güvenlik",
+        "Branşa göre operasyon, mühendislik ve idari yönetim"
+      ],
+      "schedule": "Nöbet, vardiya, tatbikat, saha görevi, eğitim ve görev yeri değişikliği söz konusu olabilir. Çalışma düzeni birlik, gemi/karakol, görev ve harekât temposuna göre değişir.",
+      "easy": "Düzenli eğitim, ekip disiplini, görev standardı ve kurum içi mesleki gelişim belirli bir iş akışı oluşturur.",
+      "hard": "Fiziksel ve psikolojik dayanıklılık, hiyerarşik sorumluluk, tayin, aileden uzak kalma ve gerektiğinde yüksek riskli görevler zorlayıcı olabilir.",
+      "responsibilities": [
+        "Emir-komuta zincirine ve hukuka uygun görev talimatlarına uymak.",
+        "Branş ve sınıfının gerektirdiği teknik/operasyonel görevleri yerine getirmek.",
+        "Silah, araç, haberleşme ve diğer teçhizatı emniyetli kullanmak.",
+        "Gizlilik, disiplin, insan hakları ve görev güvenliği kurallarını korumak.",
+        "Hizmet içi eğitim, tatbikat ve yeterlilik süreçlerini sürdürmek."
+      ]
+    },
+    "limits": [
+      "Personel statüsü, özlük hakları ve görev yetkileri subay/astsubay/uzman erbaş/sözleşmeli er statüsüne göre farklıdır.",
+      "Görev yeri ve branş tercihi her zaman garanti edilmez; kurum ihtiyacı ve kılavuz belirleyicidir."
+    ],
+    "preparation": [
+      "Güncel kılavuzun yaş, boy-kilo ve branş koşullarını ilk iş olarak kontrol et.",
+      "Fiziki yeterlilik için koşu, kuvvet ve hareketlilik antrenmanını kademeli uygula.",
+      "Mezuniyet ve sınav belgelerini başvuru öncesinde hazırla.",
+      "Mülakat için kurumun görev alanı, temel mevzuat ve güncel gelişmelere çalış.",
+      "Askerî yaşamın disiplin, tayin ve vardiya koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Jandarma ve Sahil Güvenlik Akademisi – 2026 subay/astsubay temini",
+        "url": "https://jsga.edu.tr/2026-yiili-muvazzafsozlesmeli-subayastsubay-temini",
+        "why": "2026 Jandarma ve Sahil Güvenlik subay/astsubay temin duyuruları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Jandarma Genel Komutanlığı",
+        "url": "https://www.jandarma.gov.tr/",
+        "why": "Jandarma personel ve görev duyuruları."
+      },
+      {
+        "name": "Sahil Güvenlik Komutanlığı",
+        "url": "https://www.sg.gov.tr/",
+        "why": "Sahil Güvenlik personel ve görev duyuruları."
+      },
+      {
+        "name": "Jandarma ve Sahil Güvenlik Akademisi",
+        "url": "https://jsga.edu.tr/",
+        "why": "Subay/astsubay öğrenci ve personel temin kılavuzları."
+      },
+      {
+        "name": "Jandarma Personel Temin Sistemi",
+        "url": "https://vatandas.jandarma.gov.tr/PTM/Giris",
+        "why": "Jandarma personel temin başvuru ekranı."
+      }
+    ],
+    "faq": [
+      {
+        "q": "KPSS ile mi alım yapılıyor?",
+        "a": "Her temin yolunda değil. İlgili statü ve branşın yıllık kılavuzunda hangi sınav türü isteniyorsa o geçerlidir."
+      },
+      {
+        "q": "Boy-kilo ve yaş şartı sabit mi?",
+        "a": "Hayır. Statü, branş ve temin yılına göre değişebilir; kılavuzdaki hesaplama esasını kullan."
+      },
+      {
+        "q": "Başvuru sonrası sağlık raporunu kendim alabilir miyim?",
+        "a": "Kurumun sevk ve rapor talimatı esas alınır; yetkisiz veya yanlış zamanda alınmış rapor kabul edilmeyebilir."
+      }
+    ]
   }
 }
