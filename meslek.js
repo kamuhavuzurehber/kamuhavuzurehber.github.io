@@ -16,7 +16,7 @@ var familyProfiles={
 var fallbackSections=function(role){var p=familyProfiles[role.family]||familyProfiles["İdari, mali ve kariyer meslekleri"];return p};
 function el(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n}
 function link(url,label,cls){var a=el("a",cls,label);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
-function list(items){var ul=el("ul");(items||[]).forEach(function(x){var li=el("li");if(typeof x==="string")li.textContent=x;else{var b=el("b","",x.name+": ");li.append(b,document.createTextNode(x.detail||x.note||""))}ul.append(li)});return ul}
+function list(items){var ul=el("ul");(items||[]).forEach(function(x){var li=el("li");if(typeof x==="string")li.textContent=x;else{var b=el("b","",x.name+": ");li.append(b,document.createTextNode(x.detail||x.note||""));if(x.where)li.append(el("small","guide-document-where"," Nereden alınır: "+x.where))}ul.append(li)});return ul}
 function panel(title,content,cls){var s=el("section","guide-panel "+(cls||""));s.append(el("h2","",title));if(typeof content==="string")s.append(el("p","",content));else s.append(content);return s}
 function render(root,role,data){
  var g=data[role.id]||null,p=fallbackSections(role),updated=g?g.lastVerified:"";document.title=role.title+" | Ayrıntılı Kariyer Rehberi - KamuHavuzu";
@@ -28,7 +28,7 @@ function render(root,role,data){
  var introTitle=panel("Bu iş gerçekte ne yapar?",g?g.summary:role.what+" "+p.daily);
  var cols=el("div","guide-columns");var left=el("div","guide-stack"),right=el("div","guide-stack");
  left.append(panel("Çalışma alanları",list(g?g.workReality.areas:[p.daily,"Kurumun merkez, taşra, saha veya tesis birimleri; görev yeri ilan ve atamaya göre değişebilir."])));
- left.append(panel("İşin iyi tarafları",list(g?["Kamu güvenliği ve mahalle yaşamına doğrudan katkı","Ekip ve kurum içinde mesleki deneyim",p.good[0]]:p.good)));
+ left.append(panel("İşin kolaylaştıran / iyi tarafları",g?g.workReality.easy:list(p.good)));
  left.append(panel("İşin zorlayıcı tarafları",list(g? [g.workReality.hard]:p.hard)));
  left.append(panel("Günlük/haftalık çalışma düzeni",g?g.workReality.schedule:"Çalışma saatleri, vardiya, nöbet, fazla mesai ve dinlenme düzeni bu unvanın mevzuatı, kurumun çalışma biçimi ve ilan/atama koşullarına göre belirlenir. Kesin saat veya vardiya varsayma."));
  right.append(panel("Mesleğe giriş yolu",g?g.applicationSteps.map(function(x,i){return {name:"Adım "+(i+1),detail:x}}):[{name:"1. Unvanı netleştir",detail:"Aynı meslek ailesindeki benzer unvanların statüleri ve giriş yolları farklı olabilir."},{name:"2. Resmî ilanı bul",detail:role.sourceName+" ve ilgili personel/başvuru portalındaki duyuruyu kontrol et."},{name:"3. Şartları karşılaştır",detail:"Diploma, KPSS, yaş, sağlık, belge, deneyim ve diğer şartları yalnızca ilandan doğrula."},{name:"4. Başvuruyu tamamla",detail:"İlanda belirtilen portalı, tarihleri ve belge biçimini takip et."},{name:"5. Sınav ve atama",detail:"Sınav, mülakat, kura, güvenlik incelemesi veya atama aşamalarını kılavuza göre takip et."}]));
