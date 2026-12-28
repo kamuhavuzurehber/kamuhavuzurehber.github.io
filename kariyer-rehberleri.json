@@ -10422,5 +10422,3600 @@
         "a": "Hayır. Mesleki eğitimleri ve görev kapsamları farklıdır; birlikte disiplinler arası çalışabilirler."
       }
     ]
+  },
+  "kh-074": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Uzman yardımcısı; Kurum mevzuatı, politika analizi, raporlama, veri değerlendirme, proje ve uzmanlık dosyaları. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS A grubu ve kurumun yazılı/sözlü giriş sınavı; başarılı uzman yardımcılığı/müfettiş yardımcılığı sonrası yeterlik",
+    "education": "İlgili kurumun uzmanlık alanına göre hukuk, siyasal bilgiler, İİBF, iktisat, işletme, mühendislik veya ilanda sayılan lisans programları.",
+    "kpss": "KPSS A grubu puanları veya kurumun belirlediği özel sınav puanı esas alınabilir; KPSS puan türü, yılı ve taban puan unvana/kuruma göre değişir. Kurum giriş sınavı ve yeterlik süreci ayrıca uygulanabilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Bakanlık merkez teşkilatı",
+        "düzenleyici kurumlar ve taşra uzmanlık birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Yoğun mevzuat, analitik raporlama, sınav sonrası yeterlik ve kurum içi rotasyon.",
+      "responsibilities": [
+        "Kurum mevzuatı, politika analizi, raporlama, veri değerlendirme, proje ve uzmanlık dosyaları.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı, müfettiş yardımcılığı ve yeterlik süreçleri."
+      },
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-075": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Müfettiş yardımcısı; Kurum ve bağlı birimlerde teftiş, inceleme, soruşturma, mevzuat ve mali/idarî işlemlerin denetimi. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS A grubu ve kurumun yazılı/sözlü giriş sınavı; başarılı uzman yardımcılığı/müfettiş yardımcılığı sonrası yeterlik",
+    "education": "İlanın kabul ettiği lisans programları; hukuk, siyasal bilgiler, İİBF, iktisat, işletme ve ilgili mühendislik/teknik programlar kurum bazında belirlenir.",
+    "kpss": "KPSS A grubu puanları veya kurumun belirlediği özel sınav puanı esas alınabilir; KPSS puan türü, yılı ve taban puan unvana/kuruma göre değişir. Kurum giriş sınavı ve yeterlik süreci ayrıca uygulanabilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Müfettiş yardımcılığına giriş, kurumun özel sınavı ve yetiştirme süreciyle olur; mezuniyet alanı, KPSS A puanı, yaş ve sağlık şartları kurum ilanında farklılaşır.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Merkez ve taşra birimleri",
+        "saha denetimleri ve kurum incelemeleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Seyahat, yoğun raporlama, mevzuatın derinlemesine öğrenilmesi ve denetim sorumluluğu.",
+      "responsibilities": [
+        "Kurum ve bağlı birimlerde teftiş, inceleme, soruşturma, mevzuat ve mali/idarî işlemlerin denetimi.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı müfettiş yardımcılığı sınav duyurusu",
+        "url": "https://www.hmb.gov.tr/duyuru/hazine-ve-maliye-mufettis-yardimciligi-giris-sinavi-duyurusu-5",
+        "why": "2026 müfettiş yardımcılığı giriş sınavı örneği."
+      },
+      {
+        "name": "Orman Genel Müdürlüğü 2026 Müfettiş Yardımcılığı ilanı",
+        "url": "https://www.ogm.gov.tr/tr/duyurular/tarim-ve-orman-bakanligi-orman-genel-mudurlugu-mufettis-yardimciligi-giris-sinavi-i%CC%87lani",
+        "why": "Kurum bazlı mezuniyet ve KPSS A şartlarının farklılaşması."
+      },
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-076": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Denetçi yardımcısı; İşletme, mali, teknik veya hizmet süreçlerinin mevzuat, standart ve performans yönünden incelenmesi. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS A grubu ve kurumun yazılı/sözlü giriş sınavı; başarılı uzman yardımcılığı/müfettiş yardımcılığı sonrası yeterlik",
+    "education": "İlanı açan kurumun denetim alanına uygun lisans programı; bölüm listesi ve varsa mesleki belge ilanda belirlenir.",
+    "kpss": "KPSS A grubu puanları veya kurumun belirlediği özel sınav puanı esas alınabilir; KPSS puan türü, yılı ve taban puan unvana/kuruma göre değişir. Kurum giriş sınavı ve yeterlik süreci ayrıca uygulanabilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu kurumları",
+        "düzenleyici/denetleyici kurumlar ve saha birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Saha denetimi, belge inceleme, tarafsızlık ve raporların hukuki sonuçları.",
+      "responsibilities": [
+        "İşletme, mali, teknik veya hizmet süreçlerinin mevzuat, standart ve performans yönünden incelenmesi.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-077": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Kontrolör yardımcısı; İdari, mali, teknik veya sektörel süreçlerin kontrolü; mevzuata uygunluk ve performans incelemesi. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS A grubu ve kurumun yazılı/sözlü giriş sınavı; başarılı uzman yardımcılığı/müfettiş yardımcılığı sonrası yeterlik",
+    "education": "Bakanlık veya kurumun kontrolörlük alanına uygun lisans programı; hukuk, İİBF, mühendislik veya ilgili teknik bölümler ilanla belirlenir.",
+    "kpss": "KPSS A grubu puanları veya kurumun belirlediği özel sınav puanı esas alınabilir; KPSS puan türü, yılı ve taban puan unvana/kuruma göre değişir. Kurum giriş sınavı ve yeterlik süreci ayrıca uygulanabilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Bakanlık taşra teşkilatı",
+        "bölge müdürlükleri ve saha birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Seyahat, farklı işletme koşulları, detaylı belge kontrolü ve raporlama.",
+      "responsibilities": [
+        "İdari, mali, teknik veya sektörel süreçlerin kontrolü; mevzuata uygunluk ve performans incelemesi.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-078": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Kaymakam adayı; İlçe yönetimi, kamu hizmetlerinin koordinasyonu, güvenlik, afet, sosyal hizmetler ve yerel idarelerle çalışma. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS A grubu ve kurumun yazılı/sözlü giriş sınavı; başarılı uzman yardımcılığı/müfettiş yardımcılığı sonrası yeterlik",
+    "education": "2027 ilanında uluslararası ilişkiler, siyaset bilimi, kamu yönetimi, iktisat, işletme, maliye, finans, ekonometri, çalışma ekonomisi ve hukuk gibi lisans alanları; bazı diğer alanlarda belirli tezli lisansüstü eğitim koşulu kabul edilmiştir.",
+    "kpss": "KPSS A grubu puanları veya kurumun belirlediği özel sınav puanı esas alınabilir; KPSS puan türü, yılı ve taban puan unvana/kuruma göre değişir. Kurum giriş sınavı ve yeterlik süreci ayrıca uygulanabilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "2027 Kaymakam Adaylığı ilanında KPSSP32 en az 70, sınav yılı 1 Ocak itibarıyla 35 yaşını doldurmamış olma ve belirli lisans/tezli yüksek lisans programları şartı yer almıştır. Bu şartlar 2027 ilanına aittir; sonraki sınavda değişebilir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kaymakamlık stajı",
+        "ilçe kaymakamlığı",
+        "valilik ve merkez staj birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Geniş sorumluluk, kriz yönetimi, farklı kurumlarla koordinasyon ve sık görev yeri değişikliği.",
+      "responsibilities": [
+        "İlçe yönetimi, kamu hizmetlerinin koordinasyonu, güvenlik, afet, sosyal hizmetler ve yerel idarelerle çalışma.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "İçişleri Bakanlığı 2027 Kaymakam Adaylığı Sınav İlanı",
+        "url": "https://www.icisleri.gov.tr/kurumlar/icisleri.gov.tr/personel-genel-mud/2027_kaymakam/kaymakam_2027.pdf",
+        "why": "2027 kaymakam adaylığı için bölüm, KPSSP32, yaş ve başvuru şartları."
+      },
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-079": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Gelir uzmanı; Vergi mükellefi işlemleri, vergi mevzuatı, tarh/tahakkuk, uzlaşma ve mükellef hizmetlerinin yürütülmesi. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS A grubu ve kurumun yazılı/sözlü giriş sınavı; başarılı uzman yardımcılığı/müfettiş yardımcılığı sonrası yeterlik",
+    "education": "İlanın kabul ettiği lisans programları ve gelir uzman yardımcılığı kariyer meslek sınavı koşulları; uzman yardımcılığı sonrası yeterlik süreci.",
+    "kpss": "KPSS A grubu puanları veya kurumun belirlediği özel sınav puanı esas alınabilir; KPSS puan türü, yılı ve taban puan unvana/kuruma göre değişir. Kurum giriş sınavı ve yeterlik süreci ayrıca uygulanabilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "2026 Gelir Uzman Yardımcılığı sınavı ÖSYM tarafından yazılı ve sözlü aşamalı yürütülmüştür; 2027 Devlet Gelir Uzman Yardımcılığı sınavı için ayrıca ilan yayımlanmıştır.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Vergi daireleri",
+        "vergi dairesi başkanlıkları ve Gelir İdaresi birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Yoğun mükellef işlemleri, değişen vergi mevzuatı ve dönemsel beyan/ödeme yoğunluğu.",
+      "responsibilities": [
+        "Vergi mükellefi işlemleri, vergi mevzuatı, tarh/tahakkuk, uzlaşma ve mükellef hizmetlerinin yürütülmesi.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "GİB 2026 Gelir Uzman Yardımcılığı sınav duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "2026 GUY giriş sınavı ve sonuç örnekleri."
+      },
+      {
+        "name": "ÖSYM 2026-GUY/2 sınavı",
+        "url": "https://www.osym.gov.tr/2026-guy2-sinavi-basvurularin-alinmasi",
+        "why": "Gelir uzman yardımcılığı giriş sınavı başvuru ve değerlendirme."
+      },
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-080": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Vergi müfettiş yardımcısı; Vergi incelemesi, mükellef kayıtlarının ve işlemlerinin vergi mevzuatına uygunluğunun denetimi. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS A grubu ve kurumun yazılı/sözlü giriş sınavı; başarılı uzman yardımcılığı/müfettiş yardımcılığı sonrası yeterlik",
+    "education": "2027 sınav ilanında hukuk, siyasal bilgiler, İİBF, iktisat, işletme, maliye ve ilanda sayılan diğer lisans programları; KPSS A puan şartı ve yaş koşulu ayrıca belirtilir.",
+    "kpss": "KPSS A grubu puanları veya kurumun belirlediği özel sınav puanı esas alınabilir; KPSS puan türü, yılı ve taban puan unvana/kuruma göre değişir. Kurum giriş sınavı ve yeterlik süreci ayrıca uygulanabilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "17 Aralık 2026 tarihli duyuru 100 Vergi Müfettiş Yardımcısı alımını ve 2027 giriş sınavı takvimini açıklamıştır. Mezuniyet, KPSS A puanı ve yaş koşulları ilan metninden kontrol edilmelidir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Vergi Denetim Kurulu",
+        "mükellef incelemeleri",
+        "merkez ve saha denetimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Yoğun mevzuat, mükellef incelemesi, seyahat ve ayrıntılı rapor hazırlama.",
+      "responsibilities": [
+        "Vergi incelemesi, mükellef kayıtlarının ve işlemlerinin vergi mevzuatına uygunluğunun denetimi.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Vergi Denetim Kurulu 100 Vergi Müfettiş Yardımcısı ilanı",
+        "url": "https://vdk.hmb.gov.tr/duyuru/100-vergi-mufettis-yardimcisi-alim-ilani",
+        "why": "2027 sınav takvimi ve kariyer meslek alımı."
+      },
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-081": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Sosyal güvenlik denetmen yardımcısı; İşyerlerinin sosyal güvenlik mevzuatına uygunluğu, kayıt dışı istihdam, prim ve sigortalılık incelemeleri. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS A grubu ve kurumun yazılı/sözlü giriş sınavı; başarılı uzman yardımcılığı/müfettiş yardımcılığı sonrası yeterlik",
+    "education": "SGK'nın denetmen yardımcılığı ilanında sayılan hukuk, İİBF ve ilgili lisans programları; KPSS A ve giriş sınavı şartları ilanda belirlenir.",
+    "kpss": "KPSS A grubu puanları veya kurumun belirlediği özel sınav puanı esas alınabilir; KPSS puan türü, yılı ve taban puan unvana/kuruma göre değişir. Kurum giriş sınavı ve yeterlik süreci ayrıca uygulanabilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "SGK il müdürlükleri",
+        "işyeri denetimleri ve saha incelemeleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Saha çalışması, işveren/çalışan görüşmeleri ve mevzuatın sürekli güncellenmesi.",
+      "responsibilities": [
+        "İşyerlerinin sosyal güvenlik mevzuatına uygunluğu, kayıt dışı istihdam, prim ve sigortalılık incelemeleri.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-082": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Sosyal güvenlik uzmanı; Sosyal güvenlik politikası, mevzuat analizi, aktüeryal/istatistiksel değerlendirme, raporlama ve hizmet süreçlerinin geliştirilmesi. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS A grubu ve kurumun yazılı/sözlü giriş sınavı; başarılı uzman yardımcılığı/müfettiş yardımcılığı sonrası yeterlik",
+    "education": "SGK'nın uzman yardımcılığı veya uzman kadrosu için açtığı ilanda belirtilen lisans programları; uzman yardımcılığı ve yeterlik süreci.",
+    "kpss": "KPSS A grubu puanları veya kurumun belirlediği özel sınav puanı esas alınabilir; KPSS puan türü, yılı ve taban puan unvana/kuruma göre değişir. Kurum giriş sınavı ve yeterlik süreci ayrıca uygulanabilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "SGK merkez teşkilatı",
+        "politika",
+        "strateji",
+        "hukuk ve hizmet birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Teknik mevzuat, veri analizi ve politika raporlarının yüksek doğruluk gerektirmesi.",
+      "responsibilities": [
+        "Sosyal güvenlik politikası, mevzuat analizi, aktüeryal/istatistiksel değerlendirme, raporlama ve hizmet süreçlerinin geliştirilmesi.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-083": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Diplomat / meslek memuru; Dış politikanın oluşturulmasına katkı, siyasi/ekonomik analiz, diplomatik temsil, müzakere ve uluslararası ilişkiler. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS A grubu ve kurumun yazılı/sözlü giriş sınavı; başarılı uzman yardımcılığı/müfettiş yardımcılığı sonrası yeterlik",
+    "education": "Dışişleri Bakanlığının meslek memurluğu ilanında sayılan lisans programları ve yabancı dil puanı; kategoriye göre farklı bölüm ve dil koşulları.",
+    "kpss": "KPSS A grubu puanları veya kurumun belirlediği özel sınav puanı esas alınabilir; KPSS puan türü, yılı ve taban puan unvana/kuruma göre değişir. Kurum giriş sınavı ve yeterlik süreci ayrıca uygulanabilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "2026 Aday Meslek Memurluğu ilanında lisans programı kategorileri, yabancı dil puanı, 35 yaş ve yazılı/kişilik-muhakeme/sözlü aşamaları açıklanmıştır.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Dışişleri Bakanlığı merkez teşkilatı",
+        "büyükelçilikler",
+        "daimi temsilcilikler ve konsolosluklar."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Yurt dışı tayin, yoğun yabancı dil kullanımı, kriz ve temsil sorumluluğu.",
+      "responsibilities": [
+        "Dış politikanın oluşturulmasına katkı, siyasi/ekonomik analiz, diplomatik temsil, müzakere ve uluslararası ilişkiler.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Dışişleri Bakanlığı 2026 Aday Meslek Memurluğu sınavı",
+        "url": "https://kariyer.mfa.gov.tr/duyurular/page1/tc-disisleri-bakanligi-aday-meslek-memurlugu-giris-sinavi-Duyurusu-01-temmuz-2026.html",
+        "why": "Meslek memurluğu görev tanımı, yabancı dil ve sınav aşamaları."
+      },
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-084": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Konsolosluk ve ihtisas memuru; Konsolosluk hizmetleri, vatandaşlık ve pasaport işlemleri, protokol, ekonomik/kültürel işler, idari-mali işler ve bilişim uzmanlığı. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS A grubu ve kurumun yazılı/sözlü giriş sınavı; başarılı uzman yardımcılığı/müfettiş yardımcılığı sonrası yeterlik",
+    "education": "Dışişleri Bakanlığının KİM ilanındaki kategoriye göre lisans programı ve yabancı dil puanı; 2026 ilanında yaş ve YDS/e-YDS koşulları açıklanmıştır.",
+    "kpss": "KPSS A grubu puanları veya kurumun belirlediği özel sınav puanı esas alınabilir; KPSS puan türü, yılı ve taban puan unvana/kuruma göre değişir. Kurum giriş sınavı ve yeterlik süreci ayrıca uygulanabilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "2026 KİM ilanında 35 yaş, kategori bazında lisans bölümü ve yabancı dil YDS/e-YDS puanı şartları yer almıştır.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Konsolosluklar",
+        "büyükelçilikler ve Bakanlık merkez birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Vatandaş talepleri, kriz anında konsolosluk hizmeti, yurt dışı görev ve yoğun dil kullanımı.",
+      "responsibilities": [
+        "Konsolosluk hizmetleri, vatandaşlık ve pasaport işlemleri, protokol, ekonomik/kültürel işler, idari-mali işler ve bilişim uzmanlığı.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Dışişleri Bakanlığı 2026 Aday KİM giriş sınavı",
+        "url": "https://kariyer.mfa.gov.tr/duyurular/page1/tc-disisleri-bakanligi-aday-konsolosluk-ve-ihtisas-memurlugu-giris-sinavi-duyurusu-13-agustos-2026.html",
+        "why": "KİM görev alanı, lisans programı, yabancı dil, yaş ve sınav aşamaları."
+      },
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-085": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "İl planlama uzmanı; İl düzeyinde kamu yatırımı, sosyoekonomik veri, stratejik plan, proje ve kurumlar arası koordinasyon. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS-B merkezi yerleştirme, Kariyer Kapısı veya kurumun özel personel ilanı",
+    "education": "İlgili kurum ilanında kabul edilen kamu yönetimi, iktisat, şehir/bölge planlama, mühendislik veya diğer lisans programları; kadro şartı kurum bazında değişir.",
+    "kpss": "KPSS-B merkezi yerleştirmesi veya kurumun özel ilanı uygulanır. P3/P93/P94 puan türü, taban puan ve nitelik kodu öğrenim düzeyi ve ilana göre belirlenir; tüm kurumlarda ortak bir taban puan yoktur.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Valilik",
+        "il planlama/koordinasyon birimleri ve yerel kamu kurumları."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Farklı kurum verilerini birleştirme, takvim ve bütçe koordinasyonu.",
+      "responsibilities": [
+        "İl düzeyinde kamu yatırımı, sosyoekonomik veri, stratejik plan, proje ve kurumlar arası koordinasyon.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-086": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "İnsan kaynakları uzmanı; Personel planlama, işe alım, özlük, performans, eğitim, iş gücü analizi ve insan kaynakları süreçleri. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS-B merkezi yerleştirme, Kariyer Kapısı veya kurumun özel personel ilanı",
+    "education": "İlanın kabul ettiği insan kaynakları, işletme, çalışma ekonomisi, kamu yönetimi, psikoloji veya ilgili lisans programları.",
+    "kpss": "KPSS-B merkezi yerleştirmesi veya kurumun özel ilanı uygulanır. P3/P93/P94 puan türü, taban puan ve nitelik kodu öğrenim düzeyi ve ilana göre belirlenir; tüm kurumlarda ortak bir taban puan yoktur.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu kurumlarının personel daireleri ve insan kaynakları birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Mevzuat, özlük hataları, personel talepleri ve çok sayıda paydaşla iletişim.",
+      "responsibilities": [
+        "Personel planlama, işe alım, özlük, performans, eğitim, iş gücü analizi ve insan kaynakları süreçleri.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-087": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Mali hizmetler uzmanı; Bütçe hazırlama, stratejik plan, performans programı, iç kontrol, mali raporlama ve harcama süreçlerinin koordinasyonu. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS A grubu ve kurumun yazılı/sözlü giriş sınavı; başarılı uzman yardımcılığı/müfettiş yardımcılığı sonrası yeterlik",
+    "education": "Mali hizmetler uzman yardımcılığı ilanlarında hukuk, İİBF, iktisat, işletme, maliye ve ilgili lisans programları; KPSS A ve yeterlik süreci.",
+    "kpss": "KPSS A grubu puanları veya kurumun belirlediği özel sınav puanı esas alınabilir; KPSS puan türü, yılı ve taban puan unvana/kuruma göre değişir. Kurum giriş sınavı ve yeterlik süreci ayrıca uygulanabilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Bakanlıklar",
+        "belediyeler",
+        "üniversiteler ve diğer kamu idarelerinin mali hizmetler birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Bütçe takvimi, mevzuat ve harcama birimleriyle koordinasyon baskısı.",
+      "responsibilities": [
+        "Bütçe hazırlama, stratejik plan, performans programı, iç kontrol, mali raporlama ve harcama süreçlerinin koordinasyonu.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Mali hizmetler uzmanlığı ve kariyer meslek duyuruları."
+      },
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-088": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Muhasebe yetkilisi; Kamu idaresinin tahsilat, ödeme, emanet, muhasebe kayıtları ve mali raporlama işlemlerinin yürütülmesi. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS-B merkezi yerleştirme, Kariyer Kapısı veya kurumun özel personel ilanı",
+    "education": "Kamu muhasebesi, mali hizmetler ve ilgili mevzuat kapsamında görevlendirme; sertifika/eğitim ve yetkilendirme koşulları kurum ve mevzuata göre değişir.",
+    "kpss": "KPSS-B merkezi yerleştirmesi veya kurumun özel ilanı uygulanır. P3/P93/P94 puan türü, taban puan ve nitelik kodu öğrenim düzeyi ve ilana göre belirlenir; tüm kurumlarda ortak bir taban puan yoktur.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Muhasebe birimleri",
+        "mal müdürlükleri",
+        "belediye ve kamu idareleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Para ve emanet işlemlerinde yüksek doğruluk, mevzuat ve hesap verme sorumluluğu.",
+      "responsibilities": [
+        "Kamu idaresinin tahsilat, ödeme, emanet, muhasebe kayıtları ve mali raporlama işlemlerinin yürütülmesi.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-089": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Memur; Yazışma, kayıt, başvuru, dosya, evrak, vatandaş işlemleri ve idari destek. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS-B merkezi yerleştirme, Kariyer Kapısı veya kurumun özel personel ilanı",
+    "education": "Ortaöğretim, ön lisans veya lisans düzeyinde ilanın nitelik kodunda belirtilen mezuniyet; bazı kadrolarda bölüm/sertifika koşulu olabilir.",
+    "kpss": "KPSS-B merkezi yerleştirmesi veya kurumun özel ilanı uygulanır. P3/P93/P94 puan türü, taban puan ve nitelik kodu öğrenim düzeyi ve ilana göre belirlenir; tüm kurumlarda ortak bir taban puan yoktur.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Bakanlıklar",
+        "belediyeler",
+        "üniversiteler",
+        "il müdürlükleri ve kamu kurumları."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Yoğun evrak, mevzuat, vatandaş iletişimi ve zaman baskısı.",
+      "responsibilities": [
+        "Yazışma, kayıt, başvuru, dosya, evrak, vatandaş işlemleri ve idari destek.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-090": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Büro personeli; Veri girişi, yazışma, dosyalama, rapor, başvuru ve birim içi idari destek. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS-B merkezi yerleştirme, Kariyer Kapısı veya kurumun özel personel ilanı",
+    "education": "İlanın istediği öğrenim düzeyi ve program; büro yönetimi, işletme, kamu yönetimi, bilgisayar veya başka alanlar pozisyona göre belirlenir.",
+    "kpss": "KPSS-B merkezi yerleştirmesi veya kurumun özel ilanı uygulanır. P3/P93/P94 puan türü, taban puan ve nitelik kodu öğrenim düzeyi ve ilana göre belirlenir; tüm kurumlarda ortak bir taban puan yoktur.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Üniversiteler",
+        "bakanlıklar",
+        "hastaneler ve kamu kurumlarının büroları."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Tekrarlı veri girişi, belge doğruluğu, çoklu iş ve kısa teslim süreleri.",
+      "responsibilities": [
+        "Veri girişi, yazışma, dosyalama, rapor, başvuru ve birim içi idari destek.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-091": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Veri hazırlama ve kontrol işletmeni; Bilgisayar ortamında veri hazırlama, kayıt, kontrol, rapor ve yazışma işlemleri. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS-B merkezi yerleştirme, Kariyer Kapısı veya kurumun özel personel ilanı",
+    "education": "İlanın istediği öğrenim düzeyi, bilgisayar sertifikası veya bilgisayar dersi/transkript koşulu; nitelik kodu kurum bazında kontrol edilmelidir.",
+    "kpss": "KPSS-B merkezi yerleştirmesi veya kurumun özel ilanı uygulanır. P3/P93/P94 puan türü, taban puan ve nitelik kodu öğrenim düzeyi ve ilana göre belirlenir; tüm kurumlarda ortak bir taban puan yoktur.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu kurumlarının bilgi işlem",
+        "yazı işleri",
+        "personel",
+        "mali ve idari birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Veri doğruluğu, yoğun ekran/klavye kullanımı ve bilgi güvenliği.",
+      "responsibilities": [
+        "Bilgisayar ortamında veri hazırlama, kayıt, kontrol, rapor ve yazışma işlemleri.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-092": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Bilgisayar işletmeni; Ofis yazılımları, veri girişi, belge hazırlama, rapor ve kurum bilgi sistemleri işlemleri. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS-B merkezi yerleştirme, Kariyer Kapısı veya kurumun özel personel ilanı",
+    "education": "İlanın istediği öğrenim düzeyi ve bilgisayar işletmenliği sertifikası veya transkriptte bilgisayar dersi koşulu; kadro nitelik kodu esas alınır.",
+    "kpss": "KPSS-B merkezi yerleştirmesi veya kurumun özel ilanı uygulanır. P3/P93/P94 puan türü, taban puan ve nitelik kodu öğrenim düzeyi ve ilana göre belirlenir; tüm kurumlarda ortak bir taban puan yoktur.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu kurumlarının idari ve teknik büroları."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Dijital sistemlerde hata, veri güvenliği ve yüksek iş hacmi.",
+      "responsibilities": [
+        "Ofis yazılımları, veri girişi, belge hazırlama, rapor ve kurum bilgi sistemleri işlemleri.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-093": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Arşiv uzmanı / arşivci; Belge yönetimi, tasnif, saklama planı, dijitalleştirme, erişim ve arşiv güvenliği. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS-B merkezi yerleştirme, Kariyer Kapısı veya kurumun özel personel ilanı",
+    "education": "Bilgi ve Belge Yönetimi, arşivcilik veya ilanda kabul edilen ilgili lisans programları; kamu arşiv mevzuatı bilgisi gerekir.",
+    "kpss": "KPSS-B merkezi yerleştirmesi veya kurumun özel ilanı uygulanır. P3/P93/P94 puan türü, taban puan ve nitelik kodu öğrenim düzeyi ve ilana göre belirlenir; tüm kurumlarda ortak bir taban puan yoktur.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu kurumlarının arşiv",
+        "evrak",
+        "dokümantasyon ve bilgi yönetimi birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Büyük belge hacmi, koruma koşulları, erişim-gizlilik dengesi.",
+      "responsibilities": [
+        "Belge yönetimi, tasnif, saklama planı, dijitalleştirme, erişim ve arşiv güvenliği.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-094": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Kütüphaneci; Koleksiyon geliştirme, kataloglama, sınıflama, kullanıcı danışmanlığı, dijital kaynak ve bilgi erişim hizmetleri. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS-B merkezi yerleştirme, Kariyer Kapısı veya kurumun özel personel ilanı",
+    "education": "Bilgi ve Belge Yönetimi lisans programı veya üniversite/kurum ilanında kabul edilen ilgili program.",
+    "kpss": "KPSS-B merkezi yerleştirmesi veya kurumun özel ilanı uygulanır. P3/P93/P94 puan türü, taban puan ve nitelik kodu öğrenim düzeyi ve ilana göre belirlenir; tüm kurumlarda ortak bir taban puan yoktur.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Üniversite",
+        "halk",
+        "okul ve özel ihtisas kütüphaneleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Dijital kaynakların güncellenmesi, kullanıcı yoğunluğu ve koleksiyon yönetimi.",
+      "responsibilities": [
+        "Koleksiyon geliştirme, kataloglama, sınıflama, kullanıcı danışmanlığı, dijital kaynak ve bilgi erişim hizmetleri.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-095": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Mütercim-tercüman; Yazılı/sözlü çeviri, resmî belge ve mevzuat çevirisi, terminoloji ve kurumlar arası iletişim. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS-B merkezi yerleştirme, Kariyer Kapısı veya kurumun özel personel ilanı",
+    "education": "Mütercim-Tercümanlık, Çeviribilim veya ilan edilen dil alanında lisans mezuniyeti; yabancı dil yeterliği ve bazen çeviri sınavı gerekir.",
+    "kpss": "KPSS-B merkezi yerleştirmesi veya kurumun özel ilanı uygulanır. P3/P93/P94 puan türü, taban puan ve nitelik kodu öğrenim düzeyi ve ilana göre belirlenir; tüm kurumlarda ortak bir taban puan yoktur.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Bakanlıklar",
+        "dış ilişkiler",
+        "adalet",
+        "göç ve uluslararası proje birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Hukuki/teknik terminoloji, kısa teslim süresi ve çeviride hata sorumluluğu.",
+      "responsibilities": [
+        "Yazılı/sözlü çeviri, resmî belge ve mevzuat çevirisi, terminoloji ve kurumlar arası iletişim.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-096": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "İstatistikçi; Veri toplama, istatistiksel analiz, örneklem, gösterge üretimi, tahmin ve raporlama. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS-B merkezi yerleştirme, Kariyer Kapısı veya kurumun özel personel ilanı",
+    "education": "İstatistik, matematik, ekonometri veya ilanın kabul ettiği nicel lisans programları.",
+    "kpss": "KPSS-B merkezi yerleştirmesi veya kurumun özel ilanı uygulanır. P3/P93/P94 puan türü, taban puan ve nitelik kodu öğrenim düzeyi ve ilana göre belirlenir; tüm kurumlarda ortak bir taban puan yoktur.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "TÜİK",
+        "bakanlıklar",
+        "SGK",
+        "sağlık ve kamu araştırma birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Veri kalitesi, yöntem seçimi, analiz hatası ve sonuçların doğru yorumlanması.",
+      "responsibilities": [
+        "Veri toplama, istatistiksel analiz, örneklem, gösterge üretimi, tahmin ve raporlama.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
+  },
+  "kh-097": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026-2027 kurum ilanları, KPSS/kurum sınavları ve ilgili kamu personel süreçleri kontrol edildi",
+    "summary": "Ekonomist; Makro/mikro ekonomik analiz, bütçe ve politika değerlendirmesi, piyasa/istihdam verisi ve raporlama. Kamu kurumunda unvanın görev kapsamı ve atanma şartı, kadroyu açan kurumun mevzuatı ve ilanıyla belirlenir.",
+    "entryType": "KPSS-B merkezi yerleştirme, Kariyer Kapısı veya kurumun özel personel ilanı",
+    "education": "İktisat, ekonomi, ekonometri veya ilanda kabul edilen ilgili lisans programları.",
+    "kpss": "KPSS-B merkezi yerleştirmesi veya kurumun özel ilanı uygulanır. P3/P93/P94 puan türü, taban puan ve nitelik kodu öğrenim düzeyi ve ilana göre belirlenir; tüm kurumlarda ortak bir taban puan yoktur.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun genel memuriyet şartlarını taşımak.",
+      "İlanın kabul ettiği öğrenim programı ve mezuniyet düzeyini karşılamak.",
+      "İlanın belirttiği KPSS puan türü/yılı veya kurum giriş sınavı koşulunu sağlamak.",
+      "Varsa yaş, yabancı dil, deneyim, sertifika ve sağlık koşullarını karşılamak.",
+      "Başvuru ve belge teslimini ilanda belirtilen sistem ve tarihlerde tamamlamak."
+    ],
+    "specialRequirements": [
+      "Kariyer mesleklerde KPSS A puan türü, yabancı dil, yaş, mezuniyet ve kurum sınavı koşulları ilgili kurumun güncel ilanında belirlenir.",
+      "Kariyer mesleklerde uzman yardımcılığı/müfettiş yardımcılığı ile uzman/müfettiş kadrosuna geçiş için kurum içi yetiştirme, staj ve yeterlik sınavı olabilir.",
+      "Kurumun kabul ettiği bölüm listesi ve nitelik kodu belirleyicidir; benzer bölüm isimleri otomatik olarak denk sayılmaz.",
+      "Görev yeri merkez/taşra ve saha denetimi arasında değişebilir; tayin ve seyahat koşullarını önceden incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru kaydı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın kabul ettiği bölüm."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği puan türü ve yıl."
+      },
+      {
+        "name": "Yabancı dil belgesi (gerekiyorsa)",
+        "where": "ÖSYM/YDS/e-YDS veya kabul edilen sınav",
+        "note": "Özellikle kariyer meslek ve diplomatik kadrolarda."
+      },
+      {
+        "name": "Denklik/hizmet/sertifika belgeleri",
+        "where": "YÖK, önceki işveren veya yetkili kurum",
+        "note": "Yalnızca ilan özel şart koşarsa."
+      },
+      {
+        "name": "Adli sicil, askerlik ve diğer beyanlar",
+        "where": "e-Devlet / Kariyer Kapısı",
+        "note": "İlanın talep ettiği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "İlanı açan kurumun resmî duyurusunu ve tam sınav kılavuzunu indir.",
+      "Öğrenim programı, KPSS puan türü, yaş, yabancı dil ve deneyim şartlarını kontrol et.",
+      "Gereken sınav puanı yoksa önce ÖSYM sınav takvimine göre başvur.",
+      "Kariyer Kapısı veya ÖSYM AİS üzerinden başvuruyu tamamla.",
+      "Ön değerlendirme, yazılı sınav, sözlü sınav ve varsa yeterlik aşamalarını takip et.",
+      "Atama sonrası kurumun eğitim, staj, yeterlik ve görev yeri koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön başvuru ve puan sıralaması",
+        "detail": "KPSS veya diğer ön koşullar kontrol edilir; bazı kurumlar kontenjanın belirli katı kadar adayı sınava çağırır."
+      },
+      {
+        "name": "Yazılı giriş sınavı",
+        "detail": "Genel yetenek, alan bilgisi ve kurum mevzuatı konuları ilanda açıklanır."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Mesleki bilgi, ifade ve analiz yeteneği ilgili mevzuat ve ilan çerçevesinde değerlendirilir."
+      },
+      {
+        "name": "Staj/yeterlik (kariyer meslekte)",
+        "detail": "Uzman yardımcılığı veya müfettiş yardımcılığı sonrasında kurumun yetiştirme ve yeterlik süreci olabilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Hazine ve Maliye",
+        "kalkınma",
+        "düzenleyici kurumlar ve kamu araştırma birimleri."
+      ],
+      "schedule": "Kurumun idari mesaisi, saha denetimleri, bütçe/sınav dönemleri ve proje takvimi çalışma temposunu etkiler.",
+      "easy": "Mevzuat, kurum süreçleri ve raporlama şablonları öğrenildikçe işler daha sistematik yürür.",
+      "hard": "Ekonomik belirsizlik, veri analizi, model varsayımları ve politika raporlaması.",
+      "responsibilities": [
+        "Makro/mikro ekonomik analiz, bütçe ve politika değerlendirmesi, piyasa/istihdam verisi ve raporlama.",
+        "Mevzuata ve kamu etiğine uygun işlem yapmak.",
+        "Veri, belge ve raporların doğruluğunu korumak.",
+        "Gizlilik ve hesap verebilirlik yükümlülüklerine uymak.",
+        "Kurum içi ve dışı paydaşlarla koordinasyon sağlamak."
+      ]
+    },
+    "limits": [
+      "Kariyer meslek unvanları aynı sınav, bölüm veya özlük statüsüne sahip değildir; her kurumun ilanı ayrı okunmalıdır.",
+      "Uzman yardımcısı veya müfettiş yardımcısı olarak başlamak, yeterlik ve atama koşullarını otomatik tamamlamaz."
+    ],
+    "preparation": [
+      "İlanı açan kurumun görev alanını ve özel mevzuatını öğren.",
+      "KPSS A/B puan türünü ve ilgili sınav takvimini planla.",
+      "Alan bilgisi, mevzuat, rapor yazımı ve analitik düşünme becerilerini geliştir.",
+      "Yabancı dil veya mesleki sertifika isteniyorsa başvuru öncesinde tamamla.",
+      "Saha denetimi, şehir dışı görev veya merkez/taşra koşullarını değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Hazine ve Maliye Bakanlığı sınav duyuruları",
+        "url": "https://www.hmb.gov.tr/kategori/sinav-duyurulari/sayfa/1",
+        "why": "Uzman yardımcılığı ve müfettiş yardımcılığı gibi kariyer meslek sınavları."
+      },
+      {
+        "name": "Gelir İdaresi Başkanlığı sınav/kariyer duyuruları",
+        "url": "https://gib.gov.tr/duyuru-arsivi/sinav-kariyer",
+        "why": "Gelir uzman yardımcılığı ve devlet gelir uzman yardımcılığı ilanları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS A/B, kurum giriş sınavları ve başvuru kılavuzları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurumların elektronik personel başvuru sistemi."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu personel ilanları ve mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu unvan için KPSS kaç puan gerekir?",
+        "a": "Tek bir ortak taban puan yoktur; kurumun ilanında puan türü, yıl ve taban puan belirtilir."
+      },
+      {
+        "q": "Her bölüm mezunu başvurabilir mi?",
+        "a": "Hayır. İlanın kabul ettiği lisans programı veya nitelik kodu esas alınır."
+      },
+      {
+        "q": "Uzman yardımcısı olduktan sonra doğrudan uzman olunur mu?",
+        "a": "Kariyer mesleklerde çoğunlukla yetiştirme, staj ve yeterlik sınavı gibi aşamalar bulunur."
+      }
+    ]
   }
 }
