@@ -183,5 +183,569 @@
         "a": "Bekçiler ayrı bir unvan/statüdür; kanun ve yönetmelikte genel kolluğa yardımcı silahlı kolluk olarak tanımlanır. Polis memuruyla aynı görev ve yetki kapsamına sahip olduğu varsayılmamalıdır."
       }
     ]
+  },
+  "kh-016": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Resmî 2026 Adalet Bakanlığı ilanı + mevzuat kontrolü",
+    "summary": "Zabıt kâtibi, adliyelerde duruşma ve kalem işlemlerinin kayıt altına alınması, dosya ve evrak akışının yürütülmesi, UYAP üzerinden işlemlerin yapılması ve yargı hizmetinin idari-teknik işleyişine destek verilmesinde görev alır. Duruşma tutanağı ve resmî kayıtların doğruluğu yüksek dikkat ve tarafsızlık gerektirir.",
+    "entryType": "Adalet Bakanlığı sözleşmeli personel ilanı / ilgili adalet komisyonu",
+    "kpss": "Adalet Bakanlığının 7 Haziran 2026 tarihli sözleşmeli personel ilanında zabıt kâtibi için KPSSP3 (lisans), KPSSP93 (ön lisans) veya KPSSP94 (ortaöğretim) puanlarından uygun olanında en az 70 şartı yer aldı. Bu eşik 2026 ilanına aittir; yeni alımda puan yılı, türü ve taban puan değişebilir.",
+    "education": "2026 ilanında zabıt kâtibi için ortaöğretim, ön lisans veya lisans mezuniyeti düzeylerinde kontenjanlar bulunuyordu. Başvurulabilecek öğrenim düzeyi ve kontenjan, adalet komisyonu ve ilan ekindeki tabloya göre belirlenir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak ve 657 sayılı Kanunun 48. maddesindeki genel şartları taşımak.",
+      "İlk defa atanacaklar için 657 sayılı Kanunun 40. maddesindeki yaş koşulunu son başvuru tarihi itibarıyla taşımak; ilan ayrıca özel yaş şartı koyarsa onu kontrol etmek.",
+      "Askerlikle ilişiği bulunmamak veya mevzuatta sayılan askerlik durumlarından birinde olmak.",
+      "İlanın kabul ettiği öğrenim düzeyinden mezun olmak ve o düzey için belirtilen KPSS puan türü/yılını sağlamak.",
+      "İlanda belirtilen adalet komisyonu ve kontenjan şartlarına uygun başvurmak."
+    ],
+    "specialRequirements": [
+      "Zabıt kâtipliği alımında klavye uygulama sınavı yapılması ve uygulama ölçütleri ilgili ilan/yönetmelik hükümlerine bağlıdır; güncel kılavuzdaki kelime, süre, hata ve değerlendirme ölçütlerini ayrıca oku.",
+      "Adalet alanı mezuniyetine ayrılan öncelikli kontenjan ile genel kontenjan ayrımı her ilanda ve komisyon bazında farklı olabilir.",
+      "2026 ilanında adalet/hukuk alanı mezuniyeti belirli komisyonlarda öncelikli kontenjan için tanımlanmıştı; bu, tüm başvurularda yalnızca adalet mezunlarının kabul edildiği anlamına gelmez.",
+      "SGK tescil ve hizmet dökümü ile mezuniyet/denklik belgeleri 2026 başvuru ilanında istenen belgeler arasındaydı."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "Başvuru ve kimlik doğrulama."
+      },
+      {
+        "name": "Mezuniyet belgesi",
+        "where": "e-Devlet mezun belgesi veya mezun olunan okul",
+        "note": "Öğrenim düzeyi ve varsa öncelikli kontenjan mezuniyetini gösterir."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS / e-Devlet",
+        "note": "İlanın kabul ettiği yıl ve puan türü."
+      },
+      {
+        "name": "SGK tescil ve hizmet dökümü / işyeri unvan listesi",
+        "where": "e-Devlet – SGK Tescil ve Hizmet Dökümü",
+        "note": "2026 ilanında barkodlu olarak sisteme yüklenmesi istenmişti."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK veya ilgili yetkili kurum",
+        "note": "Yurt dışı veya ilanda ayrıca belirtilen diploma denkliği."
+      },
+      {
+        "name": "Klavye sınavı giriş belgesi ve diğer belgeler",
+        "where": "Kariyer Kapısı ve Adalet Bakanlığı duyuruları",
+        "note": "Sınav aşamasına çağrılan aday için ilan talimatına göre."
+      }
+    ],
+    "applicationSteps": [
+      "Adalet Bakanlığı Personel Genel Müdürlüğü duyurularından zabıt kâtibi ilanını ve ek kontenjan tablolarını indir.",
+      "Öğrenim düzeyini, KPSS puan türünü/yılını ve başvuracağın adalet komisyonunu kontrol et; komisyon tercihi ve kontenjan kısıtlarını kaçırma.",
+      "İlan Kariyer Kapısı üzerinden başvuru öngörüyorsa e-Devlet ile Kariyer Kapısı İşe Alım ekranına gir; şahsen/posta başvurusunun kabul edildiğini varsayma.",
+      "İstenen mezuniyet, KPSS ve SGK belgelerini sisteme doğru biçimde yükle; başvuru onayını ve kayıt numarasını sakla.",
+      "Ön değerlendirme sonrası klavye uygulaması ve sözlü sınav tarihlerini yalnızca resmî duyurudan takip et.",
+      "Başarı sonrası belge teslimi, güvenlik/arşiv incelemesi ve sözleşme/atama işlemlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "KPSS puanı, öğrenim ve özel şartlar kontrol edilir; çağrılacak aday sayısı ve sıralama ilgili yönetmelik ve ilanda açıklanır."
+      },
+      {
+        "name": "Klavye uygulaması",
+        "detail": "Zabıt kâtibi alımının ayırt edici aşamasıdır. Klavye türü, metin, süre, doğru kelime ve hata hesabı için yalnızca güncel ilan ve sınav talimatını esas al."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "İlgili mevzuat ve ilan çerçevesinde yapılır; değerlendirme başlıkları ve başarı eşiği güncel kılavuzdan kontrol edilmelidir."
+      },
+      {
+        "name": "Nihai değerlendirme ve atama",
+        "detail": "Sınav sonuçları, belge kontrolleri ve ilgili güvenlik/arşiv süreçlerinden sonra atama/sözleşme işlemleri yürütülür."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Ceza, hukuk ve diğer adli yargı mahkemelerinin yazı işleri",
+        "Duruşma hazırlığı, tutanak ve dosya kayıtları",
+        "UYAP üzerinden evrak, müzekkere ve karar işlemleri",
+        "Kalem içi evrak akışı ve vatandaş/avukat başvurularının usulüne uygun yönlendirilmesi"
+      ],
+      "schedule": "Adliye ve birimin çalışma düzenine bağlıdır. Duruşma yoğunluğu, dosya hacmi ve dönemsel iş yükü mesai temposunu etkileyebilir; her adliyede aynı yoğunluk veya fazla mesai olduğu varsayılmamalıdır.",
+      "easy": "Düzenli kayıt tutma, klavye becerisi, mevzuat ve UYAP pratiği oturdukça iş akışı daha sistematik hâle gelebilir.",
+      "hard": "Hata payı düşük resmî kayıtlar, yoğun duruşma takvimi, hızlı ve doğru yazma, gizlilik ve süre takibi baskı oluşturabilir.",
+      "responsibilities": [
+        "Duruşma ve işlemlere ilişkin kayıtları usulüne uygun tutmak.",
+        "Evrak ve dosya akışını düzenli, izlenebilir ve zamanında yürütmek.",
+        "UYAP ve kurum sistemlerini yetki sınırları içinde kullanmak.",
+        "Taraflara eşit, tarafsız ve saygılı davranmak; hukuki danışmanlık yapmamak.",
+        "Kişisel verileri ve soruşturma/yargılama gizliliğini korumak."
+      ]
+    },
+    "limits": [
+      "Zabıt kâtibi yargısal karar veren hâkim veya savcı değildir; görev alanı yazı işleri ve kayıt süreçleridir.",
+      "Vatandaşa hukuki sonuç veya dava stratejisi garantisi verilmez; tarafsızlık ve gizlilik esastır."
+    ],
+    "preparation": [
+      "Her gün süre tutarak Türkçe metin yazma ve doğruluk çalışması yap; yalnızca hız değil hatasızlık da önemlidir.",
+      "İlanın klavye uygulaması için belirttiği klavye düzeni ve sınav kurallarını öğren.",
+      "Anayasa, 657 sayılı Kanun, temel yargı teşkilatı ve kalem işleyişine ilişkin temel bilgileri çalış.",
+      "Kariyer Kapısı başvurusunda komisyon/öğrenim kontenjanı ve belge yükleme alanlarını iki kez kontrol et.",
+      "Adliye ortamında gizlilik, tarafsızlık ve stres yönetiminin önemini kavra."
+    ],
+    "officialSources": [
+      {
+        "name": "Adalet Bakanlığı Personel Genel Müdürlüğü – 2026 sözleşmeli personel ilanı",
+        "url": "https://pgm.adalet.gov.tr/Home/SayfaDetay/2026sozlesmelitasra",
+        "why": "2026 zabıt kâtibi ve mübaşir kontenjanları, KPSS ve başvuru evrakı örneği."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "İlan başvuru ekranı; yalnızca duyuruda bu kanal gösterildiğinde kullan."
+      },
+      {
+        "name": "Adalet Bakanlığı",
+        "url": "https://www.adalet.gov.tr/",
+        "why": "Bakanlık ve adliye duyuruları."
+      },
+      {
+        "name": "UYAP",
+        "url": "https://uyap.gov.tr/",
+        "why": "Yargı bilişim sistemi hakkında resmî bilgi."
+      },
+      {
+        "name": "e-Devlet",
+        "url": "https://www.turkiye.gov.tr/",
+        "why": "Mezuniyet ve SGK kayıtları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Zabıt kâtibi olmak için adalet mezunu olmak şart mı?",
+        "a": "Her alımda tüm kontenjanlar için zorunlu değildir. 2026 ilanında adalet/hukuk alanı mezunlarına bazı komisyonlarda öncelikli kontenjan düzenlenmiş, genel kontenjanlar da bulunmuştur. Yeni ilanın kontenjan tablosunu esas al."
+      },
+      {
+        "q": "KPSS 70 yeterli mi?",
+        "a": "2026 ilanındaki asgari eşik 70'ti; bu tek başına atanmayı garanti etmez. Sıralama, kontenjan ve sınav aşamaları belirleyicidir."
+      },
+      {
+        "q": "Klavye sınavı var mı?",
+        "a": "Zabıt kâtibi alımının önemli aşaması klavye uygulamasıdır. Kelime, süre ve hata ölçütleri güncel sınav duyurusundan okunmalıdır."
+      }
+    ]
+  },
+  "kh-017": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Resmî 2026 Adalet Bakanlığı ilanı kontrolü",
+    "summary": "Mübaşir, adliyede duruşma ve mahkeme işleyişine yardımcı olan; duruşma salonunun hazırlanması, tarafların ve ilgililerin usulüne uygun yönlendirilmesi, dosya ve evrakın ilgili birimlere ulaştırılması gibi işleri yürüten adliye personelidir.",
+    "entryType": "Adalet Bakanlığı sözleşmeli personel ilanı / ilgili adalet komisyonu",
+    "kpss": "Adalet Bakanlığının 7 Haziran 2026 tarihli sözleşmeli personel ilanında mübaşir için KPSSP3, KPSSP93 veya KPSSP94 puan türlerinden uygun olanında en az 70 şartı yer aldı. Bu puan eşiği yalnızca ilgili 2026 ilanına aittir; yeni ilanın puan yılı ve taban puanı ayrıca kontrol edilmelidir.",
+    "education": "2026 ilanında genel mezuniyet kontenjanı için en az lise veya dengi okul mezuniyeti; bazı komisyonlarda öncelikli mezuniyet kontenjanı için hukuk fakültesi, adalet meslek yüksekokulu veya ilgili adalet programı mezuniyeti düzenlenmişti.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak ve 657 sayılı Kanunun 48. maddesindeki genel şartları taşımak.",
+      "İlk defa atanacaklar için 657 sayılı Kanunun 40. maddesindeki yaş şartını son başvuru tarihinde taşımak.",
+      "Askerlik durumunun 2026 ilanında belirtilen uygun hâllerden birinde olması.",
+      "İlanın kabul ettiği öğrenim düzeyinden mezun olmak ve o düzey için geçerli KPSS puan türü/yılı şartını sağlamak.",
+      "İlgili adalet komisyonu ve kontenjanın mezuniyet koşuluna uymak."
+    ],
+    "specialRequirements": [
+      "Öncelikli mezuniyet kontenjanı ile genel mezuniyet kontenjanı ayrımı komisyon ve ilan eklerine göre değişebilir.",
+      "2026 ilanında genel mezuniyet kontenjanı için lise veya dengi okul mezuniyeti kabul edilmişti; öncelikli kontenjanlarda adalet/hukuk alanı mezuniyeti aranmıştı.",
+      "Mübaşirlikte klavye sınavı zabıt kâtipliğiyle aynı şekilde varsayılmamalıdır; sınav aşamaları ilgili ilan ve yönetmelikte ne yazıyorsa odur.",
+      "Görev yeri ve adalet komisyonu seçimi başvurudan sonra değiştirilemeyebilir; tercih ekranını dikkatle kontrol et."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "Başvuru kimlik doğrulaması."
+      },
+      {
+        "name": "Mezuniyet belgesi",
+        "where": "e-Devlet mezun belgesi veya mezun olunan okul",
+        "note": "Genel veya öncelikli mezuniyet şartını kanıtlar."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS / e-Devlet",
+        "note": "İlanın kabul ettiği puan türü ve sınav yılı."
+      },
+      {
+        "name": "SGK tescil ve hizmet dökümü / işyeri unvan listesi",
+        "where": "e-Devlet – SGK Tescil ve Hizmet Dökümü",
+        "note": "2026 ilanında barkodlu belge olarak istenmişti."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK veya ilgili yetkili kurum",
+        "note": "İlanın istediği diploma denkliği."
+      }
+    ],
+    "applicationSteps": [
+      "Adalet Bakanlığı Personel Genel Müdürlüğünün güncel mübaşir ilanını ve eklerini aç.",
+      "Genel mezuniyet veya öncelikli mezuniyet kontenjanından hangisine başvurabileceğini komisyon bazında doğrula.",
+      "KPSS puan türü, puan yılı, taban puan ve yaş şartını kontrol et.",
+      "İlanın gösterdiği Kariyer Kapısı ekranından e-Devlet ile başvuru yap; başvuru bitiş saatini kaçırma.",
+      "Ön değerlendirme, sözlü sınav ve belge teslimi duyurularını ilgili adalet komisyonunun resmî sayfasından takip et.",
+      "Atama öncesi istenen belgeleri ve güvenlik/arşiv incelemesi süreçlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS sıralaması ve ön değerlendirme",
+        "detail": "Adayların puanları ve başvuru koşulları ilan ve ilgili yönetmelik esaslarına göre incelenir."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "İlan ve Adalet Bakanlığı Memur Sınav, Atama ve Nakil Yönetmeliğinde yer alan ölçütlere göre yapılır. Konu ve başarı eşiğini ilgili dönemin kılavuzundan doğrula."
+      },
+      {
+        "name": "Nihai başarı ve atama",
+        "detail": "Komisyon başarı listesi, belge kontrolleri ve gerekli güvenlik/arşiv süreçlerinden sonra atama/sözleşme işlemleri yürütülür."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Mahkeme ve duruşma salonları",
+        "Duruşma öncesi salon ve evrak hazırlığı",
+        "Taraf, tanık ve ilgililerin doğru yere yönlendirilmesi",
+        "Mahkeme kalemi ile duruşma salonu arasındaki evrak ve iş akışı"
+      ],
+      "schedule": "Adliyenin mesai düzenine ve duruşma takvimine bağlıdır. Duruşma günleri ve yoğun mahkemelerde tempo artabilir.",
+      "easy": "Görev akışının ve mahkeme salonu düzeninin öğrenilmesi, ekip içi koordinasyonu kolaylaştırır.",
+      "hard": "Aynı gün içinde çok sayıda duruşma, vatandaşlarla yoğun iletişim, ayakta çalışma ve zaman baskısı yorucu olabilir.",
+      "responsibilities": [
+        "Duruşma salonunu ve ilgili hazırlıkları görev talimatına göre yürütmek.",
+        "Tarafları, tanıkları ve ilgilileri usulüne uygun yönlendirmek.",
+        "Evrakı doğru birime ve zamanında ulaştırmak.",
+        "Mahkeme düzenine, gizlilik ve tarafsızlık kurallarına uymak.",
+        "Hâkim ve yazı işleri talimatlarını görev sınırları içinde yerine getirmek."
+      ]
+    },
+    "limits": [
+      "Mübaşir yargısal karar vermez ve taraflara hukuki danışmanlık sunmaz.",
+      "Taraflar arasında ayrım yapamaz; duruşma düzeni ve yönlendirme görevini usulüne uygun yürütür."
+    ],
+    "preparation": [
+      "Adliye teşkilatı, mahkeme türleri ve temel duruşma akışını öğren.",
+      "657 sayılı Kanun ve Adalet Bakanlığı personel mevzuatına ilişkin temel bilgileri çalış.",
+      "İletişim, dikkat, zaman yönetimi ve stres altında sakin kalma pratiği yap.",
+      "Başvuru öncesinde komisyon ve kontenjan eklerini dikkatle incele."
+    ],
+    "officialSources": [
+      {
+        "name": "Adalet Bakanlığı Personel Genel Müdürlüğü – 2026 sözleşmeli personel ilanı",
+        "url": "https://pgm.adalet.gov.tr/Home/SayfaDetay/2026sozlesmelitasra",
+        "why": "Mübaşir genel/öncelikli mezuniyet kontenjanı, KPSS ve belge şartlarının 2026 örneği."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "İlanın yönlendirdiği elektronik başvuru kanalı."
+      },
+      {
+        "name": "Adalet Bakanlığı",
+        "url": "https://www.adalet.gov.tr/",
+        "why": "Adliye ve personel duyuruları."
+      },
+      {
+        "name": "e-Devlet",
+        "url": "https://www.turkiye.gov.tr/",
+        "why": "Mezuniyet ve SGK kayıtları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Mübaşir olmak için adalet mezunu olmak zorunlu mu?",
+        "a": "Her kontenjan için değil. 2026 ilanında genel mezuniyet kontenjanı en az lise mezuniyetini kabul ederken bazı komisyonlarda adalet/hukuk alanı mezunlarına öncelikli kontenjan açılmıştı."
+      },
+      {
+        "q": "Mübaşirlikte KPSS kaç olmalı?",
+        "a": "2026 Adalet Bakanlığı ilanında ilgili puan türlerinde en az 70 şartı bulunuyordu. Yeni ilanın puan yılı ve taban puanı farklı olabilir."
+      },
+      {
+        "q": "Mübaşir ne iş yapar?",
+        "a": "Duruşma salonu ve mahkeme işleyişine yardımcı olur; tarafları yönlendirir, evrak ve salon düzenini görev talimatına göre yürütür."
+      }
+    ]
+  },
+  "kh-023": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Belediye İtfaiye Yönetmeliği kontrolü",
+    "summary": "İtfaiye eri; yangın söndürme, arama-kurtarma, trafik kazası ve benzeri acil olaylara müdahale, önleyici tedbir ve eğitim faaliyetlerinde belediye itfaiye teşkilatında görev yapar. İş, yalnızca yangına su sıkmaktan ibaret değildir; ekip çalışması, fiziksel dayanıklılık, risk değerlendirmesi ve ekipman disiplini gerektirir.",
+    "entryType": "Belediyenin izinli kadro ilanı ve giriş sınavı",
+    "kpss": "Belediye İtfaiye Yönetmeliği, ilanda belirtilen geçerli KPSS puan türü ve asgari puanı şart koşar. Tek bir sabit taban puan yoktur; belediye her alım duyurusunda puan türü ve eşiği açıklar.",
+    "education": "Yönetmelikte asgari öğrenim lise veya dengi okul olarak düzenlenmiştir. Belediye, alım ihtiyacına göre ön lisans/lisans programı, bölüm veya sürücü belgesi gibi ek nitelikleri ilanında belirtebilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun 48. maddesindeki genel memuriyet şartlarını taşımak.",
+      "En az lise veya dengi okul mezunu olmak.",
+      "Erkeklerde en az 1,67 m, kadınlarda en az 1,60 m boy şartını ve yönetmelikteki boy-kilo farkı sınırını karşılamak.",
+      "Sınav tarihinde 30 yaşını doldurmamış olmak.",
+      "Geçerli KPSS puan türü ve belediye ilanında belirtilen asgari puana sahip olmak.",
+      "Kapalı alan, dar alan ve yükseklik gibi fobiler bakımından görevin çalışma koşullarına uygun olmak.",
+      "İtfaiye teşkilatının ihtiyacına göre ilanda istenen sınıfta sürücü belgesine sahip olmak."
+    ],
+    "specialRequirements": [
+      "Boy-kilo ölçümü ve yaş hesabı yönetmelikte belirtilen tarihe ve usule göre yapılır; kendi ölçümünü ilan günü belediye uygulamasıyla karşılaştır.",
+      "Sürücü belgesi sınıfı belediyenin ihtiyacına göre değişebilir; her ilanda aynı sınıf aranmaz.",
+      "Belediye ilanında belirli ön lisans/lisans programı veya mesleki nitelik istenebilir; lise mezuniyeti asgari şarttır, her kadroya tek başına yeterli değildir.",
+      "Uygulamalı sınavda mesleki bilgi, araç kullanımı ve fiziksel dayanıklılık ölçülebilir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik kartı",
+        "where": "Nüfus ve Vatandaşlık İşleri",
+        "note": "Başvuru kimlik doğrulaması."
+      },
+      {
+        "name": "Mezuniyet belgesi",
+        "where": "e-Devlet mezun belgesi veya mezun olunan okul",
+        "note": "İlanın istediği öğrenim düzeyini ve programı göstermeli."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS / e-Devlet",
+        "note": "İlanın kabul ettiği puan türü ve geçerlilik süresi."
+      },
+      {
+        "name": "Sürücü belgesi",
+        "where": "Nüfus ve Vatandaşlık İşleri / e-Devlet",
+        "note": "Belediye ilanında istenen sınıf."
+      },
+      {
+        "name": "Başvuru formu ve diğer belgeler",
+        "where": "İlgili belediyenin insan kaynakları/itfaiye dairesi duyurusu",
+        "note": "Yönetmelik başvuruda şahsen başvuru ve asıl/onaylı belge ibrazı düzenler; güncel ilanı takip et."
+      }
+    ],
+    "applicationSteps": [
+      "Belediyenin itfaiye eri kadrosu için gerekli atama izni ve resmî ilanını bekle; her belediye istediği zaman sınırsız kadro açamaz.",
+      "İlanda öğrenim programı, KPSS puan türü/eşiği, sürücü belgesi, yaş ve boy-kilo koşullarını tek tek kontrol et.",
+      "Yönetmelik uyarınca başvuru şahsen yapılır; ilandaki adres, tarih, saat ve belge teslim yöntemine uy.",
+      "KPSS sıralamasında kadro sayısının beş katına kadar aday sınava çağrılabilir; eşit puanlı son sıradakiler de çağrılır.",
+      "Yazılı veya sözlü bölüm ile uygulamalı sınava hazırlan; araç ve fiziksel dayanıklılık ölçümlerinin belediye duyurusunu incele.",
+      "Başarı listesi, belge kontrolü ve atama işlemlerini belediyenin resmî sayfasından takip et."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS sıralaması",
+        "detail": "Adaylar KPSS puanlarına göre sıralanır; boş kadro sayısının beş katına kadar aday sınava çağrılır. Son sırayla eşit puanlı adaylar da çağrılır."
+      },
+      {
+        "name": "Yazılı veya sözlü sınav",
+        "detail": "Anayasa, Atatürk İlkeleri ve İnkılap Tarihi, 657 sayılı Kanun ve mahalli idare mevzuatı konuları kapsanır."
+      },
+      {
+        "name": "Uygulamalı sınav",
+        "detail": "Mesleki bilgi ve yetenek, araç kullanımı ve fiziksel dayanıklılık gibi özellikler ölçülebilir."
+      },
+      {
+        "name": "Puanlama",
+        "detail": "Sınavın yazılı/sözlü bölümü %40, uygulamalı bölümü %60 ağırlıklıdır; sınav puanında en az 60 gerekir. Atamaya esas puan sınav puanı ile KPSS puanının aritmetik ortalamasıdır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Yangınlara müdahale ve söndürme",
+        "Trafik kazası ve teknik kurtarma olayları",
+        "Arama-kurtarma ve afet müdahalesi",
+        "Yangın önleme, denetim ve halkı bilgilendirme faaliyetleri",
+        "Araç, hortum, solunum cihazı ve diğer ekipmanın kontrolü"
+      ],
+      "schedule": "Vardiya ve nöbet düzeni belediye teşkilatının planına göre değişir. Acil çağrılar, tatil günleri ve gece müdahaleleri olabilir; kesin vardiya biçimi belediyenin çalışma düzeninden öğrenilmelidir.",
+      "easy": "Ekip içi görev paylaşımı, düzenli tatbikat ve ekipman hâkimiyeti müdahale sürecini kolaylaştırır.",
+      "hard": "Yüksek fiziksel efor, sıcak/duman, yükseklik ve dar alan, travmatik olaylar, gece çağrıları ve ekip güvenliği sorumluluğu işin zor taraflarıdır.",
+      "responsibilities": [
+        "Olay yerine ekip amiri ve müdahale planına uygun hareket etmek.",
+        "Kişisel koruyucu donanımı doğru kullanmak ve ekip güvenliğini gözetmek.",
+        "Araç ve müdahale ekipmanının hazır olmasını sağlamak.",
+        "Olay kayıtlarını ve müdahale sonrası kontrolleri yapmak.",
+        "Eğitim, tatbikat ve önleyici faaliyetlere katılmak."
+      ]
+    },
+    "limits": [
+      "İtfaiye eri tek başına ve plansız müdahale etmemeli; ekip amiri, olay komutası ve iş güvenliği talimatlarına uymalıdır.",
+      "Her belediyenin araç, uzmanlık ve müdahale kapasitesi aynı değildir; görev dağılımı yerel teşkilat yapısına göre değişir."
+    ],
+    "preparation": [
+      "Kondisyonunu kademeli geliştir; koşu, kuvvet, hareketlilik ve dayanıklılık çalışmalarını sağlık durumuna uygun planla.",
+      "Yükseklik, dar alan ve kapalı mekân gibi çalışma koşullarını gerçekçi değerlendir.",
+      "İstenen sürücü belgesi sınıfını önceden edin; belge sınıfını ilandan doğrula.",
+      "Anayasa, 657 sayılı Kanun ve mahalli idare mevzuatı konularına çalış.",
+      "Temel yangın güvenliği, ilk yardım ve ekip çalışması bilgisini geliştir; resmî sertifika gerekliliğini ilan belirler."
+    ],
+    "officialSources": [
+      {
+        "name": "Belediye İtfaiye Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=10713&MevzuatTertip=5&MevzuatTur=7",
+        "why": "Aday şartları, boy-kilo/yaş, KPSS, başvuru, sınav ve puanlama."
+      },
+      {
+        "name": "Yerel Yönetimler Genel Müdürlüğü",
+        "url": "https://yerelyonetimler.csb.gov.tr/",
+        "why": "Belediye personel ve yerel yönetim duyuruları."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Belediye alım ilanları ve mevzuat değişiklikleri."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS takvimi ve sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "İtfaiye eri olmak için KPSS kaç puan gerekir?",
+        "a": "Yönetmelik tek bir sabit puan belirlemez; belediye ilanında puan türü ve asgari puan açıklanır."
+      },
+      {
+        "q": "Boy ve yaş şartı var mı?",
+        "a": "Yönetmelikte erkeklerde 1,67 m, kadınlarda 1,60 m asgari boy; boy-kilo farkı ölçütü ve sınav tarihinde 30 yaşını doldurmamış olma şartı düzenlenmiştir."
+      },
+      {
+        "q": "Başvuru internetten mi yapılır?",
+        "a": "Yönetmelikte başvuru şahsen düzenlenmiştir. Belediyenin güncel ilanında açıklanan başvuru usulü, yer ve tarih esas alınmalıdır."
+      }
+    ]
+  },
+  "kh-024": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Belediye Zabıta Yönetmeliği kontrolü",
+    "summary": "Zabıta memuru, belediyenin yetki ve sorumluluk alanında belediye emir ve yasakları, ruhsat ve işyeri denetimleri, pazar yerleri, işgal ve çevre düzeni gibi yerel kamu düzeni konularında görev yapar. İşin önemli bölümü mevzuata uygun denetim, tutanak, vatandaş iletişimi ve saha çalışmasıdır.",
+    "entryType": "Belediyenin zabıta memuru giriş sınavı",
+    "kpss": "Belediye Zabıta Yönetmeliği, ilanda belirtilen geçerli KPSS puan türü ve asgari puanı şart koşar; ülke çapında her alım için tek bir taban puan yoktur. Adaylar KPSS puanına göre sıralanır.",
+    "education": "Yönetmelikte asgari öğrenim lise veya dengi okul olarak düzenlenmiştir. Belediyeler ihtiyaca göre ön lisans/lisans programı veya başka özel nitelikleri ilanında belirtebilir.",
+    "ordinaryRequirements": [
+      "657 sayılı Kanunun 48. maddesindeki genel memuriyet şartlarını taşımak.",
+      "En az lise veya dengi okul mezunu olmak.",
+      "Erkeklerde en az 1,67 m, kadınlarda en az 1,60 m boy şartını ve yönetmelikteki boy-kilo farkı sınırını karşılamak.",
+      "Sınav tarihinde 30 yaşını doldurmamış olmak.",
+      "İlanın belirttiği geçerli KPSS puan türü ve asgari puana sahip olmak."
+    ],
+    "specialRequirements": [
+      "Boy-kilo ölçümü ve yaş hesabı yönetmelikteki usule göre yapılır.",
+      "Belediye, kadronun niteliğine göre öğrenim düzeyi, bölüm veya sürücü belgesi gibi ek şartları ilanda belirtebilir; her zabıta ilanında aynı ek şartlar yoktur.",
+      "KPSS sıralamasında kadro sayısının beş katına kadar aday sınava çağrılır; son sıradaki adayla aynı puana sahip olanlar da çağrılır.",
+      "Uygulamalı sınavda mesleki bilgi ve sportif dayanıklılık gibi özellikler ölçülebilir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik kartı",
+        "where": "Nüfus ve Vatandaşlık İşleri",
+        "note": "Başvuru kimlik doğrulaması."
+      },
+      {
+        "name": "Mezuniyet belgesi",
+        "where": "e-Devlet mezun belgesi veya mezun olunan okul",
+        "note": "İlanın istediği öğrenim düzeyi ve program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS / e-Devlet",
+        "note": "İlanın kabul ettiği puan türü ve geçerlilik süresi."
+      },
+      {
+        "name": "Başvuru formu",
+        "where": "İlgili belediyenin insan kaynakları birimi/duyurusu",
+        "note": "Yönetmelik ekindeki başvuru formu."
+      },
+      {
+        "name": "Sürücü belgesi veya diğer ek belgeler (ilan istiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / ilgili yetkili kurum",
+        "note": "Her alımda zorunlu değildir; belediye ilanını esas al."
+      }
+    ],
+    "applicationSteps": [
+      "Belediyenin zabıta memuru kadrosu için yayımladığı resmî giriş sınavı ilanını bul.",
+      "Öğrenim, bölüm, KPSS puan türü/eşiği, yaş ve boy-kilo koşullarını kontrol et.",
+      "Başvuru yönetmelikte şahsen düzenlenmiştir; belediyenin belirttiği yerde ve sürede kimlik, mezuniyet, KPSS ve diğer belgeleri ibraz et.",
+      "KPSS sıralamasında kadro sayısının beş katına kadar sınava çağrılabileceğini dikkate al.",
+      "Yazılı veya sözlü ve uygulamalı sınavlara hazırlan; sınav yeri, konusu ve puanlamayı ilan ekinden doğrula.",
+      "Sonuç, asıl/yedek liste ve atama sürecini belediyenin resmî internet adresinden takip et."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS sıralaması",
+        "detail": "Adaylar puana göre sıralanır; kadro sayısının beş katına kadar aday sınava çağrılır. Son sıradaki puanla eşit olanlar da çağrılır."
+      },
+      {
+        "name": "Yazılı veya sözlü sınav",
+        "detail": "Anayasa, Atatürk İlkeleri ve İnkılap Tarihi, 657 sayılı Kanun ve mahalli idarelerle ilgili temel mevzuat konuları kapsanır."
+      },
+      {
+        "name": "Uygulamalı sınav",
+        "detail": "Mesleki bilgi ve yetenek ile sportif dayanıklılık gibi özellikler ölçülebilir."
+      },
+      {
+        "name": "Puanlama",
+        "detail": "Yazılı/sözlü ve uygulamalı sınav bölümleri %50-%50 ağırlıktadır. Sınav puanında en az 60 gerekir; atamaya esas puan sınav puanı ve KPSS puanının aritmetik ortalamasıdır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İşyeri ve ruhsat denetimleri",
+        "Pazar yerleri ve seyyar satış düzeni",
+        "Kaldırım/yol işgali ve belediye emir-yasaklarının uygulanması",
+        "Çevre, görüntü ve kent düzeni denetimleri",
+        "Vatandaş şikâyetlerinin incelenmesi ve tutanak süreçleri"
+      ],
+      "schedule": "Belediye biriminin vardiya ve saha planına göre değişir. Pazar, etkinlik, sezon ve denetim yoğunluğu bazı dönemlerde çalışma saatlerini etkileyebilir.",
+      "easy": "Mevzuatın ve denetim prosedürlerinin öğrenilmesi, standart kontrol listeleri ve ekip çalışması iş akışını kolaylaştırır.",
+      "hard": "Saha koşulları, vatandaşla zaman zaman gergin iletişim, itiraz ve şikâyet yönetimi, ayakta çalışma ve mevzuata uygun tutanak düzenleme sorumluluğu zorlayıcı olabilir.",
+      "responsibilities": [
+        "Belediye emir ve yasaklarını ilgili mevzuat ve yetki sınırları içinde uygulamak.",
+        "Denetimleri kayıt altına almak ve tutanakları usulüne uygun düzenlemek.",
+        "Vatandaşlara eşit, ölçülü ve saygılı davranmak.",
+        "İşyeri, pazar ve kamusal alan denetimlerinde ekip ve amir talimatlarına uymak.",
+        "Kişisel veri, delil ve idari işlem süreçlerinde gizlilik ve usul kurallarını korumak."
+      ]
+    },
+    "limits": [
+      "Zabıta belediye zabıtasıdır; polis veya jandarmanın genel kolluk yetkilerine sahip değildir.",
+      "İdari yaptırım ve denetim işlemleri yalnızca belediye mevzuatının verdiği yetki, usul ve sınırlar içinde yürütülür."
+    ],
+    "preparation": [
+      "Anayasa, 657 sayılı Kanun ve belediye mevzuatının temel başlıklarını çalış.",
+      "Günlük yürüyüş ve kondisyonunu artır; uygulamalı sınavın içeriği belediyeye göre değişir.",
+      "Tutanak yazımı, sakin iletişim, çatışma azaltma ve vatandaşla doğru diyalog becerilerini geliştir.",
+      "Belediye ilanında belirtilen KPSS puan türü, bölüm ve ek şartları başvuru öncesi kontrol et."
+    ],
+    "officialSources": [
+      {
+        "name": "Belediye Zabıta Yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=11244&MevzuatTertip=5&MevzuatTur=7",
+        "why": "Aday şartları, yaş/boy-kilo, başvuru, KPSS sıralaması ve sınav puanlaması."
+      },
+      {
+        "name": "Yerel Yönetimler Genel Müdürlüğü",
+        "url": "https://yerelyonetimler.csb.gov.tr/",
+        "why": "Yerel yönetim personel duyuruları ve belediye mevzuatı."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Belediye alım ilanları ve mevzuat değişiklikleri."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS takvimi ve sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Zabıta olmak için KPSS kaç puan gerekir?",
+        "a": "Yönetmelik tek bir taban puan koymaz. İlgili belediye ilanında puan türü ve asgari puan açıklanır."
+      },
+      {
+        "q": "Zabıta alımında boy ve yaş şartı var mı?",
+        "a": "Yönetmelikte erkeklerde 1,67 m, kadınlarda 1,60 m asgari boy, boy-kilo farkı ölçütü ve sınav tarihinde 30 yaşını doldurmamış olma şartı düzenlenmiştir."
+      },
+      {
+        "q": "Zabıta polis midir?",
+        "a": "Hayır. Zabıta belediyenin görev ve yetki alanında çalışan yerel idare personelidir; genel kollukla aynı yetkilere sahip değildir."
+      }
+    ]
   }
 }
