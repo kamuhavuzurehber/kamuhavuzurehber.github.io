@@ -3491,5 +3491,3389 @@
         "a": "Tercih bildirimi olsa bile atama ve görev yeri kuvvet ihtiyacına göre belirlenebilir."
       }
     ]
+  },
+  "kh-025": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Uzman hekim; Tanı, tedavi, konsültasyon, komplikasyon yönetimi ve uzmanlık alanına özgü girişimsel işlemler. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Tıp fakültesi mezuniyeti ve ilgili uzmanlık dalında uzmanlık eğitimi/uzmanlık belgesi gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Uzmanlık alanına göre poliklinik",
+        "servis",
+        "ameliyathane",
+        "yoğun bakım veya acil servis."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Nöbet, hasta yükü, klinik kararların hukuki/etik sorumluluğu ve yüksek duygusal yük.",
+      "responsibilities": [
+        "Tanı, tedavi, konsültasyon, komplikasyon yönetimi ve uzmanlık alanına özgü girişimsel işlemler.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-026": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Pratisyen hekim; Birinci basamak, acil değerlendirme, koruyucu sağlık, temel tanı/tedavi ve sevk. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Tıp fakültesi mezuniyeti ve hekimlik yapma yetkisi gerekir; uzmanlık belgesi gerektiren kadrolar bu rehberin dışındadır.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Aile sağlığı merkezi",
+        "toplum sağlığı",
+        "acil servis ve kurum hekimliği gibi ilan edilen birimler."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Acil karar, yoğun hasta akışı, nöbet ve sınırlı kaynaklarla hizmet sunumu.",
+      "responsibilities": [
+        "Birinci basamak, acil değerlendirme, koruyucu sağlık, temel tanı/tedavi ve sevk.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-027": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Diş tabibi; Ağız ve diş muayenesi, koruyucu tedavi, dolgu, çekim, periodontal ve temel diş tedavileri. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Diş hekimliği fakültesi lisans mezuniyeti ve mesleği icra için gerekli kayıt/izin koşulları gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Ağız ve diş sağlığı merkezleri",
+        "hastaneler",
+        "üniversite ve kamu diş poliklinikleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Hasta yoğunluğu, ince motor beceri, enfeksiyon kontrolü ve klinik sorumluluk.",
+      "responsibilities": [
+        "Ağız ve diş muayenesi, koruyucu tedavi, dolgu, çekim, periodontal ve temel diş tedavileri.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-028": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Eczacı; İlaç güvenliği, ilaç hazırlama/dağıtım, reçete kontrolü, stok ve farmasötik bakım süreçleri. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Eczacılık fakültesi lisans mezuniyeti ve mesleği icra için gerekli yasal koşullar gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Hastane eczaneleri",
+        "kamu ilaç/sağlık kurumları",
+        "laboratuvar ve düzenleyici birimler."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "İlaç hatası riskinin yüksek olması, stok/soğuk zincir yönetimi ve mevzuat takibi.",
+      "responsibilities": [
+        "İlaç güvenliği, ilaç hazırlama/dağıtım, reçete kontrolü, stok ve farmasötik bakım süreçleri.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-029": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Hemşire; Hemşirelik bakımı, hasta değerlendirme, ilaç/tedavi uygulamaları, vital bulgu izlemi ve eğitim. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Hemşirelik lisans programı mezuniyeti; ilgili mevzuat ve ilan özel şartları gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Servis",
+        "yoğun bakım",
+        "acil",
+        "ameliyathane",
+        "poliklinik ve toplum sağlığı birimleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Vardiya, fiziksel yük, hasta/yakın iletişimi ve yüksek dikkat gerektiren ilaç uygulamaları.",
+      "responsibilities": [
+        "Hemşirelik bakımı, hasta değerlendirme, ilaç/tedavi uygulamaları, vital bulgu izlemi ve eğitim.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-030": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Ebe; Gebelik izlemi, doğum ve doğum sonrası bakım, anne-yenidoğan sağlığı ve danışmanlık. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Ebelik lisans programı mezuniyeti ve ebelik mesleğinin görev tanımı/mevzuatına uygunluk gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Doğumhane",
+        "kadın-doğum klinikleri",
+        "gebe okulları ve birinci basamak sağlık hizmetleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Gece doğumları, acil obstetrik durumlar ve anne-bebek güvenliği sorumluluğu.",
+      "responsibilities": [
+        "Gebelik izlemi, doğum ve doğum sonrası bakım, anne-yenidoğan sağlığı ve danışmanlık.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-031": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Paramedik; Ambulans içinde hastane öncesi acil bakım, yaşam bulgusu değerlendirme, stabilizasyon ve nakil. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "İlk ve Acil Yardım ön lisans programı mezuniyeti; acil sağlık hizmetleri mevzuatı ve ilan şartları gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "112 Acil Sağlık Hizmetleri istasyonları ve ambulans ekipleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Acil olay stresi, vardiya, trafik/olay yeri riski ve fiziksel yük.",
+      "responsibilities": [
+        "Ambulans içinde hastane öncesi acil bakım, yaşam bulgusu değerlendirme, stabilizasyon ve nakil.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-032": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Acil tıp teknisyeni; Hastane öncesi acil sağlık ekibinde eğitim ve yetki sınırları içinde destek, temel acil bakım ve hasta nakli. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Acil tıp teknisyenliği/ilgili sağlık meslek lisesi alanı veya ilanın kabul ettiği denk öğrenim gerekir; yeni alımlarda kabul edilen mezuniyet kodu kontrol edilmelidir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "112 istasyonları",
+        "ambulans ve acil sağlık hizmet birimleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Acil vaka stresi, vardiya, olay yeri güvenliği ve hızlı ekip koordinasyonu.",
+      "responsibilities": [
+        "Hastane öncesi acil sağlık ekibinde eğitim ve yetki sınırları içinde destek, temel acil bakım ve hasta nakli.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-033": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Anestezi teknikeri; Anestezi hazırlığı, cihaz/ekipman kontrolü, hastanın anestezi sürecinde ekip içi izlem ve kayıt desteği. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Anestezi ön lisans programı mezuniyeti ve ilgili kadro için nitelik kodu gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Ameliyathane",
+        "anestezi hazırlık ve derlenme alanları."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Ameliyathane temposu, hasta güvenliği, cihaz/ilaç hatası riski ve vardiya.",
+      "responsibilities": [
+        "Anestezi hazırlığı, cihaz/ekipman kontrolü, hastanın anestezi sürecinde ekip içi izlem ve kayıt desteği.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-034": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Tıbbi laboratuvar teknikeri; Numune kabulü, hazırlama, analiz cihazlarının kullanımı, kalite kontrol ve sonuçların kayıt süreçleri. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Tıbbi Laboratuvar Teknikleri ön lisans programı veya ilanın kabul ettiği eşdeğer program gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Hastane laboratuvarları",
+        "mikrobiyoloji",
+        "biyokimya",
+        "hematoloji ve kan merkezi."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Biyolojik risk, numune hatası, kalite standardı ve yoğun örnek akışı.",
+      "responsibilities": [
+        "Numune kabulü, hazırlama, analiz cihazlarının kullanımı, kalite kontrol ve sonuçların kayıt süreçleri.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-035": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Radyoloji teknikeri; Röntgen, BT, MR ve diğer görüntüleme işlemlerinde hasta hazırlığı, cihaz kullanımı ve görüntü kalitesi. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Tıbbi Görüntüleme Teknikleri ön lisans programı veya ilanın kabul ettiği eşdeğer program gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Radyoloji",
+        "görüntüleme merkezleri",
+        "acil ve ameliyathane görüntüleme birimleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Radyasyon güvenliği, hasta transferi, cihaz yoğunluğu ve vardiya.",
+      "responsibilities": [
+        "Röntgen, BT, MR ve diğer görüntüleme işlemlerinde hasta hazırlığı, cihaz kullanımı ve görüntü kalitesi.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-036": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Ameliyathane hizmetleri teknikeri; Ameliyathane hazırlığı, steril malzeme ve ekipman düzeni, cerrahi ekip iş akışına teknik destek. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Ameliyathane Hizmetleri ön lisans programı ve ilgili ilan nitelik kodu gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Ameliyathaneler",
+        "steril alanlar ve cerrahi birimler."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Sterilizasyon disiplini, uzun süre ayakta kalma ve ameliyat saatlerinin uzaması.",
+      "responsibilities": [
+        "Ameliyathane hazırlığı, steril malzeme ve ekipman düzeni, cerrahi ekip iş akışına teknik destek.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-037": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Fizyoterapist; Hareket ve fonksiyon değerlendirmesi, fizyoterapi/rehabilitasyon programı, egzersiz ve hasta eğitimi. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Fizyoterapi ve Rehabilitasyon lisans programı mezuniyeti gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Fizik tedavi hastaneleri",
+        "rehabilitasyon",
+        "ortopedi",
+        "nöroloji ve yoğun bakım sonrası bakım."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Hasta kaldırma/transfer, tekrarlı fiziksel uygulamalar ve uzun süreli rehabilitasyon takibi.",
+      "responsibilities": [
+        "Hareket ve fonksiyon değerlendirmesi, fizyoterapi/rehabilitasyon programı, egzersiz ve hasta eğitimi.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-038": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Diyetisyen; Beslenme değerlendirmesi, kişiye/kliniğe uygun beslenme planı, klinik diyet ve toplu beslenme danışmanlığı. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Beslenme ve Diyetetik lisans programı mezuniyeti gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Hastaneler",
+        "toplum sağlığı",
+        "klinik beslenme ve kurum mutfak/menü hizmetleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Hasta uyumu, çoklu hastalık ve diyet etkileşimleri, yoğun danışan takibi.",
+      "responsibilities": [
+        "Beslenme değerlendirmesi, kişiye/kliniğe uygun beslenme planı, klinik diyet ve toplu beslenme danışmanlığı.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-039": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Psikolog; Psikolojik değerlendirme, görüşme, test uygulamaları (yetki ve eğitim sınırlarında), psikoeğitim ve yönlendirme. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Psikoloji lisans mezuniyeti; klinik psikolog unvanı ve yetkileri için ayrıca ilgili lisansüstü eğitim/mevzuat koşulları gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Hastaneler",
+        "toplum ruh sağlığı",
+        "çocuk/ergen",
+        "adli ve sosyal hizmet birimleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Duygusal yük, etik/gizlilik sorumluluğu ve uygun yönlendirme ihtiyacı.",
+      "responsibilities": [
+        "Psikolojik değerlendirme, görüşme, test uygulamaları (yetki ve eğitim sınırlarında), psikoeğitim ve yönlendirme.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-040": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Sosyal çalışmacı; Psikososyal değerlendirme, sosyal inceleme, haklara erişim, sosyal destek planı ve kurumlar arası yönlendirme. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Sosyal Hizmet lisans programı mezuniyeti gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Hastane sosyal hizmet birimleri",
+        "sosyal hizmet merkezleri",
+        "adli ve koruyucu hizmetler."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Ağır sosyal vakalar, vaka yükü, kaynak kısıtları ve kurumlar arası koordinasyon.",
+      "responsibilities": [
+        "Psikososyal değerlendirme, sosyal inceleme, haklara erişim, sosyal destek planı ve kurumlar arası yönlendirme.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-041": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Çocuk gelişimcisi; Çocukların gelişimsel değerlendirmesi, aile danışmanlığı, gelişimsel destek ve riskli gelişim durumlarının yönlendirilmesi. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Çocuk Gelişimi lisans programı veya ilgili ilanın kabul ettiği öğrenim koşulu gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Çocuk izlem",
+        "hastane",
+        "gelişim destek ve aile/çocuk hizmet birimleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Aile iletişimi, gelişimsel farklılıklar ve çok disiplinli koordinasyon.",
+      "responsibilities": [
+        "Çocukların gelişimsel değerlendirmesi, aile danışmanlığı, gelişimsel destek ve riskli gelişim durumlarının yönlendirilmesi.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-042": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Odyolog; İşitme ve denge değerlendirmeleri, odyolojik testler, işitme cihazı/rehabilitasyon süreçlerine destek. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Odyoloji lisans programı mezuniyeti gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Odyoloji klinikleri",
+        "KBB",
+        "işitme merkezleri ve rehabilitasyon birimleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Hasta iş birliği, hassas test koşulları ve cihaz/kalibrasyon doğruluğu.",
+      "responsibilities": [
+        "İşitme ve denge değerlendirmeleri, odyolojik testler, işitme cihazı/rehabilitasyon süreçlerine destek.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-043": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Dil ve konuşma terapisti; Dil, konuşma, ses, akıcılık ve yutma bozukluklarının değerlendirilmesi ve terapi programı. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Dil ve Konuşma Terapisi lisans programı mezuniyeti gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Hastaneler",
+        "rehabilitasyon",
+        "çocuk gelişim ve nörolojik rehabilitasyon birimleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Uzun süreli terapi takibi, aile katılımı ve bireyselleştirilmiş program hazırlığı.",
+      "responsibilities": [
+        "Dil, konuşma, ses, akıcılık ve yutma bozukluklarının değerlendirilmesi ve terapi programı.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-044": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Ergoterapist; Günlük yaşam aktiviteleri, işlevsellik, çevresel uyarlama ve katılım becerilerini geliştiren müdahaleler. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Ergoterapi lisans programı mezuniyeti gerekir; görev kapsamı ilgili sağlık mevzuatı ve yetkinliklerle sınırlıdır.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Rehabilitasyon",
+        "nöroloji",
+        "pediatri",
+        "psikiyatri ve yaşlı sağlığı birimleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Kişiye özel program, uzun dönem takip ve işlevsel hedeflerin ölçülmesi.",
+      "responsibilities": [
+        "Günlük yaşam aktiviteleri, işlevsellik, çevresel uyarlama ve katılım becerilerini geliştiren müdahaleler.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-045": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Tıbbi sekreter; Hasta kayıt, randevu, dosya ve rapor işlemleri, tıbbi dokümantasyon ve veri gizliliği. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Tıbbi Dokümantasyon ve Sekreterlik ön lisans veya ilanın kabul ettiği sağlık yönetimi/sekreterlik programları gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Hastane poliklinikleri",
+        "yatış/çıkış",
+        "arşiv",
+        "klinik sekreterlik ve hasta kabul."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Yoğun hasta akışı, veri doğruluğu, mahremiyet ve iletişim baskısı.",
+      "responsibilities": [
+        "Hasta kayıt, randevu, dosya ve rapor işlemleri, tıbbi dokümantasyon ve veri gizliliği.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-046": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Sağlık fizikçisi; Radyasyon uygulamalarında dozimetri, kalite güvence, cihaz güvenliği ve radyasyon korunması. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Fizik, fizik mühendisliği veya ilgili lisansüstü/uzmanlık koşulları; görev alanına göre mevzuat ve ilan özel şartları gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Radyoterapi",
+        "nükleer tıp",
+        "radyoloji ve sağlık fiziği birimleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Yüksek teknik sorumluluk, radyasyon güvenliği ve kalite kontrol hassasiyeti.",
+      "responsibilities": [
+        "Radyasyon uygulamalarında dozimetri, kalite güvence, cihaz güvenliği ve radyasyon korunması.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
+  },
+  "kh-047": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Sağlık Bakanlığı 2026 istihdam planı, ÖSYM tercih sistemi ve sağlık meslek görev yönetmeliği kontrol edildi; 2026 kadro nitelik kodları kılavuz yayımlanınca kesinleşecek",
+    "summary": "Biyolog (sağlık); Laboratuvar analizlerine, numune süreçlerine, biyolojik kalite ve araştırma çalışmalarına destek. Kamu istihdamında unvanın günlük iş kapsamı, görev yapılan hastane/birim ve yürürlükteki sağlık mevzuatına göre değişebilir.",
+    "entryType": "Sağlık Bakanlığı sözleşmeli sağlık personeli için ÖSYM KPSS tercih yerleştirmesi veya kurumların ayrı personel ilanları",
+    "education": "Biyoloji lisans programı veya ilanın kabul ettiği moleküler biyoloji/genetik ve ilgili programlar gerekir.",
+    "kpss": "Sağlık Bakanlığının 16 Aralık 2026 tarihli duyurusunda 29.061 sözleşmeli personel için KPSS puanı esas alınacağı açıklanmış, ancak 2026 alımına ait ÖSYM tercih kılavuzu ve pozisyon bazlı nitelik kodları henüz yayımlanmamıştı. Önceki KPSS-2025/5 yerleştirmesi ÖSYM üzerinden yürütülmüştür. Kesin puan türü ve diploma kodu yeni kılavuzla kontrol edilmelidir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşlığı ve ilgili kamu personeli statüsünün genel şartlarını taşımak.",
+      "İlanın istediği bölüm/programdan mezun olmak; bölüm adının nitelik koduyla eşleşmesi gerekir.",
+      "İlgili öğrenim düzeyi için ilan edilen KPSS puan türü ve sınav dönemine sahip olmak.",
+      "Sağlık meslek mensuplarının görev tanımları, mesleki etik ve hasta haklarına ilişkin mevzuata uymak.",
+      "İlanın özel şartlarını, varsa sertifika/tescil/denklik koşullarını karşılamak."
+    ],
+    "specialRequirements": [
+      "Sağlık Bakanlığı alımlarında mezuniyet programı ve öğrenim düzeyi nitelik kodlarıyla eşleştirilir; yakın isimli programların otomatik denk olduğu varsayılmamalıdır.",
+      "2026 istihdam duyurusundaki toplam kontenjan, bu unvanın her ilde veya her kurumda açılacağı anlamına gelmez; kesin kontenjanlar ÖSYM tercih kılavuzunda açıklanır.",
+      "Mesleki görev, eğitim ve yetki sınırları ilgili meslek mevzuatına göre belirlenir; farklı unvanların görevleri birbirine karıştırılmamalıdır.",
+      "Sözleşmeli pozisyonlarda yer değişikliği ve sözleşme hükümleri kadrolu memurluktan farklı olabilir; tercih öncesi statü ve görev yerini incele."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / ÖSYM AİS",
+        "note": "ÖSYM aday kaydındaki bilgiler güncel olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet bilgisi",
+        "where": "e-Devlet YÖK mezun belgesi veya mezun olunan üniversite",
+        "note": "Kılavuzdaki nitelik koduyla birebir uyumlu olmalı."
+      },
+      {
+        "name": "KPSS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "Kılavuzda kabul edilen öğrenim düzeyi ve puan türü."
+      },
+      {
+        "name": "Denklik belgesi (gerekiyorsa)",
+        "where": "YÖK",
+        "note": "Yurt dışı veya eşdeğer program mezuniyetinde."
+      },
+      {
+        "name": "Meslek tescili/ruhsat/sertifika (ilan isterse)",
+        "where": "Sağlık Bakanlığı veya ilgili yetkili meslek kurumu",
+        "note": "Her unvanda aynı belge istenmez; kılavuzdaki özel koşul esas."
+      },
+      {
+        "name": "Sağlık beyanı ve atama evrakı",
+        "where": "ÖSYM ve Sağlık Bakanlığı duyuruları",
+        "note": "Yerleştirme sonrası kurumun istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Sağlık Bakanlığı YHGM duyurusunu ve ÖSYM tercih kılavuzunu birlikte takip et.",
+      "Kılavuz yayımlandığında mezuniyet nitelik kodunu ve öğrenim düzeyini diploma bilgisiyle karşılaştır.",
+      "KPSS puan türü, tercih edilebilir kurum, il ve pozisyonları kontrol et.",
+      "ÖSYM AİS üzerinden tercihlerini kılavuzdaki kurallara göre sırala ve onayla.",
+      "Yerleştirme sonuçlarını ÖSYM'den takip et; yerleşmek tek başına belge teslimini tamamlamaz.",
+      "Atama evrakı, sağlık beyanı, mesleki tescil ve güvenlik süreçlerini Sağlık Bakanlığı/YHGM talimatına göre tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS puanı ve nitelik kodu kontrolü",
+        "detail": "ÖSYM yerleştirmesinde puan, öğrenim düzeyi ve pozisyon nitelik kodları esas alınır."
+      },
+      {
+        "name": "Tercih ve yerleştirme",
+        "detail": "Adaylar ÖSYM AİS üzerinden tercih yapar; yerleştirme puan ve tercih kurallarına göre gerçekleştirilir."
+      },
+      {
+        "name": "Belge ve atama kontrolü",
+        "detail": "Kurum diploma, denklik, mesleki tescil ve diğer koşulları inceler."
+      },
+      {
+        "name": "Göreve başlama",
+        "detail": "Sözleşme ve kurum içi uyum/oryantasyon süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Tıbbi laboratuvarlar",
+        "halk sağlığı",
+        "mikrobiyoloji ve araştırma birimleri."
+      ],
+      "schedule": "Sağlık hizmeti 7/24 sürdüğü için hastane ve acil birimlerde vardiya, gece ve hafta sonu çalışması olabilir. Poliklinik, laboratuvar ve idari birimlerin saatleri farklıdır.",
+      "easy": "Standart klinik protokoller, ekip çalışması ve mesleki tecrübe günlük iş akışını kolaylaştırır.",
+      "hard": "Numune güvenliği, kalite standardı ve teknik prosedürleri doğru uygulama.",
+      "responsibilities": [
+        "Laboratuvar analizlerine, numune süreçlerine, biyolojik kalite ve araştırma çalışmalarına destek.",
+        "Hasta mahremiyeti, kişisel veri güvenliği ve mesleki etik kurallarını korumak.",
+        "Görev ve yetki sınırları içinde çalışmak; yetkinlik dışı tıbbi işlem yapmamak.",
+        "Kayıt, raporlama ve ekip iletişimini zamanında yürütmek."
+      ]
+    },
+    "limits": [
+      "Sağlık çalışanlarının görev ve yetkileri eğitim, mesleki mevzuat ve kurumun yetkilendirmesiyle sınırlıdır.",
+      "Hasta güvenliği, bilgilendirme, mahremiyet ve kayıt yükümlülükleri tüm sağlık personeli için temel ilkedir."
+    ],
+    "preparation": [
+      "Diploma programının YÖK/ÖSYM nitelik kodu karşılığını kontrol et.",
+      "KPSS puan türü ve geçerlilik dönemini öğren; kılavuz yayımlanmadan taban puan tahminine güvenme.",
+      "Mesleki görev ve yetki yönetmeliğini oku; kendi unvanının sınırlarını öğren.",
+      "Tercih öncesinde hastane, şehir, vardiya ve sözleşmeli statü koşullarını değerlendir.",
+      "Mesleki bilgi, hasta iletişimi ve kayıt güvenliği becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sağlık Bakanlığı – 38.000 personel istihdam duyurusu (16.12.2026)",
+        "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+        "why": "2026 istihdam planı: 29.061 sözleşmeli personel ve 8.939 sürekli işçi; tercih kılavuzunun hazırlanmak üzere ÖSYM'ye iletildiği açıklaması."
+      },
+      {
+        "name": "ÖSYM KPSS-2025/5 Sağlık Bakanlığı tercih duyurusu",
+        "url": "https://www.osym.gov.tr/kpss20255-saglik-bakanliginin-sozlesmeli-saglik-personeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+        "why": "Sağlık personeli yerleştirmelerinde ÖSYM tercih ve nitelik kodu sistemine örnek."
+      },
+      {
+        "name": "Sağlık meslek mensuplarının iş ve görev tanımları yönetmeliği",
+        "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19696&mevzuatTertip=5&mevzuatTur=KurumVeKurulusYonetmeligi",
+        "why": "Sağlık mesleklerinin görev sınırları, etik, hasta hakları ve iş tanımları."
+      },
+      {
+        "name": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü",
+        "url": "https://yhgm.saglik.gov.tr/",
+        "why": "Personel alım ve yerleştirme duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "KPSS tercih kılavuzları ve yerleştirme sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "2026 Sağlık Bakanlığı alımında kesin puan kaç?",
+        "a": "16 Aralık 2026 duyurusu KPSS puanının esas alınacağını belirtiyor; pozisyon bazlı puan türü ve nitelik kodları ÖSYM tercih kılavuzuyla kesinleşecek."
+      },
+      {
+        "q": "Diplomamın adı benzerse başvurabilir miyim?",
+        "a": "Sadece kılavuzdaki nitelik kodu ve denkliği karşılıyorsa. Benzer bölüm adları otomatik eşdeğer sayılmaz."
+      },
+      {
+        "q": "Görev tanımı her hastanede aynı mı?",
+        "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
+      }
+    ]
   }
 }
