@@ -25276,5 +25276,144 @@
         "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
       }
     ]
+  },
+  "kh-179": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Çalışma ve Sosyal Güvenlik Bakanlığı İSG uzmanlığı yönetmeliği ve 2026 sınav duyuruları kontrol edildi",
+    "summary": "İş sağlığı ve güvenliği uzmanı; işyerindeki tehlikeleri belirlemek, risk değerlendirmesine katkı vermek, işverene önleyici tedbirler konusunda rehberlik etmek, saha kontrolleri ve eğitimleri yürütmekle görevlidir. Bu unvanı kullanmak için yalnızca herhangi bir üniversite diploması yeterli değildir; mevzuatta sayılan meslek/öğrenim grupları ve geçerli uzmanlık belgesi gerekir.",
+    "entryType": "Uygun öğrenim/meslek grubundan mezuniyet, İSG uzmanlığı eğitimi ve Bakanlıkça yapılan sınav/sertifikasyon; kamu kadrosu için ayrıca kurum ilanı",
+    "education": "Mevzuatta mühendislik veya mimarlık eğitimi veren fakülte mezunları ile teknik eleman olarak tanımlanan gruplar başvurabilir. Teknik eleman tanımında teknik öğretmenler, fizikçi, kimyager, biyolog ve iş sağlığı ve güvenliği lisans/ön lisans programı mezunları yer alır. İktisat, işletme veya çalışma ekonomisi mezunları sırf bu diplomalarla iş güvenliği uzmanı olamaz.",
+    "kpss": "İş güvenliği uzmanlığı belgesi almak KPSS ile aynı süreç değildir; Bakanlığın yetkilendirdiği eğitim ve sınav/sertifika yolu uygulanır. Kamu kurumunda ayrıca mühendis, teknik personel veya İSG uzmanı kadrosu açılırsa o kadronun KPSS/kurum sınavı koşulları ayrıca sağlanmalıdır.",
+    "ordinaryRequirements": [
+      "Çalışma ve Sosyal Güvenlik Bakanlığı mevzuatında iş güvenliği uzmanlığı için sayılan mühendislik/mimarlık mezunu veya teknik eleman gruplarından birine girmek.",
+      "Yetkili eğitim/sertifikasyon ve sınav koşullarını tamamlamak veya mevzuatta tanınan geçiş/istisna şartını taşımak.",
+      "İş güvenliği uzmanlığı belgesinin geçerli olması ve İSG-KATİP sisteminde gerekli görevlendirme kaydının yapılması.",
+      "Kamu kurumundaki kadro için ayrıca ilgili ilanın genel ve özel şartlarını sağlamak."
+    ],
+    "specialRequirements": [
+      "C sınıfı belgeye sahip uzmanlar az tehlikeli işyerlerinde; B sınıfı belgeye sahip uzmanlar az tehlikeli ve tehlikeli işyerlerinde; A sınıfı belgeye sahip uzmanlar tüm tehlike sınıflarında görev yapabilir.",
+      "Belge sınıfı yükseltme için fiilî çalışma süresi, eğitim ve sınav şartları yönetmelikte belirlenir.",
+      "İşverenin düzeltici tedbirleri uygulama sorumluluğu devam eder; uzman tespit ve önerilerini yazılı bildirir ve mevzuattaki bildirim yükümlülüklerini yerine getirir.",
+      "İş güvenliği uzmanlığı belgesi, işyeri hekimliği veya diğer sağlık personeli belgesiyle aynı değildir."
+    ],
+    "documents": [
+      {
+        "name": "Mezuniyet diploması",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "Mevzuatta sayılan mühendislik, mimarlık veya teknik eleman alanı."
+      },
+      {
+        "name": "İSG eğitim katılım/başarı belgesi",
+        "where": "Bakanlıkça yetkilendirilmiş eğitim kurumu",
+        "note": "İlgili belge sınıfı ve eğitim programına göre."
+      },
+      {
+        "name": "İSG sınav sonucu ve uzmanlık belgesi",
+        "where": "Çalışma ve Sosyal Güvenlik Bakanlığı / yetkili sınav sistemi",
+        "note": "Belge sınıfı ve geçerlilik durumunu kontrol et."
+      },
+      {
+        "name": "İSG-KATİP görevlendirme kaydı",
+        "where": "ÇSGB İSG-KATİP sistemi",
+        "note": "İşyerinde görevlendirme ve sözleşme kaydı."
+      },
+      {
+        "name": "Kamu kadro başvuru evrakı (varsa)",
+        "where": "Kariyer Kapısı veya kurumun ilan ettiği sistem",
+        "note": "KPSS, deneyim ve diğer belgeler kadro ilanına bağlıdır."
+      }
+    ],
+    "applicationSteps": [
+      "Önce mezuniyetinin mevzuatta sayılan iş güvenliği uzmanı gruplarından hangisine girdiğini kontrol et.",
+      "Belge sınıfı (C/B/A) ve üst sınıfa geçiş koşullarını mevzuattan incele.",
+      "Bakanlığın yetkilendirdiği eğitim ve sınav sürecini tamamla; sınav takvimini İSGGM duyurularından izle.",
+      "Uzmanlık belgesi alındıktan sonra İSG-KATİP üzerinde görevlendirme/sözleşme süreçlerini öğren.",
+      "Kamu kurumunda kadrolu/sözleşmeli uzman olarak çalışmak istiyorsan ayrıca ilgili personel ilanını takip et.",
+      "Görev sırasında risk değerlendirmesi, saha incelemesi, eğitim, öneri ve bildirim kayıtlarını mevzuata uygun tut."
+    ],
+    "examStages": [
+      {
+        "name": "Uygunluk ve eğitim",
+        "detail": "Mezuniyet alanı ve mevzuatın kabul ettiği meslek grubu kontrol edilir; yetkili eğitim tamamlanır."
+      },
+      {
+        "name": "İSG uzmanlığı sınavı",
+        "detail": "Bakanlığın duyurduğu sınav takvimi ve kapsamı uygulanır."
+      },
+      {
+        "name": "Belge düzenlenmesi",
+        "detail": "Başarılı adayın belge sınıfı mevzuata göre belirlenir."
+      },
+      {
+        "name": "İSG-KATİP görevlendirmesi",
+        "detail": "Uzmanın hizmet vereceği işyeri ve görev süresi sistemde tanımlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İşyerinde tehlike ve risk tespiti",
+        "Risk değerlendirmesi ve önleyici tedbir önerileri",
+        "İş güvenliği eğitimleri ve saha gözlemleri",
+        "Kaza/ramak kala incelemeleri ve kayıtları",
+        "İşveren ve çalışan temsilcileriyle koordinasyon"
+      ],
+      "schedule": "İşyerinin tehlike sınıfı, çalışan sayısı ve çalışma düzenine göre uzmanlık hizmet süresi belirlenir. Vardiyalı işyerlerinde görevlendirme vardiyalara uygun planlanabilir.",
+      "easy": "Standart kontrol listeleri, risk değerlendirme metodolojisi ve düzenli saha turu iş akışını sistematik hâle getirir.",
+      "hard": "Saha direnci, üretim baskısı, mevzuat takibi ve hayati riskleri zamanında raporlama sorumluluğu zorlayıcıdır.",
+      "responsibilities": [
+        "İşyerindeki risk ve eksiklikleri belirlemek ve işverene yazılı bildirmek.",
+        "İş sağlığı ve güvenliği yönünden rehberlik ve danışmanlık sağlamak.",
+        "Eğitim, saha kontrolü ve risk değerlendirmesi çalışmalarına katılmak.",
+        "Acil ve hayati tehlike durumlarında mevzuattaki bildirim yükümlülüklerini yerine getirmek.",
+        "Mesleki bağımsızlık, etik ve kayıt yükümlülüklerine uymak."
+      ]
+    },
+    "limits": [
+      "İş güvenliği uzmanı işverenin yerine geçerek tüm önlemleri kendisi uygulayan kişi değildir; işverenin tedbirleri yerine getirme sorumluluğu sürer.",
+      "İSG uzmanı yetki belgesinin sınıfı dışında kalan tehlike sınıfında görev yapamaz."
+    ],
+    "preparation": [
+      "Önce mezuniyetinin mevzuattaki uygun meslek gruplarından biri olup olmadığını doğrula.",
+      "6331 sayılı Kanun ve İş Güvenliği Uzmanları Yönetmeliğini oku.",
+      "C/B/A belge sınıfları ve yükselme koşullarını planla.",
+      "Risk değerlendirmesi, iş kazası inceleme, saha iletişimi ve eğitim sunumu becerilerini geliştir.",
+      "Kamu kadrosu hedefliyorsan İSG belgesi ile KPSS/kadro ilanı süreçlerini birbirinden ayır."
+    ],
+    "officialSources": [
+      {
+        "name": "İş Güvenliği Uzmanlarının Görev, Yetki, Sorumluluk ve Eğitimleri Hakkında Yönetmelik",
+        "url": "https://mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=16923&MevzuatTertip=5&MevzuatTur=7",
+        "why": "Kimlerin uzman olabileceği, belge sınıfları ve görev yetkileri."
+      },
+      {
+        "name": "Çalışma ve Sosyal Güvenlik Bakanlığı – 2026 İSG sınav duyurusu",
+        "url": "https://www.csgb.gov.tr/isggm/duyurular/09042026",
+        "why": "2026 İSG sınav kapsamı ve takvime ilişkin resmî duyuru."
+      },
+      {
+        "name": "ÇSGB İSG Genel Müdürlüğü SSS",
+        "url": "https://www.csgb.gov.tr/sikca-sorulan-sorular/is-sagligi-ve-guvenligi-genel-mudurlugu/",
+        "why": "Uzman olabilecek meslek grupları, işveren yükümlülükleri ve İSG-KATİP."
+      },
+      {
+        "name": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6331.htm",
+        "why": "İşveren ve İSG profesyonellerinin temel kanuni çerçevesi."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Her lisans mezunu iş güvenliği uzmanı olabilir mi?",
+        "a": "Hayır. Mevzuatta sayılan mühendislik/mimarlık mezunları ve teknik eleman grupları başvurabilir."
+      },
+      {
+        "q": "C sınıfı uzman her işyerinde çalışabilir mi?",
+        "a": "Hayır. C sınıfı az tehlikeli; B sınıfı az tehlikeli ve tehlikeli; A sınıfı tüm tehlike sınıflarında görev yapabilir."
+      },
+      {
+        "q": "İSG uzmanı olmak için KPSS şart mı?",
+        "a": "Uzmanlık belgesi süreci KPSS'den ayrıdır. Kamu kadrosu için ayrıca kurumun ilanındaki KPSS veya sınav şartı aranabilir."
+      }
+    ]
   }
 }
