@@ -18856,5 +18856,3186 @@
         "a": "Yalnızca ilgili ilan veya mesleki mevzuat açıkça zorunlu kılıyorsa."
       }
     ]
+  },
+  "kh-122": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Veteriner hekim; Hayvan hastalıklarının teşhisi, aşılama, salgın kontrolü, hayvan refahı, gıda güvenliği ve resmi veteriner kontrolleri. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "Tarım ve Orman Bakanlığı, DKMP veya ilgili kamu kurumunun KPSS-B/4-B personel ilanı",
+    "education": "Veteriner fakültesi lisans mezuniyeti ve veteriner hekim olarak mesleği icra/tescil koşulları gerekir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İl/ilçe tarım müdürlükleri",
+        "veteriner sınır kontrol noktaları",
+        "kamu laboratuvarları ve hayvan sağlığı birimleri."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Saha ve salgın görevi, hayvan kaynaklı risk, üretici iletişimi ve acil müdahale.",
+      "responsibilities": [
+        "Hayvan hastalıklarının teşhisi, aşılama, salgın kontrolü, hayvan refahı, gıda güvenliği ve resmi veteriner kontrolleri.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Tarım ve Orman Bakanlığı 2026 sözleşmeli personel ilanı",
+        "url": "https://www.tarimorman.gov.tr/Duyuru/2639/Tarim-Ve-Orman-Bakanligi-Sozlesmeli-Personel-Alim-Ilani%E2%81%A0",
+        "why": "2026 veteriner hekim, biyolog, laborant, kimyager ve mühendis temininde KPSS ve uygulama örnekleri."
+      },
+      {
+        "name": "DKMP 2026 sözleşmeli personel alım ilanı",
+        "url": "https://www.tarimorman.gov.tr/DKMP/Duyuru/808/Sozlesmeli-Personel-Alimi-Ilani",
+        "why": "2026 biyolog, veteriner ve diğer teknik pozisyonların program koşulları."
+      },
+      {
+        "name": "Tarım ve Orman Bakanlığı",
+        "url": "https://www.tarimorman.gov.tr/",
+        "why": "Tarım, gıda, hayvan sağlığı ve personel duyuruları."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-123": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Veteriner sağlık teknikeri; Veteriner hekime hayvan muayenesi, aşılama, numune, kayıt, hayvan sevk ve saha hizmetlerinde teknik destek. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "Tarım ve Orman Bakanlığı, DKMP veya ilgili kamu kurumunun KPSS-B/4-B personel ilanı",
+    "education": "Veteriner Sağlık Teknikerliği veya ilanın kabul ettiği hayvan sağlığı ön lisans programı gerekir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İl/ilçe tarım müdürlükleri",
+        "hayvan sağlığı birimleri",
+        "laboratuvarlar ve kontrol noktaları."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Saha koşulları, hayvanla çalışma riski, biyogüvenlik ve mevsimsel iş yoğunluğu.",
+      "responsibilities": [
+        "Veteriner hekime hayvan muayenesi, aşılama, numune, kayıt, hayvan sevk ve saha hizmetlerinde teknik destek.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Tarım ve Orman Bakanlığı 2026 sözleşmeli personel ilanı",
+        "url": "https://www.tarimorman.gov.tr/Duyuru/2639/Tarim-Ve-Orman-Bakanligi-Sozlesmeli-Personel-Alim-Ilani%E2%81%A0",
+        "why": "2026 veteriner hekim, biyolog, laborant, kimyager ve mühendis temininde KPSS ve uygulama örnekleri."
+      },
+      {
+        "name": "DKMP 2026 sözleşmeli personel alım ilanı",
+        "url": "https://www.tarimorman.gov.tr/DKMP/Duyuru/808/Sozlesmeli-Personel-Alimi-Ilani",
+        "why": "2026 biyolog, veteriner ve diğer teknik pozisyonların program koşulları."
+      },
+      {
+        "name": "Tarım ve Orman Bakanlığı",
+        "url": "https://www.tarimorman.gov.tr/",
+        "why": "Tarım, gıda, hayvan sağlığı ve personel duyuruları."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-124": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Ziraat teknikeri; Bitki üretimi, toprak ve sulama ölçümleri, tarımsal kayıt, numune ve çiftçi destek hizmetlerinde teknik görev. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "Tarım ve Orman Bakanlığı, DKMP veya ilgili kamu kurumunun KPSS-B/4-B personel ilanı",
+    "education": "İlanın istediği ziraat, bitkisel üretim, tarla/bahçe bitkileri, toprak veya tarımsal teknik ön lisans programı gerekir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Tarım il/ilçe müdürlükleri",
+        "araştırma enstitüleri",
+        "laboratuvarlar ve üretim sahaları."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Arazi ve iklim koşulları, üretici iletişimi ve mevsimsel yoğunluk.",
+      "responsibilities": [
+        "Bitki üretimi, toprak ve sulama ölçümleri, tarımsal kayıt, numune ve çiftçi destek hizmetlerinde teknik görev.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Tarım ve Orman Bakanlığı 2026 sözleşmeli personel ilanı",
+        "url": "https://www.tarimorman.gov.tr/Duyuru/2639/Tarim-Ve-Orman-Bakanligi-Sozlesmeli-Personel-Alim-Ilani%E2%81%A0",
+        "why": "2026 veteriner hekim, biyolog, laborant, kimyager ve mühendis temininde KPSS ve uygulama örnekleri."
+      },
+      {
+        "name": "DKMP 2026 sözleşmeli personel alım ilanı",
+        "url": "https://www.tarimorman.gov.tr/DKMP/Duyuru/808/Sozlesmeli-Personel-Alimi-Ilani",
+        "why": "2026 biyolog, veteriner ve diğer teknik pozisyonların program koşulları."
+      },
+      {
+        "name": "Tarım ve Orman Bakanlığı",
+        "url": "https://www.tarimorman.gov.tr/",
+        "why": "Tarım, gıda, hayvan sağlığı ve personel duyuruları."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-125": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Gıda kontrol görevlisi; Gıda işletmesi denetimi, numune alma, hijyen ve izlenebilirlik kontrolleri, mevzuata aykırılıkların kayıt altına alınması. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "Tarım ve Orman Bakanlığı, DKMP veya ilgili kamu kurumunun KPSS-B/4-B personel ilanı",
+    "education": "Gıda kontrolünde yetkili meslek gruplarından mezuniyet ve ilgili mevzuat/kurum görevlendirmesi gerekir; mühendislik, veteriner hekimlik ve diğer kabul edilen alanlar ilan ve mevzuata göre belirlenir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Tarım ve Orman Bakanlığı il/ilçe müdürlükleri",
+        "sınır kontrol noktaları ve gıda kontrol laboratuvarları."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Saha denetimi, işletme iletişimi, numune zinciri ve mevzuatın doğru uygulanması.",
+      "responsibilities": [
+        "Gıda işletmesi denetimi, numune alma, hijyen ve izlenebilirlik kontrolleri, mevzuata aykırılıkların kayıt altına alınması.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Tarım ve Orman Bakanlığı 2026 sözleşmeli personel ilanı",
+        "url": "https://www.tarimorman.gov.tr/Duyuru/2639/Tarim-Ve-Orman-Bakanligi-Sozlesmeli-Personel-Alim-Ilani%E2%81%A0",
+        "why": "2026 veteriner hekim, biyolog, laborant, kimyager ve mühendis temininde KPSS ve uygulama örnekleri."
+      },
+      {
+        "name": "DKMP 2026 sözleşmeli personel alım ilanı",
+        "url": "https://www.tarimorman.gov.tr/DKMP/Duyuru/808/Sozlesmeli-Personel-Alimi-Ilani",
+        "why": "2026 biyolog, veteriner ve diğer teknik pozisyonların program koşulları."
+      },
+      {
+        "name": "Tarım ve Orman Bakanlığı",
+        "url": "https://www.tarimorman.gov.tr/",
+        "why": "Tarım, gıda, hayvan sağlığı ve personel duyuruları."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-126": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Su ürünleri mühendisi; Balıkçılık ve yetiştiricilik, su ürünleri kaynaklarının sürdürülebilir yönetimi, üretim ve avcılık denetimi. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "Tarım ve Orman Bakanlığı, DKMP veya ilgili kamu kurumunun KPSS-B/4-B personel ilanı",
+    "education": "Su Ürünleri Mühendisliği lisans programı.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Tarım ve Orman Bakanlığı",
+        "su ürünleri araştırma enstitüleri",
+        "liman ve denetim birimleri."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Deniz/akarsu saha çalışması, mevsimsel denetim ve çevresel değişkenler.",
+      "responsibilities": [
+        "Balıkçılık ve yetiştiricilik, su ürünleri kaynaklarının sürdürülebilir yönetimi, üretim ve avcılık denetimi.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Tarım ve Orman Bakanlığı 2026 sözleşmeli personel ilanı",
+        "url": "https://www.tarimorman.gov.tr/Duyuru/2639/Tarim-Ve-Orman-Bakanligi-Sozlesmeli-Personel-Alim-Ilani%E2%81%A0",
+        "why": "2026 veteriner hekim, biyolog, laborant, kimyager ve mühendis temininde KPSS ve uygulama örnekleri."
+      },
+      {
+        "name": "DKMP 2026 sözleşmeli personel alım ilanı",
+        "url": "https://www.tarimorman.gov.tr/DKMP/Duyuru/808/Sozlesmeli-Personel-Alimi-Ilani",
+        "why": "2026 biyolog, veteriner ve diğer teknik pozisyonların program koşulları."
+      },
+      {
+        "name": "Tarım ve Orman Bakanlığı",
+        "url": "https://www.tarimorman.gov.tr/",
+        "why": "Tarım, gıda, hayvan sağlığı ve personel duyuruları."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-127": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Balıkçılık teknolojisi mühendisi; Av araçları, balıkçılık teknolojileri, gemi ve ekipman, su ürünleri avcılık yöntemleri ve sürdürülebilirlik uygulamaları. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "Tarım ve Orman Bakanlığı, DKMP veya ilgili kamu kurumunun KPSS-B/4-B personel ilanı",
+    "education": "Balıkçılık Teknolojisi Mühendisliği lisans programı.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Su ürünleri araştırma",
+        "balıkçılık denetim ve kamu liman/denizcilik birimleri."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Deniz koşulları, teknik ekipman, saha ve tekne güvenliği.",
+      "responsibilities": [
+        "Av araçları, balıkçılık teknolojileri, gemi ve ekipman, su ürünleri avcılık yöntemleri ve sürdürülebilirlik uygulamaları.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Tarım ve Orman Bakanlığı 2026 sözleşmeli personel ilanı",
+        "url": "https://www.tarimorman.gov.tr/Duyuru/2639/Tarim-Ve-Orman-Bakanligi-Sozlesmeli-Personel-Alim-Ilani%E2%81%A0",
+        "why": "2026 veteriner hekim, biyolog, laborant, kimyager ve mühendis temininde KPSS ve uygulama örnekleri."
+      },
+      {
+        "name": "DKMP 2026 sözleşmeli personel alım ilanı",
+        "url": "https://www.tarimorman.gov.tr/DKMP/Duyuru/808/Sozlesmeli-Personel-Alimi-Ilani",
+        "why": "2026 biyolog, veteriner ve diğer teknik pozisyonların program koşulları."
+      },
+      {
+        "name": "Tarım ve Orman Bakanlığı",
+        "url": "https://www.tarimorman.gov.tr/",
+        "why": "Tarım, gıda, hayvan sağlığı ve personel duyuruları."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-128": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Çevre koruma teknikeri; Atık, su, hava ve çevre numunesi süreçleri, çevre denetimi ve teknik ölçümlere destek. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "Tarım ve Orman Bakanlığı, DKMP veya ilgili kamu kurumunun KPSS-B/4-B personel ilanı",
+    "education": "Çevre Koruma ve Kontrol veya ilanın kabul ettiği çevre/atık/su teknik ön lisans programı.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Belediyeler",
+        "çevre il müdürlükleri",
+        "su-kanal idareleri ve laboratuvarlar."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Saha denetimi, numune güvenliği ve teknik cihazların doğru kullanımı.",
+      "responsibilities": [
+        "Atık, su, hava ve çevre numunesi süreçleri, çevre denetimi ve teknik ölçümlere destek.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Tarım ve Orman Bakanlığı 2026 sözleşmeli personel ilanı",
+        "url": "https://www.tarimorman.gov.tr/Duyuru/2639/Tarim-Ve-Orman-Bakanligi-Sozlesmeli-Personel-Alim-Ilani%E2%81%A0",
+        "why": "2026 veteriner hekim, biyolog, laborant, kimyager ve mühendis temininde KPSS ve uygulama örnekleri."
+      },
+      {
+        "name": "DKMP 2026 sözleşmeli personel alım ilanı",
+        "url": "https://www.tarimorman.gov.tr/DKMP/Duyuru/808/Sozlesmeli-Personel-Alimi-Ilani",
+        "why": "2026 biyolog, veteriner ve diğer teknik pozisyonların program koşulları."
+      },
+      {
+        "name": "Tarım ve Orman Bakanlığı",
+        "url": "https://www.tarimorman.gov.tr/",
+        "why": "Tarım, gıda, hayvan sağlığı ve personel duyuruları."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-129": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Yaban hayatı uzmanı; Yaban hayvanı popülasyon takibi, habitat koruma, rehabilitasyon, insan-yaban hayatı çatışmasının azaltılması ve saha raporlaması. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "Tarım ve Orman Bakanlığı, DKMP veya ilgili kamu kurumunun KPSS-B/4-B personel ilanı",
+    "education": "Yaban hayatı, avcılık ve yaban hayatı, biyoloji, zooloji veya ilanın kabul ettiği ilgili program; uzmanlık görevinin statüsü kurum ilanıyla belirlenir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "DKMP milli parklar",
+        "yaban hayatı geliştirme sahaları",
+        "rehabilitasyon merkezleri ve araştırma birimleri."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Uzak saha, hayvanla çalışma riski, mevsimsel izleme ve koruma-denetim sorumluluğu.",
+      "responsibilities": [
+        "Yaban hayvanı popülasyon takibi, habitat koruma, rehabilitasyon, insan-yaban hayatı çatışmasının azaltılması ve saha raporlaması.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Tarım ve Orman Bakanlığı 2026 sözleşmeli personel ilanı",
+        "url": "https://www.tarimorman.gov.tr/Duyuru/2639/Tarim-Ve-Orman-Bakanligi-Sozlesmeli-Personel-Alim-Ilani%E2%81%A0",
+        "why": "2026 veteriner hekim, biyolog, laborant, kimyager ve mühendis temininde KPSS ve uygulama örnekleri."
+      },
+      {
+        "name": "DKMP 2026 sözleşmeli personel alım ilanı",
+        "url": "https://www.tarimorman.gov.tr/DKMP/Duyuru/808/Sozlesmeli-Personel-Alimi-Ilani",
+        "why": "2026 biyolog, veteriner ve diğer teknik pozisyonların program koşulları."
+      },
+      {
+        "name": "Tarım ve Orman Bakanlığı",
+        "url": "https://www.tarimorman.gov.tr/",
+        "why": "Tarım, gıda, hayvan sağlığı ve personel duyuruları."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-130": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Biyolog; Numune, biyolojik analiz, ekosistem/koruma araştırması, laboratuvar ve saha izleme çalışmaları. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "Tarım ve Orman Bakanlığı, DKMP veya ilgili kamu kurumunun KPSS-B/4-B personel ilanı",
+    "education": "Biyoloji, moleküler biyoloji ve genetik, biyoteknoloji veya ilanın kabul ettiği biyolojik bilimler lisans programı.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Gıda kontrol laboratuvarları",
+        "halk sağlığı",
+        "DKMP",
+        "çevre ve araştırma kurumları."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Laboratuvar güvenliği, numune bütünlüğü ve saha verisinin kalitesi.",
+      "responsibilities": [
+        "Numune, biyolojik analiz, ekosistem/koruma araştırması, laboratuvar ve saha izleme çalışmaları.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Tarım ve Orman Bakanlığı 2026 sözleşmeli personel ilanı",
+        "url": "https://www.tarimorman.gov.tr/Duyuru/2639/Tarim-Ve-Orman-Bakanligi-Sozlesmeli-Personel-Alim-Ilani%E2%81%A0",
+        "why": "2026 veteriner hekim, biyolog, laborant, kimyager ve mühendis temininde KPSS ve uygulama örnekleri."
+      },
+      {
+        "name": "DKMP 2026 sözleşmeli personel alım ilanı",
+        "url": "https://www.tarimorman.gov.tr/DKMP/Duyuru/808/Sozlesmeli-Personel-Alimi-Ilani",
+        "why": "2026 biyolog, veteriner ve diğer teknik pozisyonların program koşulları."
+      },
+      {
+        "name": "Tarım ve Orman Bakanlığı",
+        "url": "https://www.tarimorman.gov.tr/",
+        "why": "Tarım, gıda, hayvan sağlığı ve personel duyuruları."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-131": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Pilot; Uçuş öncesi planlama, hava aracı işletimi, uçuş emniyeti, ekip koordinasyonu ve uçuş sonrası raporlama. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "DHMİ, TCDD, PTT, Ulaştırma Bakanlığı veya kamu işletmesinin özel personel temini ve mesleki yeterlik süreci",
+    "education": "Sivil havacılık pilotaj eğitimi ve Sivil Havacılık Genel Müdürlüğü tarafından verilen geçerli lisans/sertifikalar, sınıf ve tip yetkileri gerekir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu hava aracı işletmeleri",
+        "kamu görevli uçuş birimleri veya kamu şirketlerinin havacılık operasyonları."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Uçuş emniyeti, vardiya, sağlık/psikofizyolojik yeterlilik ve yoğun eğitim/yenileme.",
+      "responsibilities": [
+        "Uçuş öncesi planlama, hava aracı işletimi, uçuş emniyeti, ekip koordinasyonu ve uçuş sonrası raporlama.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "DHMİ 2026 duyuruları",
+        "url": "https://www.dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx?Yil=2026",
+        "why": "2026 asistan/stajyer hava trafik kontrolörü ve ARFF alım ilanları."
+      },
+      {
+        "name": "DHMİ Hava Trafik Kontrol hizmetleri",
+        "url": "https://dhmi.gov.tr/Sayfalar/Ssd/HavaTrafikSbMd/Hakkinda.aspx",
+        "why": "ATC seçim, eğitim, lisans ve görev süreçleri."
+      },
+      {
+        "name": "Ulaştırma ve Altyapı Bakanlığı – Gemiadamları ve Kılavuz Kaptanlar",
+        "url": "https://izmirliman.uab.gov.tr/duyurular/yeni-gemiadamlari-ve-kilavuz-kaptanlar-egitim-sinav-yonergesi-yururluge-girdi",
+        "why": "Gemiadamı yeterlik, eğitim ve sınav yönergesi."
+      },
+      {
+        "name": "TCDD",
+        "url": "https://www.tcdd.gov.tr/duyurular",
+        "why": "Demiryolu personel ve işçi duyuruları."
+      },
+      {
+        "name": "PTT",
+        "url": "https://www.ptt.gov.tr/",
+        "why": "Posta dağıtım ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-132": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Hava trafik kontrolörü; Hava araçlarının yerde ve havada emniyetli, düzenli ve hızlı akışını sağlamak; kule, yaklaşma ve saha kontrol hizmetleri. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "DHMİ, TCDD, PTT, Ulaştırma Bakanlığı veya kamu işletmesinin özel personel temini ve mesleki yeterlik süreci",
+    "education": "DHMİ'nin kabul ettiği lisans programı veya ilgili hava trafik kontrol eğitimi; dil, sağlık, bilişsel yeterlilik ve kontrolör lisansı koşulları ilanla belirlenir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "DHMİ'nin 2026 hava trafik kontrolörlüğü ilanlarında lisans/öğrenim, yabancı dil, sağlık ve seçim sınavı koşulları ayrı ayrı düzenlenmiştir.",
+      "DHMİ'nin resmî açıklamasına göre adaylar FEAST bilişsel yetenek testleri, kurum eğitimi, lisans ve ünite eğitim/değerlendirme aşamalarından geçebilir.",
+      "Kontrolör lisansı ve birim yetkisi olmadan bağımsız kontrolör görevi yürütülemez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "DHMİ havalimanı hava trafik kontrol kuleleri ve kontrol merkezleri."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Yüksek dikkat, vardiya, eş zamanlı karar ve hata toleransının çok düşük olması.",
+      "responsibilities": [
+        "Hava araçlarının yerde ve havada emniyetli, düzenli ve hızlı akışını sağlamak; kule, yaklaşma ve saha kontrol hizmetleri.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "DHMİ 2026 duyuruları",
+        "url": "https://www.dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx?Yil=2026",
+        "why": "2026 asistan/stajyer hava trafik kontrolörü ve ARFF alım ilanları."
+      },
+      {
+        "name": "DHMİ Hava Trafik Kontrol hizmetleri",
+        "url": "https://dhmi.gov.tr/Sayfalar/Ssd/HavaTrafikSbMd/Hakkinda.aspx",
+        "why": "ATC seçim, eğitim, lisans ve görev süreçleri."
+      },
+      {
+        "name": "Ulaştırma ve Altyapı Bakanlığı – Gemiadamları ve Kılavuz Kaptanlar",
+        "url": "https://izmirliman.uab.gov.tr/duyurular/yeni-gemiadamlari-ve-kilavuz-kaptanlar-egitim-sinav-yonergesi-yururluge-girdi",
+        "why": "Gemiadamı yeterlik, eğitim ve sınav yönergesi."
+      },
+      {
+        "name": "TCDD",
+        "url": "https://www.tcdd.gov.tr/duyurular",
+        "why": "Demiryolu personel ve işçi duyuruları."
+      },
+      {
+        "name": "PTT",
+        "url": "https://www.ptt.gov.tr/",
+        "why": "Posta dağıtım ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-133": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Uçak bakım teknisyeni; Hava aracı gövde, motor, aviyonik ve sistem bakım/onarımı, arıza giderme ve bakım kayıtları. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "DHMİ, TCDD, PTT, Ulaştırma Bakanlığı veya kamu işletmesinin özel personel temini ve mesleki yeterlik süreci",
+    "education": "Uçak bakım, uçak teknolojisi, havacılık elektrik/elektroniği veya ilanın kabul ettiği teknik program; görev için SHGM/EASA uyumlu lisans ve tip yetkisi gerekebilir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Uçak bakımında teknik diploma yanında görev kapsamına göre SHGM tarafından tanınan lisans, tip yetkisi ve yetkilendirilmiş bakım kuruluşu süreçleri gerekebilir.",
+      "Her bakım personeli her uçak tipi ve her bakım işlemi için otomatik yetkili değildir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Havalimanı bakım hangarları",
+        "kamu hava aracı bakım birimleri ve havacılık işletmeleri."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Emniyet kritik prosedür, vardiya, yüksek teknik hassasiyet ve sertifika yenileme.",
+      "responsibilities": [
+        "Hava aracı gövde, motor, aviyonik ve sistem bakım/onarımı, arıza giderme ve bakım kayıtları.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "DHMİ 2026 duyuruları",
+        "url": "https://www.dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx?Yil=2026",
+        "why": "2026 asistan/stajyer hava trafik kontrolörü ve ARFF alım ilanları."
+      },
+      {
+        "name": "DHMİ Hava Trafik Kontrol hizmetleri",
+        "url": "https://dhmi.gov.tr/Sayfalar/Ssd/HavaTrafikSbMd/Hakkinda.aspx",
+        "why": "ATC seçim, eğitim, lisans ve görev süreçleri."
+      },
+      {
+        "name": "Ulaştırma ve Altyapı Bakanlığı – Gemiadamları ve Kılavuz Kaptanlar",
+        "url": "https://izmirliman.uab.gov.tr/duyurular/yeni-gemiadamlari-ve-kilavuz-kaptanlar-egitim-sinav-yonergesi-yururluge-girdi",
+        "why": "Gemiadamı yeterlik, eğitim ve sınav yönergesi."
+      },
+      {
+        "name": "TCDD",
+        "url": "https://www.tcdd.gov.tr/duyurular",
+        "why": "Demiryolu personel ve işçi duyuruları."
+      },
+      {
+        "name": "PTT",
+        "url": "https://www.ptt.gov.tr/",
+        "why": "Posta dağıtım ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-134": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Gemi kaptanı; Geminin seyir planı, emniyet, mürettebat yönetimi, yük/yolcu güvenliği ve liman operasyonları. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "DHMİ, TCDD, PTT, Ulaştırma Bakanlığı veya kamu işletmesinin özel personel temini ve mesleki yeterlik süreci",
+    "education": "Denizcilik fakültesi/güverte programı ve gemiadamı yeterlik belgesi; gemi tonajı, sefer bölgesi ve görev için uygun kaptanlık yeterliği gerekir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Gemiadamı yeterlik belgesi, eğitim, deniz hizmeti ve yeterlik yükseltme koşulları Ulaştırma ve Altyapı Bakanlığı mevzuatına göre belirlenir.",
+      "Gemi tonajı, sefer bölgesi ve görev türü hangi yeterliğin gerektiğini değiştirir.",
+      "Sadece diploma, gerekli gemiadamı yeterlik belgesinin yerine geçmez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu deniz araçları",
+        "liman hizmetleri",
+        "araştırma gemileri ve kamu iştirakleri."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Denizde uzun süreli görev, hava/deniz riski, vardiya ve yüksek emniyet sorumluluğu.",
+      "responsibilities": [
+        "Geminin seyir planı, emniyet, mürettebat yönetimi, yük/yolcu güvenliği ve liman operasyonları.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "DHMİ 2026 duyuruları",
+        "url": "https://www.dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx?Yil=2026",
+        "why": "2026 asistan/stajyer hava trafik kontrolörü ve ARFF alım ilanları."
+      },
+      {
+        "name": "DHMİ Hava Trafik Kontrol hizmetleri",
+        "url": "https://dhmi.gov.tr/Sayfalar/Ssd/HavaTrafikSbMd/Hakkinda.aspx",
+        "why": "ATC seçim, eğitim, lisans ve görev süreçleri."
+      },
+      {
+        "name": "Ulaştırma ve Altyapı Bakanlığı – Gemiadamları ve Kılavuz Kaptanlar",
+        "url": "https://izmirliman.uab.gov.tr/duyurular/yeni-gemiadamlari-ve-kilavuz-kaptanlar-egitim-sinav-yonergesi-yururluge-girdi",
+        "why": "Gemiadamı yeterlik, eğitim ve sınav yönergesi."
+      },
+      {
+        "name": "TCDD",
+        "url": "https://www.tcdd.gov.tr/duyurular",
+        "why": "Demiryolu personel ve işçi duyuruları."
+      },
+      {
+        "name": "PTT",
+        "url": "https://www.ptt.gov.tr/",
+        "why": "Posta dağıtım ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-135": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Gemi makine zabiti; Ana/yardımcı makineler, enerji ve sevk sistemleri, bakım, arıza ve makine dairesi vardiyası. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "DHMİ, TCDD, PTT, Ulaştırma Bakanlığı veya kamu işletmesinin özel personel temini ve mesleki yeterlik süreci",
+    "education": "Gemi makineleri işletme mühendisliği veya ilanın kabul ettiği denizcilik programı ve uygun gemiadamı yeterlik belgesi gerekir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Gemiadamı yeterlik belgesi, eğitim, deniz hizmeti ve yeterlik yükseltme koşulları Ulaştırma ve Altyapı Bakanlığı mevzuatına göre belirlenir.",
+      "Gemi tonajı, sefer bölgesi ve görev türü hangi yeterliğin gerektiğini değiştirir.",
+      "Sadece diploma, gerekli gemiadamı yeterlik belgesinin yerine geçmez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu gemileri",
+        "araştırma/servis gemileri ve denizcilik işletmeleri."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Makine dairesi sıcaklığı/gürültüsü, vardiya, arıza anında hızlı ve güvenli müdahale.",
+      "responsibilities": [
+        "Ana/yardımcı makineler, enerji ve sevk sistemleri, bakım, arıza ve makine dairesi vardiyası.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "DHMİ 2026 duyuruları",
+        "url": "https://www.dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx?Yil=2026",
+        "why": "2026 asistan/stajyer hava trafik kontrolörü ve ARFF alım ilanları."
+      },
+      {
+        "name": "DHMİ Hava Trafik Kontrol hizmetleri",
+        "url": "https://dhmi.gov.tr/Sayfalar/Ssd/HavaTrafikSbMd/Hakkinda.aspx",
+        "why": "ATC seçim, eğitim, lisans ve görev süreçleri."
+      },
+      {
+        "name": "Ulaştırma ve Altyapı Bakanlığı – Gemiadamları ve Kılavuz Kaptanlar",
+        "url": "https://izmirliman.uab.gov.tr/duyurular/yeni-gemiadamlari-ve-kilavuz-kaptanlar-egitim-sinav-yonergesi-yururluge-girdi",
+        "why": "Gemiadamı yeterlik, eğitim ve sınav yönergesi."
+      },
+      {
+        "name": "TCDD",
+        "url": "https://www.tcdd.gov.tr/duyurular",
+        "why": "Demiryolu personel ve işçi duyuruları."
+      },
+      {
+        "name": "PTT",
+        "url": "https://www.ptt.gov.tr/",
+        "why": "Posta dağıtım ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-136": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Liman personeli; Gemi yanaşma-kalkma koordinasyonu, yük ve yolcu akışı, saha emniyeti, evrak ve liman operasyon desteği. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "DHMİ, TCDD, PTT, Ulaştırma Bakanlığı veya kamu işletmesinin özel personel temini ve mesleki yeterlik süreci",
+    "education": "Liman hizmetinin niteliğine göre denizcilik, lojistik, ulaştırma, işletme veya teknik programlar; bazı görevlerde gemiadamı/operatör belgesi aranır.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Liman başkanlıkları",
+        "kamu liman işletmeleri",
+        "gümrüklü liman ve terminaller."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Vardiya, yoğun saha, yük emniyeti ve farklı kurumlarla koordinasyon.",
+      "responsibilities": [
+        "Gemi yanaşma-kalkma koordinasyonu, yük ve yolcu akışı, saha emniyeti, evrak ve liman operasyon desteği.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "DHMİ 2026 duyuruları",
+        "url": "https://www.dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx?Yil=2026",
+        "why": "2026 asistan/stajyer hava trafik kontrolörü ve ARFF alım ilanları."
+      },
+      {
+        "name": "DHMİ Hava Trafik Kontrol hizmetleri",
+        "url": "https://dhmi.gov.tr/Sayfalar/Ssd/HavaTrafikSbMd/Hakkinda.aspx",
+        "why": "ATC seçim, eğitim, lisans ve görev süreçleri."
+      },
+      {
+        "name": "Ulaştırma ve Altyapı Bakanlığı – Gemiadamları ve Kılavuz Kaptanlar",
+        "url": "https://izmirliman.uab.gov.tr/duyurular/yeni-gemiadamlari-ve-kilavuz-kaptanlar-egitim-sinav-yonergesi-yururluge-girdi",
+        "why": "Gemiadamı yeterlik, eğitim ve sınav yönergesi."
+      },
+      {
+        "name": "TCDD",
+        "url": "https://www.tcdd.gov.tr/duyurular",
+        "why": "Demiryolu personel ve işçi duyuruları."
+      },
+      {
+        "name": "PTT",
+        "url": "https://www.ptt.gov.tr/",
+        "why": "Posta dağıtım ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-137": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Demiryolu trafik kontrolörü; Tren trafiğinin emniyetli sevk ve idaresi, hat kapasitesi, sinyalizasyon ve istasyonlar arası koordinasyon. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "DHMİ, TCDD, PTT, Ulaştırma Bakanlığı veya kamu işletmesinin özel personel temini ve mesleki yeterlik süreci",
+    "education": "Demiryolu sistemleri, ulaştırma, elektrik-elektronik veya ilanın kabul ettiği eğitim; TCDD'nin görev ve güvenlik eğitimlerini başarıyla tamamlama gerekir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "TCDD trafik kontrol merkezleri",
+        "garlar ve bölge müdürlükleri."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Kesintisiz vardiya, kritik emniyet kararı ve yüksek dikkat.",
+      "responsibilities": [
+        "Tren trafiğinin emniyetli sevk ve idaresi, hat kapasitesi, sinyalizasyon ve istasyonlar arası koordinasyon.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "DHMİ 2026 duyuruları",
+        "url": "https://www.dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx?Yil=2026",
+        "why": "2026 asistan/stajyer hava trafik kontrolörü ve ARFF alım ilanları."
+      },
+      {
+        "name": "DHMİ Hava Trafik Kontrol hizmetleri",
+        "url": "https://dhmi.gov.tr/Sayfalar/Ssd/HavaTrafikSbMd/Hakkinda.aspx",
+        "why": "ATC seçim, eğitim, lisans ve görev süreçleri."
+      },
+      {
+        "name": "Ulaştırma ve Altyapı Bakanlığı – Gemiadamları ve Kılavuz Kaptanlar",
+        "url": "https://izmirliman.uab.gov.tr/duyurular/yeni-gemiadamlari-ve-kilavuz-kaptanlar-egitim-sinav-yonergesi-yururluge-girdi",
+        "why": "Gemiadamı yeterlik, eğitim ve sınav yönergesi."
+      },
+      {
+        "name": "TCDD",
+        "url": "https://www.tcdd.gov.tr/duyurular",
+        "why": "Demiryolu personel ve işçi duyuruları."
+      },
+      {
+        "name": "PTT",
+        "url": "https://www.ptt.gov.tr/",
+        "why": "Posta dağıtım ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-138": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Tren teşkil işçisi; Trenlerin hazırlanması, vagonların bağlanması/ayrılması, manevra, fren ve tren teşkil işlemlerine destek. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "DHMİ, TCDD, PTT, Ulaştırma Bakanlığı veya kamu işletmesinin özel personel temini ve mesleki yeterlik süreci",
+    "education": "İlgili TCDD/TCDD Taşımacılık ilanının kabul ettiği öğrenim ve mesleki koşullar; sağlık, vardiya ve fiziki yeterlilik şartları olabilir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Garlar",
+        "yük sahaları",
+        "lojistik merkezler ve tren teşkil birimleri."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Açık saha, gece vardiyası, ağır ekipman ve demiryolu emniyet riski.",
+      "responsibilities": [
+        "Trenlerin hazırlanması, vagonların bağlanması/ayrılması, manevra, fren ve tren teşkil işlemlerine destek.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "DHMİ 2026 duyuruları",
+        "url": "https://www.dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx?Yil=2026",
+        "why": "2026 asistan/stajyer hava trafik kontrolörü ve ARFF alım ilanları."
+      },
+      {
+        "name": "DHMİ Hava Trafik Kontrol hizmetleri",
+        "url": "https://dhmi.gov.tr/Sayfalar/Ssd/HavaTrafikSbMd/Hakkinda.aspx",
+        "why": "ATC seçim, eğitim, lisans ve görev süreçleri."
+      },
+      {
+        "name": "Ulaştırma ve Altyapı Bakanlığı – Gemiadamları ve Kılavuz Kaptanlar",
+        "url": "https://izmirliman.uab.gov.tr/duyurular/yeni-gemiadamlari-ve-kilavuz-kaptanlar-egitim-sinav-yonergesi-yururluge-girdi",
+        "why": "Gemiadamı yeterlik, eğitim ve sınav yönergesi."
+      },
+      {
+        "name": "TCDD",
+        "url": "https://www.tcdd.gov.tr/duyurular",
+        "why": "Demiryolu personel ve işçi duyuruları."
+      },
+      {
+        "name": "PTT",
+        "url": "https://www.ptt.gov.tr/",
+        "why": "Posta dağıtım ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-139": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Makinist; Lokomotif veya tren setinin güvenli kullanımı, sefer öncesi kontroller, trafik talimatlarına uyum ve sefer kayıtları. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "DHMİ, TCDD, PTT, Ulaştırma Bakanlığı veya kamu işletmesinin özel personel temini ve mesleki yeterlik süreci",
+    "education": "Demiryolu makinistliği eğitimi ve TCDD/TCDD Taşımacılık ile ilgili mevzuatın istediği makinist lisansı/yeterliği gerekir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Yolcu/yük trenleri",
+        "bölgesel ve ana hat seferleri",
+        "manevra sahaları."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Uzun vardiya, dikkat ve reaksiyon sorumluluğu, sefer düzensizlikleri.",
+      "responsibilities": [
+        "Lokomotif veya tren setinin güvenli kullanımı, sefer öncesi kontroller, trafik talimatlarına uyum ve sefer kayıtları.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "DHMİ 2026 duyuruları",
+        "url": "https://www.dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx?Yil=2026",
+        "why": "2026 asistan/stajyer hava trafik kontrolörü ve ARFF alım ilanları."
+      },
+      {
+        "name": "DHMİ Hava Trafik Kontrol hizmetleri",
+        "url": "https://dhmi.gov.tr/Sayfalar/Ssd/HavaTrafikSbMd/Hakkinda.aspx",
+        "why": "ATC seçim, eğitim, lisans ve görev süreçleri."
+      },
+      {
+        "name": "Ulaştırma ve Altyapı Bakanlığı – Gemiadamları ve Kılavuz Kaptanlar",
+        "url": "https://izmirliman.uab.gov.tr/duyurular/yeni-gemiadamlari-ve-kilavuz-kaptanlar-egitim-sinav-yonergesi-yururluge-girdi",
+        "why": "Gemiadamı yeterlik, eğitim ve sınav yönergesi."
+      },
+      {
+        "name": "TCDD",
+        "url": "https://www.tcdd.gov.tr/duyurular",
+        "why": "Demiryolu personel ve işçi duyuruları."
+      },
+      {
+        "name": "PTT",
+        "url": "https://www.ptt.gov.tr/",
+        "why": "Posta dağıtım ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-140": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Ulaştırma teknikeri; Ulaşım altyapısı, trafik/hat ölçümü, bakım, planlama ve teknik veri toplama süreçleri. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "DHMİ, TCDD, PTT, Ulaştırma Bakanlığı veya kamu işletmesinin özel personel temini ve mesleki yeterlik süreci",
+    "education": "Ulaştırma, raylı sistemler, lojistik, trafik, karayolu veya ilgili teknik ön lisans programı; ilan özel programı belirler.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Ulaştırma ve Altyapı Bakanlığı taşra birimleri",
+        "belediyeler",
+        "TCDD ve altyapı idareleri."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Saha çalışması, vardiya ve ulaşım güvenliği.",
+      "responsibilities": [
+        "Ulaşım altyapısı, trafik/hat ölçümü, bakım, planlama ve teknik veri toplama süreçleri.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "DHMİ 2026 duyuruları",
+        "url": "https://www.dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx?Yil=2026",
+        "why": "2026 asistan/stajyer hava trafik kontrolörü ve ARFF alım ilanları."
+      },
+      {
+        "name": "DHMİ Hava Trafik Kontrol hizmetleri",
+        "url": "https://dhmi.gov.tr/Sayfalar/Ssd/HavaTrafikSbMd/Hakkinda.aspx",
+        "why": "ATC seçim, eğitim, lisans ve görev süreçleri."
+      },
+      {
+        "name": "Ulaştırma ve Altyapı Bakanlığı – Gemiadamları ve Kılavuz Kaptanlar",
+        "url": "https://izmirliman.uab.gov.tr/duyurular/yeni-gemiadamlari-ve-kilavuz-kaptanlar-egitim-sinav-yonergesi-yururluge-girdi",
+        "why": "Gemiadamı yeterlik, eğitim ve sınav yönergesi."
+      },
+      {
+        "name": "TCDD",
+        "url": "https://www.tcdd.gov.tr/duyurular",
+        "why": "Demiryolu personel ve işçi duyuruları."
+      },
+      {
+        "name": "PTT",
+        "url": "https://www.ptt.gov.tr/",
+        "why": "Posta dağıtım ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-141": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Posta dağıtım görevlisi; Posta ve kargo gönderilerinin teslimi, kayıt, zimmet, dağıtım rotası ve müşteri işlemleri. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "DHMİ, TCDD, PTT, Ulaştırma Bakanlığı veya kamu işletmesinin özel personel temini ve mesleki yeterlik süreci",
+    "education": "PTT veya ilgili kurum ilanında kabul edilen öğrenim düzeyi; sürücü belgesi, motosiklet kullanımı ve fiziksel koşullar pozisyona göre aranabilir.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "PTT dağıtım merkezleri",
+        "şubeler ve saha rotaları."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Hava koşulları, zaman baskısı, yoğun teslimat ve trafik riski.",
+      "responsibilities": [
+        "Posta ve kargo gönderilerinin teslimi, kayıt, zimmet, dağıtım rotası ve müşteri işlemleri.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "DHMİ 2026 duyuruları",
+        "url": "https://www.dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx?Yil=2026",
+        "why": "2026 asistan/stajyer hava trafik kontrolörü ve ARFF alım ilanları."
+      },
+      {
+        "name": "DHMİ Hava Trafik Kontrol hizmetleri",
+        "url": "https://dhmi.gov.tr/Sayfalar/Ssd/HavaTrafikSbMd/Hakkinda.aspx",
+        "why": "ATC seçim, eğitim, lisans ve görev süreçleri."
+      },
+      {
+        "name": "Ulaştırma ve Altyapı Bakanlığı – Gemiadamları ve Kılavuz Kaptanlar",
+        "url": "https://izmirliman.uab.gov.tr/duyurular/yeni-gemiadamlari-ve-kilavuz-kaptanlar-egitim-sinav-yonergesi-yururluge-girdi",
+        "why": "Gemiadamı yeterlik, eğitim ve sınav yönergesi."
+      },
+      {
+        "name": "TCDD",
+        "url": "https://www.tcdd.gov.tr/duyurular",
+        "why": "Demiryolu personel ve işçi duyuruları."
+      },
+      {
+        "name": "PTT",
+        "url": "https://www.ptt.gov.tr/",
+        "why": "Posta dağıtım ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-142": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Haberleşme teknikeri; Telsiz, fiber, veri iletim, baz istasyonu, ağ ve iletişim altyapısı bakım/kurulum desteği. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "DHMİ, TCDD, PTT, Ulaştırma Bakanlığı veya kamu işletmesinin özel personel temini ve mesleki yeterlik süreci",
+    "education": "Elektronik Haberleşme, Haberleşme, Telekomünikasyon, Elektrik-Elektronik veya ilanın kabul ettiği ön lisans programı.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu haberleşme altyapısı",
+        "afet iletişim birimleri",
+        "belediye ve ulaştırma kurumları."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Saha/çatı çalışması, kesintisiz hizmet ve teknik arıza baskısı.",
+      "responsibilities": [
+        "Telsiz, fiber, veri iletim, baz istasyonu, ağ ve iletişim altyapısı bakım/kurulum desteği.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "DHMİ 2026 duyuruları",
+        "url": "https://www.dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx?Yil=2026",
+        "why": "2026 asistan/stajyer hava trafik kontrolörü ve ARFF alım ilanları."
+      },
+      {
+        "name": "DHMİ Hava Trafik Kontrol hizmetleri",
+        "url": "https://dhmi.gov.tr/Sayfalar/Ssd/HavaTrafikSbMd/Hakkinda.aspx",
+        "why": "ATC seçim, eğitim, lisans ve görev süreçleri."
+      },
+      {
+        "name": "Ulaştırma ve Altyapı Bakanlığı – Gemiadamları ve Kılavuz Kaptanlar",
+        "url": "https://izmirliman.uab.gov.tr/duyurular/yeni-gemiadamlari-ve-kilavuz-kaptanlar-egitim-sinav-yonergesi-yururluge-girdi",
+        "why": "Gemiadamı yeterlik, eğitim ve sınav yönergesi."
+      },
+      {
+        "name": "TCDD",
+        "url": "https://www.tcdd.gov.tr/duyurular",
+        "why": "Demiryolu personel ve işçi duyuruları."
+      },
+      {
+        "name": "PTT",
+        "url": "https://www.ptt.gov.tr/",
+        "why": "Posta dağıtım ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
+  },
+  "kh-143": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 Tarım ve Orman Bakanlığı, DKMP, DHMİ ve ulaştırma personel duyuruları ile mesleki mevzuat kontrol edildi",
+    "summary": "Lojistik uzmanı; Tedarik, stok, depo, sevkiyat, satın alma ve malzeme akışının planlanması ve takibi. Kamu hizmetinde günlük görev alanı, kurumun taşra/merkez teşkilatı ve ilgili mevzuatla belirlenir.",
+    "entryType": "DHMİ, TCDD, PTT, Ulaştırma Bakanlığı veya kamu işletmesinin özel personel temini ve mesleki yeterlik süreci",
+    "education": "Lojistik, uluslararası ticaret, işletme, ulaştırma veya ilanın kabul ettiği lisans/ön lisans programı.",
+    "kpss": "Kamu memur/sözleşmeli personel kadrolarında KPSS puan türü öğrenim düzeyine ve ilana göre belirlenir. Kamu şirketi, denizcilik, havacılık ve demiryolu emniyet kritik görevlerinde KPSS dışında lisans, yeterlik belgesi, sağlık, dil, deneyim veya uygulama sınavı gerekebilir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği lisans/ön lisans/ortaöğretim programından mezun olmak.",
+      "İlgili kamu personel ilanında belirtilen KPSS puan türü ve taban puanını sağlamak (KPSS ile alım yapılan statülerde).",
+      "Mesleğin gerektirdiği mesleki yeterlik, ruhsat, lisans veya sertifika koşullarını taşımak.",
+      "Genel kamu personeli, sağlık, güvenlik ve varsa yaş/askerlik koşullarını karşılamak.",
+      "Görev yeri, saha, vardiya ve seyahat koşullarına uygun olmak."
+    ],
+    "specialRequirements": [
+      "Görev ve yetki, mesleki eğitim, kurum görevlendirmesi ve ilgili sektör mevzuatına bağlıdır.",
+      "Kamu alımında diploma programı, KPSS, deneyim ve teknik sertifika koşulları pozisyona göre değişir.",
+      "Saha, vardiya, hayvan/deniz/ulaşım güvenliği gibi mesleğe özgü koşulları başvuru öncesi değerlendir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın kabul ettiği program."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "Kamu personel alımı KPSS ile yapılıyorsa."
+      },
+      {
+        "name": "Mesleki yeterlik/lisans belgesi",
+        "where": "SHGM, UAB veya yetkili meslek kurumu",
+        "note": "Pilot, gemiadamı, hava trafik kontrol ve benzeri lisanslı görevlerde."
+      },
+      {
+        "name": "Sağlık raporu/işe uygunluk",
+        "where": "Yetkili sağlık kuruluşu",
+        "note": "Sektör ve ilan şartlarına göre."
+      },
+      {
+        "name": "Sürücü belgesi/deneyim belgesi (gerekiyorsa)",
+        "where": "Nüfus ve Vatandaşlık İşleri / önceki işveren",
+        "note": "İlanda istenirse."
+      }
+    ],
+    "applicationSteps": [
+      "İlgili kurumun personel temin sayfasında unvanın güncel ilanını bul.",
+      "Diploma, KPSS, lisans/sertifika, yaş, sağlık ve özel koşulları kontrol et.",
+      "Kariyer Kapısı veya kurumun özel başvuru sisteminden süresi içinde başvur.",
+      "Uygulamalı, yazılı, sözlü veya mesleki yeterlik sınavı varsa talimatları takip et.",
+      "Sağlık, lisans, güvenlik ve belge kontrollerini tamamla.",
+      "Göreve başlamadan önce kurumun emniyet, saha ve hizmet içi eğitimlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "Mezuniyet, KPSS ve mesleki yeterlik koşulları incelenir."
+      },
+      {
+        "name": "Yazılı/uygulamalı değerlendirme",
+        "detail": "Kurumun ve mesleğin gerektirdiği bilgi, dikkat ve pratik beceriler ölçülebilir."
+      },
+      {
+        "name": "Sağlık/lisans kontrolü",
+        "detail": "Sektörel sağlık ve mesleki lisans koşulları doğrulanır."
+      },
+      {
+        "name": "Eğitim ve görevlendirme",
+        "detail": "İşe özgü eğitim, staj, lisans veya birim yetkisi tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu kurumlarının ikmal",
+        "depo",
+        "ulaştırma",
+        "sağlık ve afet lojistik birimleri."
+      ],
+      "schedule": "Görev türüne göre normal mesai, vardiya, nöbet, sefer veya mevsimsel saha çalışması olabilir.",
+      "easy": "Standart operasyon prosedürleri, kontrol listeleri ve ekip koordinasyonu işin rutin bölümünü kolaylaştırır.",
+      "hard": "Tedarik kesintisi, stok doğruluğu, bütçe ve teslimat takvimi.",
+      "responsibilities": [
+        "Tedarik, stok, depo, sevkiyat, satın alma ve malzeme akışının planlanması ve takibi.",
+        "İş güvenliği ve mesleki emniyet kurallarına uymak.",
+        "Kayıt, rapor ve teslim işlemlerini doğru yürütmek.",
+        "Yetki ve lisans sınırları dışına çıkmamak.",
+        "Kamu kaynaklarını ve doğal kaynakları mevzuata uygun kullanmak."
+      ]
+    },
+    "limits": [
+      "Havacılık, denizcilik ve demiryolu gibi emniyet kritik alanlarda yetki/lisans olmadan bağımsız görev yapılamaz.",
+      "Kamu kadrosu ile kamu şirketi istihdamı ve özel sektör lisans süreçleri birbirinden farklı olabilir."
+    ],
+    "preparation": [
+      "Diploma programının ilandaki nitelik kodunu kontrol et.",
+      "KPSS veya sektörel yeterlik sınavını planla.",
+      "Mesleğe özgü mevzuat, güvenlik ve saha prosedürlerini öğren.",
+      "Lisans/sertifika gerekiyorsa geçerlilik süresi ve yenileme koşullarını takip et.",
+      "Vardiya, sefer, saha ve görev yeri koşullarını gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "DHMİ 2026 duyuruları",
+        "url": "https://www.dhmi.gov.tr/Sayfalar/DuyurularListesi.aspx?Yil=2026",
+        "why": "2026 asistan/stajyer hava trafik kontrolörü ve ARFF alım ilanları."
+      },
+      {
+        "name": "DHMİ Hava Trafik Kontrol hizmetleri",
+        "url": "https://dhmi.gov.tr/Sayfalar/Ssd/HavaTrafikSbMd/Hakkinda.aspx",
+        "why": "ATC seçim, eğitim, lisans ve görev süreçleri."
+      },
+      {
+        "name": "Ulaştırma ve Altyapı Bakanlığı – Gemiadamları ve Kılavuz Kaptanlar",
+        "url": "https://izmirliman.uab.gov.tr/duyurular/yeni-gemiadamlari-ve-kilavuz-kaptanlar-egitim-sinav-yonergesi-yururluge-girdi",
+        "why": "Gemiadamı yeterlik, eğitim ve sınav yönergesi."
+      },
+      {
+        "name": "TCDD",
+        "url": "https://www.tcdd.gov.tr/duyurular",
+        "why": "Demiryolu personel ve işçi duyuruları."
+      },
+      {
+        "name": "PTT",
+        "url": "https://www.ptt.gov.tr/",
+        "why": "Posta dağıtım ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleğe KPSS ile mi girilir?",
+        "a": "Kamu memur ve sözleşmeli kadrolarında çoğunlukla KPSS kullanılır; emniyet kritik veya kamu şirketi görevlerinde özel lisans ve sınavlar da olabilir."
+      },
+      {
+        "q": "Diploma tek başına yeterli mi?",
+        "a": "Pilot, gemiadamı, hava trafik kontrol ve benzeri alanlarda mesleki lisans/yeterlik koşulları ayrıca aranabilir."
+      },
+      {
+        "q": "Çalışma düzeni sabit mi?",
+        "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
+      }
+    ]
   }
 }
