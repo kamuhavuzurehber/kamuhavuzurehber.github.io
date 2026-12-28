@@ -1,0 +1,187 @@
+{
+  "kh-003": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Mevzuat kontrolü: 28.12.2026",
+    "summary": "Çarşı ve mahalle bekçiliği, Emniyet veya Jandarma teşkilatı bünyesinde genel kolluğa yardımcı olarak yürütülen silahlı kolluk görevidir. Sadece sokakta görünür olmak değildir: devriye, önleyici güvenlik, halka yardım, olay bildirme, sınırlı durdurma/kimlik kontrolü ve mevzuata uygun müdahale sorumluluğu vardır.",
+    "entryType": "Kurumun açtığı dönemsel giriş sınavı",
+    "kpss": "7245 sayılı Kanun ve giriş yönetmeliğinde genel KPSS puanı şartı sayılmıyor. Başvuru için KPSS gerektiğini varsayma; yeni kılavuzda ayrıca yazarsa onu esas al.",
+    "education": "Son başvuru tarihi itibarıyla en az lise veya dengi okul mezuniyeti aranır. Daha yüksek diploma sahibi olmak tek başına yaş, sağlık, ikamet veya diğer şartları ortadan kaldırmaz.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak.",
+      "Son başvuru tarihinde en az lise veya dengi okul mezunu olmak.",
+      "Erkek adaylar için son başvuru tarihi itibarıyla askerlik ödevini bitirmiş olmak.",
+      "Sınavın yapıldığı yılın 1 Ocak günü itibarıyla 18 yaşını tamamlamış ve 31 yaşından gün almamış olmak. Yaş düzeltmelerinde mevzuattaki özel hesaplama uygulanır.",
+      "Son başvuru tarihi itibarıyla son bir yıldır başvuru yapılan ilin sınırlarında yerleşim yeri bulunmak.",
+      "Kamu haklarından yoksun olmamak; silah taşımaya veya silahlı görev yapmaya engel bulunmamak.",
+      "Yönetmelikte sayılan suçlar ve mahkûmiyet/HAGB bakımından engel taşımamak.",
+      "İlgili sağlık şartlarını taşımak.",
+      "Askerî, emniyet, jandarma veya ilgili eğitim kurumlarından mevzuatta belirtilen şekilde çıkarılmamış olmak; ilgili teşkilatlarda kusuru nedeniyle ilişiği kesilmemiş olmak.",
+      "Başvuru tarihinde herhangi bir siyasi partiye veya yan kuruluşuna üye olmamak."
+    ],
+    "specialRequirements": [
+      "Sağlık değerlendirmesi yalnızca genel bir sağlık raporundan ibaret değildir; ilgili sağlık şartları yönetmeliği ve ön sağlık kontrolü uygulanır.",
+      "Ön sağlık kontrolünde sağlık mevzuatındaki boy-kilo/BKİ ölçütleri ve yönetmelikte sayılan görünür fiziksel hususlar incelenir. İnternetteki eski boy-kilo tablolarını güncel kılavuz yerine kullanma.",
+      "Son bir yıllık il ikameti şartı özellikle önemlidir; adres değişiklik tarihini e-Devlet yerleşim yeri kayıtlarından kontrol et.",
+      "Emniyet ve Jandarma başvuru ekranları ve süreç ayrıntıları farklı olabilir. Hangi teşkilatın alım yaptığına göre doğru portalı kullan."
+    ],
+    "documents": [
+      {
+        "name": "T.C. kimlik numarası ve kimlik bilgileri",
+        "where": "Nüfus ve Vatandaşlık İşleri / e-Devlet kayıtları",
+        "note": "Yönetmelikte başvuru formunda istenen bilgi."
+      },
+      {
+        "name": "Adli sicil ve arşiv kaydı bilgisi",
+        "where": "e-Devlet – Adli Sicil Kaydı Sorgulama",
+        "note": "Yönetmelik başvuru formunda bu bilginin beyanını öngörür; ilanın istediği çıktı/formatı ayrıca kontrol et."
+      },
+      {
+        "name": "Mezuniyet bilgisi veya diploma",
+        "where": "e-Devlet – Yükseköğretim/ MEB mezun belgesi; gerektiğinde mezun olunan okul",
+        "note": "En az lise veya dengi mezuniyetini doğrula."
+      },
+      {
+        "name": "Askerlik durum bilgisi",
+        "where": "e-Devlet – Askerlik Durum Belgesi Sorgulama",
+        "note": "Erkek adaylar için askerlik ödevinin tamamlanmış olması şartı bulunur."
+      },
+      {
+        "name": "Biyometrik fotoğraf",
+        "where": "Fotoğrafçı; kılavuzdaki ölçü ve güncellik şartlarına göre",
+        "note": "Başvuru formunda biyometrik fotoğraf yer alır."
+      },
+      {
+        "name": "Yerleşim yeri ve diğer adres belgesi",
+        "where": "e-Devlet – Yerleşim Yeri ve Diğer Adres Belgesi Sorgulama",
+        "note": "Son bir yıllık il ikameti şartını kendi adres geçmişinle karşılaştır."
+      },
+      {
+        "name": "Yaş düzeltme kararı/bilgisi (varsa)",
+        "where": "İlgili nüfus ve mahkeme kayıtları",
+        "note": "Yaş düzeltmesi yaptıran adaylardan bu bilgi istenir."
+      },
+      {
+        "name": "Şehit/vazife malulü eş veya çocuk belgesi (varsa)",
+        "where": "İlgili kurum veya valilik onaylı belge",
+        "note": "Bu kapsamdan başvuranlar için yönetmelikte özel belge düzeni bulunur."
+      }
+    ],
+    "applicationSteps": [
+      "Önce alımın Emniyet Genel Müdürlüğü mü yoksa Jandarma Genel Komutanlığı mı bünyesinde olduğunu ve il kontenjanını kontrol et.",
+      "Sınav başvuru kılavuzunu indir; son başvuru tarihi, yaş hesabı, il ikameti, belge biçimi, ücret/istisna ve sınav takvimini satır satır oku.",
+      "Emniyet alımında kılavuzun yönlendirdiği Polis Akademisi başvuru ekranını; Jandarma alımında Jandarma Personel Temin Sistemi'ni kullan.",
+      "Başvuru formunu doğru bilgilerle doldur ve istenen fotoğraf/belgeleri kılavuzdaki biçimde yükle veya teslim et. Eksik ya da yanlış beyan başvuruyu geçersiz kılabilir.",
+      "Ön sağlık kontrolü ve sınav aşamalarına yalnızca sana bildirilen tarih, yer ve talimatla katıl.",
+      "Başarılı listede yer alırsan sağlık kurulu raporu, güvenlik soruşturması/arşiv araştırması ve atama için ayrıca istenen belgeleri tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön sağlık kontrolü",
+        "detail": "Sınavlardan önce yapılır. Yönetmelikte fiziki yeterlilik sınavına girmeye engel bulunmadığını belirten tek hekim raporu ve Sağlık Şartları Yönetmeliği Ek-2 formu öngörülür. Boy-kilo/BKİ ve ilgili sağlık ölçütleri incelenir."
+      },
+      {
+        "name": "Yazılı sınav",
+        "detail": "Yönetmelikte genel kültür ve genel yetenek alanlarında 100 çoktan seçmeli soru düzenlenmiştir. Genel taban başarı 50/100 olarak yazılıdır; Bakanlık ihtiyaç halinde tabanı değiştirebilir. Kontenjanın belirli katı kadar aday sonraki aşamaya çağrılabilir."
+      },
+      {
+        "name": "Fiziki yeterlilik",
+        "detail": "Uygulamalı sınavdır; 100 üzerinden en az 60 puan gerekir. Parkur, süre ve uygulama ayrıntıları ilgili dönemin sınav talimatı/kılavuzundan öğrenilmelidir."
+      },
+      {
+        "name": "Mülakat",
+        "detail": "Bilgi düzeyi, isteneni kavrama, özgüven, ifade ve beden dili beş ayrı ölçütle değerlendirilir. Yönetmelikte başarı için en az 70/100 öngörülür."
+      },
+      {
+        "name": "Başarı puanı ve atama",
+        "detail": "Yönetmelikte yazılı sınav %25, fiziki yeterlilik %25, mülakat %50 ağırlığındadır. Başarı listesi, sağlık kurulu, güvenlik soruşturması/arşiv araştırması ve atama aşamaları takip edilir."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Mahalle, cadde ve sokak devriyesi",
+        "Konut, iş yeri, araç ve görevlendirilen kamu bina/tesislerinin güvenliğine yönelik önleyici tedbirler",
+        "Şüpheli durumların genel kolluğa bildirilmesi",
+        "Kaza, hastalık, yangın, afet ve yardıma muhtaç kişilere destek",
+        "Genel kolluk gelene kadar olay yerinde gerekli koruyucu tedbirler"
+      ],
+      "schedule": "9 Nisan 2026 değişiklikli yönetmeliğe göre haftalık çalışma süresi 40 saattir. Personel yetersizliği/görev yoğunluğu gibi şartlarda valinin onayıyla 56 saate kadar artırılabilir; fazla çalışılan süre istirahate eklenir. Günlük çalışma esas olarak gün batımından gün doğumuna kadar planlanır; mevzuattaki olağanüstü durum istisnaları vardır.",
+      "easy": "Görev alanının zamanla tanınması, mahalle sakinleriyle sağlıklı iletişim kurulması ve ekip/amir desteği işin bazı yönlerini kolaylaştırabilir.",
+      "hard": "Gece ağırlıklı çalışma düzeni, uzun süre ayakta/yürüyerek devriye, hava koşulları, dikkat ve stres yönetimi, ani olaylara hazırlık, silahlı görev sorumluluğu ve vardiya/istirahat düzenine uyum zorlayıcı olabilir.",
+      "responsibilities": [
+        "Görev bölgesi ve saat sınırlarına uymak; devriye ve günlük emirleri yerine getirmek.",
+        "Gördüğü olayları doğru, zamanında ve eksiksiz biçimde amirlerine bildirmek.",
+        "Yetkilerini kanun ve yönetmelik sınırları içinde kullanmak; keyfî durdurma veya kontrol yapmamak.",
+        "Vatandaşa saygılı davranmak, yardım talebini ilgili birime ulaştırmak ve olay yerindeki güvenliği korumak.",
+        "Kıyafet, teçhizat, kayıt ve teslim işlemlerini usulüne uygun yürütmek.",
+        "Gizlilik, tarafsızlık, insan hakları ve meslek disiplinine uygun davranmak."
+      ]
+    },
+    "limits": [
+      "Bekçi, sınırsız arama yetkisine sahip değildir. Durdurma ve kimlik sorma yetkisi kanundaki amaç, makul sebep, görev bölgesi ve çalışma saati sınırlarına bağlıdır.",
+      "Durdurma sırasında mevzuatın izin verdiği sınırlı dıştan kontrol ile genel üst/araç araması birbirine karıştırılmamalıdır; yönetmelik genel üst ve araç aramasına izin vermez.",
+      "Genel kolluğa ait her görev bekçinin tek başına ve sınırsız biçimde yürütebileceği bir görev değildir; kanun ve yönetmelik bekçiyi genel kolluğa yardımcı konumda düzenler."
+    ],
+    "preparation": [
+      "İlan beklerken ikamet kayıtlarının son bir yıllık şartla uyumunu kontrol et.",
+      "Mezuniyet, askerlik ve adli sicil bilgilerini önceden kontrol et; başvuru ekranına yanlış beyanda bulunma.",
+      "Sağlık ve fiziki yeterlilik için sağlık profesyoneli/uzman gözetiminde, mevcut kondisyonuna uygun ve kademeli hazırlık yap; internetteki eski parkur veya sağlık tablolarını kesin ölçüt kabul etme.",
+      "Genel kültür-genel yetenek çalışmasını düzenli sürdür; sınav kapsamını yeni kılavuzdan teyit et.",
+      "Mülakat için kısa, açık ve gerekçeli konuşma; güncel olayları hukuki ve tarafsız çerçevede değerlendirme pratiği yap.",
+      "Mesleğin gece çalışması, aile/ulaşım düzeni ve ilk atama ili üzerindeki etkisini önceden düşün."
+    ],
+    "officialSources": [
+      {
+        "name": "Çarşı ve Mahalle Bekçiliğine Giriş ve Eğitim-Öğretim Yönetmeliği (güncel konsolide metin)",
+        "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=40113&MevzuatTertip=5&MevzuatTur=7",
+        "why": "Aday şartları, başvuru bilgileri, sınav aşamaları, puanlama ve atama."
+      },
+      {
+        "name": "Çarşı ve Mahalle Bekçilerinin Çalışma Usul ve Esasları ile Kıyafetlerine Dair Yönetmelik",
+        "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=40130&MevzuatTertip=5&MevzuatTur=7",
+        "why": "Görev, çalışma saatleri, devriye, yetki sınırları ve sorumluluklar."
+      },
+      {
+        "name": "7245 sayılı Çarşı ve Mahalle Bekçileri Kanunu",
+        "url": "https://mevzuat.adalet.gov.tr/mevzuat/104178",
+        "why": "Mesleğin kanuni çerçevesi ve istihdam statüsü."
+      },
+      {
+        "name": "Polis Akademisi Başkanlığı",
+        "url": "https://pa.edu.tr/",
+        "why": "Emniyet teşkilatı alımı ve duyuruları."
+      },
+      {
+        "name": "Jandarma Personel Temin",
+        "url": "https://vatandas.jandarma.gov.tr/",
+        "why": "Jandarma teşkilatı bünyesindeki temin duyuruları; aktif başvuru bağlantısı kılavuzdan teyit edilmeli."
+      },
+      {
+        "name": "e-Devlet Kapısı",
+        "url": "https://www.turkiye.gov.tr/",
+        "why": "Mezuniyet, askerlik, adli sicil ve yerleşim yeri kayıtlarına erişim."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bekçilik için KPSS şart mı?",
+        "a": "İncelenen giriş yönetmeliğinde genel KPSS puanı şartı sayılmıyor. Ancak yeni alım kılavuzunda farklı/ek bir hüküm bulunursa güncel kılavuz esas alınır."
+      },
+      {
+        "q": "Üniversite mezunu olmak zorunlu mu?",
+        "a": "Hayır. Güncel konsolide yönetmelikte asgari öğrenim şartı lise veya dengi okul mezuniyetidir."
+      },
+      {
+        "q": "Kadın adaylar başvurabilir mi?",
+        "a": "Yönetmelik metninde erkek adaylar için askerlik şartı ayrıca düzenlenmiştir; cinsiyete ilişkin alım kapsamı ve kontenjanı her dönem yayımlanan kılavuzdan teyit edilmelidir. Kılavuzda açıkça belirtilmeyen bir kabul varsayılmamalıdır."
+      },
+      {
+        "q": "Başvuru hangi siteden yapılır?",
+        "a": "Emniyet ve Jandarma alımlarının başvuru kanalları ayrıdır. İlgili teşkilatın güncel kılavuzundaki bağlantıyı kullan; arama motoru reklamı veya aracı sitelerden başvuru yapma."
+      },
+      {
+        "q": "Bekçi polis midir?",
+        "a": "Bekçiler ayrı bir unvan/statüdür; kanun ve yönetmelikte genel kolluğa yardımcı silahlı kolluk olarak tanımlanır. Polis memuruyla aynı görev ve yetki kapsamına sahip olduğu varsayılmamalıdır."
+      }
+    ]
+  }
+}
