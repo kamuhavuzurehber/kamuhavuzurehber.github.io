@@ -22037,5 +22037,3244 @@
         "a": "Kurum, görev yeri ve operasyon ihtiyacına göre vardiya, nöbet veya saha görevi olabilir."
       }
     ]
+  },
+  "kh-144": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Arkeolog; Kazı, yüzey araştırması, buluntu kayıt/tasnifi, kültür varlığı belgeleme ve bilimsel raporlama. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Kültür ve Turizm Bakanlığı, GSB veya ilgili kamu kurumunun KPSS/uygulama sınavlı personel ilanı",
+    "education": "Arkeoloji, klasik arkeoloji veya ilanın kabul ettiği ilgili lisans programı.",
+    "kpss": "Kamu sözleşmeli personel ilanlarında KPSS puanı ve/veya mesleki uygulama sınavı kullanılabilir. 2026 kültür alımlarında arkeolog, müze araştırmacısı ve restoratör pozisyonları için ayrı bölüm ve deneyim koşulları; antrenör alımında KPSS P3 ve sözlü/uygulamalı sınav örneği vardır.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği ilgili sanat, kültür, arkeoloji, restorasyon veya spor programından mezun olmak.",
+      "KPSS puan türü ve taban puanını veya ilgili özel yetenek/uygulama sınavı şartını sağlamak.",
+      "Varsa portfolyo, deneyim, repertuvar, antrenörlük belgesi veya mesleki yeterlik şartını taşımak.",
+      "Genel kamu personeli ve güvenlik koşullarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "Arkeolog ve müze araştırmacısı ilanlarında bölüm listesi, kazı deneyimi veya bilimsel çalışma koşulları görev yerine göre değişebilir.",
+      "Restoratör/konservatör kadrolarında belirli restorasyon programı ve uygulama deneyimi aranabilir; 2026 KTB ilanında bazı pozisyonlar için en az bir yıllık deneyim veya iki kazı sezonu belgesi istenmiştir.",
+      "Antrenörlükte ilgili spor dalı belgesi, kademe ve federasyon tanıması önemlidir; spor bilimleri diploması tek başına her spor dalında tüm kademeleri otomatik vermez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın istediği alan."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın kabul ettiği puan türü."
+      },
+      {
+        "name": "Portfolyo, deneyim veya mesleki uygulama belgesi",
+        "where": "Önceki işveren, proje/kazı başkanlığı, federasyon veya yetkili kurum",
+        "note": "Yalnızca ilan istiyorsa."
+      },
+      {
+        "name": "Antrenörlük belgesi (antrenör kadrosu için)",
+        "where": "Gençlik ve Spor Bakanlığı / ilgili federasyon",
+        "note": "Spor dalı ve kademe şartı."
+      }
+    ],
+    "applicationSteps": [
+      "Kültür Bakanlığı, GSB ve ilgili kurumların resmî personel duyurularını takip et.",
+      "İlanın bölüm, KPSS, portfolyo, deneyim ve spor dalı/mesleki yeterlik koşullarını kontrol et.",
+      "Kariyer Kapısı üzerinden başvur; tek il/pozisyon seçme kuralı varsa dikkat et.",
+      "Uygulamalı sınav, portfolyo değerlendirmesi veya sözlü sınav çağrılarını takip et.",
+      "Atama öncesi deneyim, sağlık ve güvenlik belgelerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS/ön değerlendirme",
+        "detail": "İlgili alan ve öğrenim düzeyinin puanı incelenir."
+      },
+      {
+        "name": "Mesleki uygulama veya yetenek sınavı",
+        "detail": "Restorasyon, sanat, sahne veya spor dalına göre pratik beceri değerlendirilir."
+      },
+      {
+        "name": "Sözlü sınav ve atama",
+        "detail": "İlanın öngördüğü sınav ve belge kontrolü tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Müzeler",
+        "kazı başkanlıkları",
+        "Kültür Varlıkları ve Müzeler Genel Müdürlüğü."
+      ],
+      "schedule": "Kurumun sezon, etkinlik, temsil, kazı veya spor takvimine göre mesai dışı ve hafta sonu görevleri olabilir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Mevsimlik kazı, saha/iklim koşulları, hassas buluntu ve uzun raporlama.",
+      "responsibilities": [
+        "Kazı, yüzey araştırması, buluntu kayıt/tasnifi, kültür varlığı belgeleme ve bilimsel raporlama.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 arkeolog/müze araştırmacısı/restoratör ilanı",
+        "url": "https://www.ktb.gov.tr/TR-274005/sozlesmeli-personel-alim-ilani.html",
+        "why": "2026 arkeolog, müze araştırmacısı ve restoratör alım örneği."
+      },
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 Restoratör alımı",
+        "url": "https://pgm.ktb.gov.tr/TR-480871/6-sozlesmeli-restorator-alimi-hakkinda-duyuru-08122026.html",
+        "why": "Restoratör için program, deneyim ve mesleki uygulama sınavı koşulları."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı 2026 antrenör alımı",
+        "url": "https://gsb.gov.tr/tr/duyuru/300521-2026-yili-sozlesmeli-antrenor-alimi-duyurusu",
+        "why": "KPSS P3 ve sözlü/uygulamalı sınavla antrenör temini."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı Antrenör Eğitim Yönetmeliği",
+        "url": "https://sporegitim.gsb.gov.tr/Sayfalar/2873/2859/antrenor-egitim-yonetmeligi.aspx",
+        "why": "Antrenörlük belgesi ve kademeleri."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-145": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Sanat tarihçisi; Mimari ve taşınır sanat eserlerinin dönem, üslup, köken ve kültürel bağlamının incelenmesi. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Kültür ve Turizm Bakanlığı, GSB veya ilgili kamu kurumunun KPSS/uygulama sınavlı personel ilanı",
+    "education": "Sanat Tarihi lisans programı veya ilanın kabul ettiği ilgili sanat/tarih programı.",
+    "kpss": "Kamu sözleşmeli personel ilanlarında KPSS puanı ve/veya mesleki uygulama sınavı kullanılabilir. 2026 kültür alımlarında arkeolog, müze araştırmacısı ve restoratör pozisyonları için ayrı bölüm ve deneyim koşulları; antrenör alımında KPSS P3 ve sözlü/uygulamalı sınav örneği vardır.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği ilgili sanat, kültür, arkeoloji, restorasyon veya spor programından mezun olmak.",
+      "KPSS puan türü ve taban puanını veya ilgili özel yetenek/uygulama sınavı şartını sağlamak.",
+      "Varsa portfolyo, deneyim, repertuvar, antrenörlük belgesi veya mesleki yeterlik şartını taşımak.",
+      "Genel kamu personeli ve güvenlik koşullarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "Arkeolog ve müze araştırmacısı ilanlarında bölüm listesi, kazı deneyimi veya bilimsel çalışma koşulları görev yerine göre değişebilir.",
+      "Restoratör/konservatör kadrolarında belirli restorasyon programı ve uygulama deneyimi aranabilir; 2026 KTB ilanında bazı pozisyonlar için en az bir yıllık deneyim veya iki kazı sezonu belgesi istenmiştir.",
+      "Antrenörlükte ilgili spor dalı belgesi, kademe ve federasyon tanıması önemlidir; spor bilimleri diploması tek başına her spor dalında tüm kademeleri otomatik vermez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın istediği alan."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın kabul ettiği puan türü."
+      },
+      {
+        "name": "Portfolyo, deneyim veya mesleki uygulama belgesi",
+        "where": "Önceki işveren, proje/kazı başkanlığı, federasyon veya yetkili kurum",
+        "note": "Yalnızca ilan istiyorsa."
+      },
+      {
+        "name": "Antrenörlük belgesi (antrenör kadrosu için)",
+        "where": "Gençlik ve Spor Bakanlığı / ilgili federasyon",
+        "note": "Spor dalı ve kademe şartı."
+      }
+    ],
+    "applicationSteps": [
+      "Kültür Bakanlığı, GSB ve ilgili kurumların resmî personel duyurularını takip et.",
+      "İlanın bölüm, KPSS, portfolyo, deneyim ve spor dalı/mesleki yeterlik koşullarını kontrol et.",
+      "Kariyer Kapısı üzerinden başvur; tek il/pozisyon seçme kuralı varsa dikkat et.",
+      "Uygulamalı sınav, portfolyo değerlendirmesi veya sözlü sınav çağrılarını takip et.",
+      "Atama öncesi deneyim, sağlık ve güvenlik belgelerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS/ön değerlendirme",
+        "detail": "İlgili alan ve öğrenim düzeyinin puanı incelenir."
+      },
+      {
+        "name": "Mesleki uygulama veya yetenek sınavı",
+        "detail": "Restorasyon, sanat, sahne veya spor dalına göre pratik beceri değerlendirilir."
+      },
+      {
+        "name": "Sözlü sınav ve atama",
+        "detail": "İlanın öngördüğü sınav ve belge kontrolü tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Müzeler",
+        "kültür varlıkları koruma birimleri",
+        "üniversiteler ve envanter çalışmaları."
+      ],
+      "schedule": "Kurumun sezon, etkinlik, temsil, kazı veya spor takvimine göre mesai dışı ve hafta sonu görevleri olabilir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Uzmanlık alanı derinliği, eser belgeleme ve koruma kararlarında bilimsel titizlik.",
+      "responsibilities": [
+        "Mimari ve taşınır sanat eserlerinin dönem, üslup, köken ve kültürel bağlamının incelenmesi.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 arkeolog/müze araştırmacısı/restoratör ilanı",
+        "url": "https://www.ktb.gov.tr/TR-274005/sozlesmeli-personel-alim-ilani.html",
+        "why": "2026 arkeolog, müze araştırmacısı ve restoratör alım örneği."
+      },
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 Restoratör alımı",
+        "url": "https://pgm.ktb.gov.tr/TR-480871/6-sozlesmeli-restorator-alimi-hakkinda-duyuru-08122026.html",
+        "why": "Restoratör için program, deneyim ve mesleki uygulama sınavı koşulları."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı 2026 antrenör alımı",
+        "url": "https://gsb.gov.tr/tr/duyuru/300521-2026-yili-sozlesmeli-antrenor-alimi-duyurusu",
+        "why": "KPSS P3 ve sözlü/uygulamalı sınavla antrenör temini."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı Antrenör Eğitim Yönetmeliği",
+        "url": "https://sporegitim.gsb.gov.tr/Sayfalar/2873/2859/antrenor-egitim-yonetmeligi.aspx",
+        "why": "Antrenörlük belgesi ve kademeleri."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-146": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Müze araştırmacısı; Koleksiyon araştırması, envanter, sergi hazırlığı, eser kayıtları ve kazı buluntusu değerlendirme. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Kültür ve Turizm Bakanlığı, GSB veya ilgili kamu kurumunun KPSS/uygulama sınavlı personel ilanı",
+    "education": "İlanın kabul ettiği arkeoloji, sanat tarihi, tarih, etnoloji, antropoloji veya ilgili lisans programı.",
+    "kpss": "Kamu sözleşmeli personel ilanlarında KPSS puanı ve/veya mesleki uygulama sınavı kullanılabilir. 2026 kültür alımlarında arkeolog, müze araştırmacısı ve restoratör pozisyonları için ayrı bölüm ve deneyim koşulları; antrenör alımında KPSS P3 ve sözlü/uygulamalı sınav örneği vardır.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği ilgili sanat, kültür, arkeoloji, restorasyon veya spor programından mezun olmak.",
+      "KPSS puan türü ve taban puanını veya ilgili özel yetenek/uygulama sınavı şartını sağlamak.",
+      "Varsa portfolyo, deneyim, repertuvar, antrenörlük belgesi veya mesleki yeterlik şartını taşımak.",
+      "Genel kamu personeli ve güvenlik koşullarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "Arkeolog ve müze araştırmacısı ilanlarında bölüm listesi, kazı deneyimi veya bilimsel çalışma koşulları görev yerine göre değişebilir.",
+      "Restoratör/konservatör kadrolarında belirli restorasyon programı ve uygulama deneyimi aranabilir; 2026 KTB ilanında bazı pozisyonlar için en az bir yıllık deneyim veya iki kazı sezonu belgesi istenmiştir.",
+      "Antrenörlükte ilgili spor dalı belgesi, kademe ve federasyon tanıması önemlidir; spor bilimleri diploması tek başına her spor dalında tüm kademeleri otomatik vermez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın istediği alan."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın kabul ettiği puan türü."
+      },
+      {
+        "name": "Portfolyo, deneyim veya mesleki uygulama belgesi",
+        "where": "Önceki işveren, proje/kazı başkanlığı, federasyon veya yetkili kurum",
+        "note": "Yalnızca ilan istiyorsa."
+      },
+      {
+        "name": "Antrenörlük belgesi (antrenör kadrosu için)",
+        "where": "Gençlik ve Spor Bakanlığı / ilgili federasyon",
+        "note": "Spor dalı ve kademe şartı."
+      }
+    ],
+    "applicationSteps": [
+      "Kültür Bakanlığı, GSB ve ilgili kurumların resmî personel duyurularını takip et.",
+      "İlanın bölüm, KPSS, portfolyo, deneyim ve spor dalı/mesleki yeterlik koşullarını kontrol et.",
+      "Kariyer Kapısı üzerinden başvur; tek il/pozisyon seçme kuralı varsa dikkat et.",
+      "Uygulamalı sınav, portfolyo değerlendirmesi veya sözlü sınav çağrılarını takip et.",
+      "Atama öncesi deneyim, sağlık ve güvenlik belgelerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS/ön değerlendirme",
+        "detail": "İlgili alan ve öğrenim düzeyinin puanı incelenir."
+      },
+      {
+        "name": "Mesleki uygulama veya yetenek sınavı",
+        "detail": "Restorasyon, sanat, sahne veya spor dalına göre pratik beceri değerlendirilir."
+      },
+      {
+        "name": "Sözlü sınav ve atama",
+        "detail": "İlanın öngördüğü sınav ve belge kontrolü tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Devlet müzeleri",
+        "arkeolojik kazı projeleri ve kültür varlığı araştırma birimleri."
+      ],
+      "schedule": "Kurumun sezon, etkinlik, temsil, kazı veya spor takvimine göre mesai dışı ve hafta sonu görevleri olabilir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Koleksiyon güvenliği, bilimsel kayıt ve sezonluk saha çalışması.",
+      "responsibilities": [
+        "Koleksiyon araştırması, envanter, sergi hazırlığı, eser kayıtları ve kazı buluntusu değerlendirme.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 arkeolog/müze araştırmacısı/restoratör ilanı",
+        "url": "https://www.ktb.gov.tr/TR-274005/sozlesmeli-personel-alim-ilani.html",
+        "why": "2026 arkeolog, müze araştırmacısı ve restoratör alım örneği."
+      },
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 Restoratör alımı",
+        "url": "https://pgm.ktb.gov.tr/TR-480871/6-sozlesmeli-restorator-alimi-hakkinda-duyuru-08122026.html",
+        "why": "Restoratör için program, deneyim ve mesleki uygulama sınavı koşulları."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı 2026 antrenör alımı",
+        "url": "https://gsb.gov.tr/tr/duyuru/300521-2026-yili-sozlesmeli-antrenor-alimi-duyurusu",
+        "why": "KPSS P3 ve sözlü/uygulamalı sınavla antrenör temini."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı Antrenör Eğitim Yönetmeliği",
+        "url": "https://sporegitim.gsb.gov.tr/Sayfalar/2873/2859/antrenor-egitim-yonetmeligi.aspx",
+        "why": "Antrenörlük belgesi ve kademeleri."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-147": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Restoratör; Taşınır/taşınmaz kültür varlığında belgeleme, malzeme analizi, koruma-onarım ve restorasyon projesi desteği. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Kültür ve Turizm Bakanlığı, GSB veya ilgili kamu kurumunun KPSS/uygulama sınavlı personel ilanı",
+    "education": "Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Mimari Restorasyon veya ilanın kabul ettiği ilgili program.",
+    "kpss": "Kamu sözleşmeli personel ilanlarında KPSS puanı ve/veya mesleki uygulama sınavı kullanılabilir. 2026 kültür alımlarında arkeolog, müze araştırmacısı ve restoratör pozisyonları için ayrı bölüm ve deneyim koşulları; antrenör alımında KPSS P3 ve sözlü/uygulamalı sınav örneği vardır.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği ilgili sanat, kültür, arkeoloji, restorasyon veya spor programından mezun olmak.",
+      "KPSS puan türü ve taban puanını veya ilgili özel yetenek/uygulama sınavı şartını sağlamak.",
+      "Varsa portfolyo, deneyim, repertuvar, antrenörlük belgesi veya mesleki yeterlik şartını taşımak.",
+      "Genel kamu personeli ve güvenlik koşullarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "Arkeolog ve müze araştırmacısı ilanlarında bölüm listesi, kazı deneyimi veya bilimsel çalışma koşulları görev yerine göre değişebilir.",
+      "Restoratör/konservatör kadrolarında belirli restorasyon programı ve uygulama deneyimi aranabilir; 2026 KTB ilanında bazı pozisyonlar için en az bir yıllık deneyim veya iki kazı sezonu belgesi istenmiştir.",
+      "Antrenörlükte ilgili spor dalı belgesi, kademe ve federasyon tanıması önemlidir; spor bilimleri diploması tek başına her spor dalında tüm kademeleri otomatik vermez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın istediği alan."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın kabul ettiği puan türü."
+      },
+      {
+        "name": "Portfolyo, deneyim veya mesleki uygulama belgesi",
+        "where": "Önceki işveren, proje/kazı başkanlığı, federasyon veya yetkili kurum",
+        "note": "Yalnızca ilan istiyorsa."
+      },
+      {
+        "name": "Antrenörlük belgesi (antrenör kadrosu için)",
+        "where": "Gençlik ve Spor Bakanlığı / ilgili federasyon",
+        "note": "Spor dalı ve kademe şartı."
+      }
+    ],
+    "applicationSteps": [
+      "Kültür Bakanlığı, GSB ve ilgili kurumların resmî personel duyurularını takip et.",
+      "İlanın bölüm, KPSS, portfolyo, deneyim ve spor dalı/mesleki yeterlik koşullarını kontrol et.",
+      "Kariyer Kapısı üzerinden başvur; tek il/pozisyon seçme kuralı varsa dikkat et.",
+      "Uygulamalı sınav, portfolyo değerlendirmesi veya sözlü sınav çağrılarını takip et.",
+      "Atama öncesi deneyim, sağlık ve güvenlik belgelerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS/ön değerlendirme",
+        "detail": "İlgili alan ve öğrenim düzeyinin puanı incelenir."
+      },
+      {
+        "name": "Mesleki uygulama veya yetenek sınavı",
+        "detail": "Restorasyon, sanat, sahne veya spor dalına göre pratik beceri değerlendirilir."
+      },
+      {
+        "name": "Sözlü sınav ve atama",
+        "detail": "İlanın öngördüğü sınav ve belge kontrolü tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Müzeler",
+        "restorasyon laboratuvarları",
+        "kazı alanları ve tarihi yapı projeleri."
+      ],
+      "schedule": "Kurumun sezon, etkinlik, temsil, kazı veya spor takvimine göre mesai dışı ve hafta sonu görevleri olabilir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Eserin özgün dokusuna zarar vermeme, el becerisi, malzeme güvenliği ve titiz kayıt.",
+      "responsibilities": [
+        "Taşınır/taşınmaz kültür varlığında belgeleme, malzeme analizi, koruma-onarım ve restorasyon projesi desteği.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 arkeolog/müze araştırmacısı/restoratör ilanı",
+        "url": "https://www.ktb.gov.tr/TR-274005/sozlesmeli-personel-alim-ilani.html",
+        "why": "2026 arkeolog, müze araştırmacısı ve restoratör alım örneği."
+      },
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 Restoratör alımı",
+        "url": "https://pgm.ktb.gov.tr/TR-480871/6-sozlesmeli-restorator-alimi-hakkinda-duyuru-08122026.html",
+        "why": "Restoratör için program, deneyim ve mesleki uygulama sınavı koşulları."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı 2026 antrenör alımı",
+        "url": "https://gsb.gov.tr/tr/duyuru/300521-2026-yili-sozlesmeli-antrenor-alimi-duyurusu",
+        "why": "KPSS P3 ve sözlü/uygulamalı sınavla antrenör temini."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı Antrenör Eğitim Yönetmeliği",
+        "url": "https://sporegitim.gsb.gov.tr/Sayfalar/2873/2859/antrenor-egitim-yonetmeligi.aspx",
+        "why": "Antrenörlük belgesi ve kademeleri."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-148": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Konservatör; Eserlerin bozulmasını önleme, çevresel koşulları izleme, koruyucu bakım ve konservasyon uygulamaları. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Kültür ve Turizm Bakanlığı, GSB veya ilgili kamu kurumunun KPSS/uygulama sınavlı personel ilanı",
+    "education": "Konservasyon ve restorasyon, kültür varlıklarını koruma, sanat eseri konservasyonu veya ilanın kabul ettiği ilgili program.",
+    "kpss": "Kamu sözleşmeli personel ilanlarında KPSS puanı ve/veya mesleki uygulama sınavı kullanılabilir. 2026 kültür alımlarında arkeolog, müze araştırmacısı ve restoratör pozisyonları için ayrı bölüm ve deneyim koşulları; antrenör alımında KPSS P3 ve sözlü/uygulamalı sınav örneği vardır.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği ilgili sanat, kültür, arkeoloji, restorasyon veya spor programından mezun olmak.",
+      "KPSS puan türü ve taban puanını veya ilgili özel yetenek/uygulama sınavı şartını sağlamak.",
+      "Varsa portfolyo, deneyim, repertuvar, antrenörlük belgesi veya mesleki yeterlik şartını taşımak.",
+      "Genel kamu personeli ve güvenlik koşullarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "Arkeolog ve müze araştırmacısı ilanlarında bölüm listesi, kazı deneyimi veya bilimsel çalışma koşulları görev yerine göre değişebilir.",
+      "Restoratör/konservatör kadrolarında belirli restorasyon programı ve uygulama deneyimi aranabilir; 2026 KTB ilanında bazı pozisyonlar için en az bir yıllık deneyim veya iki kazı sezonu belgesi istenmiştir.",
+      "Antrenörlükte ilgili spor dalı belgesi, kademe ve federasyon tanıması önemlidir; spor bilimleri diploması tek başına her spor dalında tüm kademeleri otomatik vermez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın istediği alan."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın kabul ettiği puan türü."
+      },
+      {
+        "name": "Portfolyo, deneyim veya mesleki uygulama belgesi",
+        "where": "Önceki işveren, proje/kazı başkanlığı, federasyon veya yetkili kurum",
+        "note": "Yalnızca ilan istiyorsa."
+      },
+      {
+        "name": "Antrenörlük belgesi (antrenör kadrosu için)",
+        "where": "Gençlik ve Spor Bakanlığı / ilgili federasyon",
+        "note": "Spor dalı ve kademe şartı."
+      }
+    ],
+    "applicationSteps": [
+      "Kültür Bakanlığı, GSB ve ilgili kurumların resmî personel duyurularını takip et.",
+      "İlanın bölüm, KPSS, portfolyo, deneyim ve spor dalı/mesleki yeterlik koşullarını kontrol et.",
+      "Kariyer Kapısı üzerinden başvur; tek il/pozisyon seçme kuralı varsa dikkat et.",
+      "Uygulamalı sınav, portfolyo değerlendirmesi veya sözlü sınav çağrılarını takip et.",
+      "Atama öncesi deneyim, sağlık ve güvenlik belgelerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS/ön değerlendirme",
+        "detail": "İlgili alan ve öğrenim düzeyinin puanı incelenir."
+      },
+      {
+        "name": "Mesleki uygulama veya yetenek sınavı",
+        "detail": "Restorasyon, sanat, sahne veya spor dalına göre pratik beceri değerlendirilir."
+      },
+      {
+        "name": "Sözlü sınav ve atama",
+        "detail": "İlanın öngördüğü sınav ve belge kontrolü tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Müzeler",
+        "arşivler",
+        "kütüphaneler",
+        "laboratuvarlar ve koleksiyon depoları."
+      ],
+      "schedule": "Kurumun sezon, etkinlik, temsil, kazı veya spor takvimine göre mesai dışı ve hafta sonu görevleri olabilir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Hassas malzeme, kontrollü ortam ve geri dönüşü zor müdahale riski.",
+      "responsibilities": [
+        "Eserlerin bozulmasını önleme, çevresel koşulları izleme, koruyucu bakım ve konservasyon uygulamaları.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 arkeolog/müze araştırmacısı/restoratör ilanı",
+        "url": "https://www.ktb.gov.tr/TR-274005/sozlesmeli-personel-alim-ilani.html",
+        "why": "2026 arkeolog, müze araştırmacısı ve restoratör alım örneği."
+      },
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 Restoratör alımı",
+        "url": "https://pgm.ktb.gov.tr/TR-480871/6-sozlesmeli-restorator-alimi-hakkinda-duyuru-08122026.html",
+        "why": "Restoratör için program, deneyim ve mesleki uygulama sınavı koşulları."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı 2026 antrenör alımı",
+        "url": "https://gsb.gov.tr/tr/duyuru/300521-2026-yili-sozlesmeli-antrenor-alimi-duyurusu",
+        "why": "KPSS P3 ve sözlü/uygulamalı sınavla antrenör temini."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı Antrenör Eğitim Yönetmeliği",
+        "url": "https://sporegitim.gsb.gov.tr/Sayfalar/2873/2859/antrenor-egitim-yonetmeligi.aspx",
+        "why": "Antrenörlük belgesi ve kademeleri."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-149": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Grafiker; Kamu yayınları, dijital içerik, afiş, rapor, sergi ve kurumsal iletişim görsellerinin tasarlanması. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Kültür ve Turizm Bakanlığı, GSB veya ilgili kamu kurumunun KPSS/uygulama sınavlı personel ilanı",
+    "education": "Grafik Tasarımı veya Görsel İletişim Tasarımı ve ilanın kabul ettiği ilgili program; portfolyo istenebilir.",
+    "kpss": "Kamu sözleşmeli personel ilanlarında KPSS puanı ve/veya mesleki uygulama sınavı kullanılabilir. 2026 kültür alımlarında arkeolog, müze araştırmacısı ve restoratör pozisyonları için ayrı bölüm ve deneyim koşulları; antrenör alımında KPSS P3 ve sözlü/uygulamalı sınav örneği vardır.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği ilgili sanat, kültür, arkeoloji, restorasyon veya spor programından mezun olmak.",
+      "KPSS puan türü ve taban puanını veya ilgili özel yetenek/uygulama sınavı şartını sağlamak.",
+      "Varsa portfolyo, deneyim, repertuvar, antrenörlük belgesi veya mesleki yeterlik şartını taşımak.",
+      "Genel kamu personeli ve güvenlik koşullarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "Arkeolog ve müze araştırmacısı ilanlarında bölüm listesi, kazı deneyimi veya bilimsel çalışma koşulları görev yerine göre değişebilir.",
+      "Restoratör/konservatör kadrolarında belirli restorasyon programı ve uygulama deneyimi aranabilir; 2026 KTB ilanında bazı pozisyonlar için en az bir yıllık deneyim veya iki kazı sezonu belgesi istenmiştir.",
+      "Antrenörlükte ilgili spor dalı belgesi, kademe ve federasyon tanıması önemlidir; spor bilimleri diploması tek başına her spor dalında tüm kademeleri otomatik vermez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın istediği alan."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın kabul ettiği puan türü."
+      },
+      {
+        "name": "Portfolyo, deneyim veya mesleki uygulama belgesi",
+        "where": "Önceki işveren, proje/kazı başkanlığı, federasyon veya yetkili kurum",
+        "note": "Yalnızca ilan istiyorsa."
+      },
+      {
+        "name": "Antrenörlük belgesi (antrenör kadrosu için)",
+        "where": "Gençlik ve Spor Bakanlığı / ilgili federasyon",
+        "note": "Spor dalı ve kademe şartı."
+      }
+    ],
+    "applicationSteps": [
+      "Kültür Bakanlığı, GSB ve ilgili kurumların resmî personel duyurularını takip et.",
+      "İlanın bölüm, KPSS, portfolyo, deneyim ve spor dalı/mesleki yeterlik koşullarını kontrol et.",
+      "Kariyer Kapısı üzerinden başvur; tek il/pozisyon seçme kuralı varsa dikkat et.",
+      "Uygulamalı sınav, portfolyo değerlendirmesi veya sözlü sınav çağrılarını takip et.",
+      "Atama öncesi deneyim, sağlık ve güvenlik belgelerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS/ön değerlendirme",
+        "detail": "İlgili alan ve öğrenim düzeyinin puanı incelenir."
+      },
+      {
+        "name": "Mesleki uygulama veya yetenek sınavı",
+        "detail": "Restorasyon, sanat, sahne veya spor dalına göre pratik beceri değerlendirilir."
+      },
+      {
+        "name": "Sözlü sınav ve atama",
+        "detail": "İlanın öngördüğü sınav ve belge kontrolü tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu kurumlarının basın-yayın",
+        "tanıtım",
+        "kültür ve iletişim birimleri."
+      ],
+      "schedule": "Kurumun sezon, etkinlik, temsil, kazı veya spor takvimine göre mesai dışı ve hafta sonu görevleri olabilir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Kısa teslim süresi, kurumsal standart, telif ve erişilebilir tasarım.",
+      "responsibilities": [
+        "Kamu yayınları, dijital içerik, afiş, rapor, sergi ve kurumsal iletişim görsellerinin tasarlanması.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 arkeolog/müze araştırmacısı/restoratör ilanı",
+        "url": "https://www.ktb.gov.tr/TR-274005/sozlesmeli-personel-alim-ilani.html",
+        "why": "2026 arkeolog, müze araştırmacısı ve restoratör alım örneği."
+      },
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 Restoratör alımı",
+        "url": "https://pgm.ktb.gov.tr/TR-480871/6-sozlesmeli-restorator-alimi-hakkinda-duyuru-08122026.html",
+        "why": "Restoratör için program, deneyim ve mesleki uygulama sınavı koşulları."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı 2026 antrenör alımı",
+        "url": "https://gsb.gov.tr/tr/duyuru/300521-2026-yili-sozlesmeli-antrenor-alimi-duyurusu",
+        "why": "KPSS P3 ve sözlü/uygulamalı sınavla antrenör temini."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı Antrenör Eğitim Yönetmeliği",
+        "url": "https://sporegitim.gsb.gov.tr/Sayfalar/2873/2859/antrenor-egitim-yonetmeligi.aspx",
+        "why": "Antrenörlük belgesi ve kademeleri."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-150": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Antrenör; Sporcu yetiştirme, antrenman planı, performans takibi, teknik/taktik eğitim ve güvenli spor ortamı. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Kültür ve Turizm Bakanlığı, GSB veya ilgili kamu kurumunun KPSS/uygulama sınavlı personel ilanı",
+    "education": "Spor bilimleri/antrenörlük eğitimi veya ilgili spor dalında mevzuata uygun antrenörlük belgesi.",
+    "kpss": "Kamu sözleşmeli personel ilanlarında KPSS puanı ve/veya mesleki uygulama sınavı kullanılabilir. 2026 kültür alımlarında arkeolog, müze araştırmacısı ve restoratör pozisyonları için ayrı bölüm ve deneyim koşulları; antrenör alımında KPSS P3 ve sözlü/uygulamalı sınav örneği vardır.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği ilgili sanat, kültür, arkeoloji, restorasyon veya spor programından mezun olmak.",
+      "KPSS puan türü ve taban puanını veya ilgili özel yetenek/uygulama sınavı şartını sağlamak.",
+      "Varsa portfolyo, deneyim, repertuvar, antrenörlük belgesi veya mesleki yeterlik şartını taşımak.",
+      "Genel kamu personeli ve güvenlik koşullarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "Arkeolog ve müze araştırmacısı ilanlarında bölüm listesi, kazı deneyimi veya bilimsel çalışma koşulları görev yerine göre değişebilir.",
+      "Restoratör/konservatör kadrolarında belirli restorasyon programı ve uygulama deneyimi aranabilir; 2026 KTB ilanında bazı pozisyonlar için en az bir yıllık deneyim veya iki kazı sezonu belgesi istenmiştir.",
+      "Antrenörlükte ilgili spor dalı belgesi, kademe ve federasyon tanıması önemlidir; spor bilimleri diploması tek başına her spor dalında tüm kademeleri otomatik vermez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın istediği alan."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın kabul ettiği puan türü."
+      },
+      {
+        "name": "Portfolyo, deneyim veya mesleki uygulama belgesi",
+        "where": "Önceki işveren, proje/kazı başkanlığı, federasyon veya yetkili kurum",
+        "note": "Yalnızca ilan istiyorsa."
+      },
+      {
+        "name": "Antrenörlük belgesi (antrenör kadrosu için)",
+        "where": "Gençlik ve Spor Bakanlığı / ilgili federasyon",
+        "note": "Spor dalı ve kademe şartı."
+      }
+    ],
+    "applicationSteps": [
+      "Kültür Bakanlığı, GSB ve ilgili kurumların resmî personel duyurularını takip et.",
+      "İlanın bölüm, KPSS, portfolyo, deneyim ve spor dalı/mesleki yeterlik koşullarını kontrol et.",
+      "Kariyer Kapısı üzerinden başvur; tek il/pozisyon seçme kuralı varsa dikkat et.",
+      "Uygulamalı sınav, portfolyo değerlendirmesi veya sözlü sınav çağrılarını takip et.",
+      "Atama öncesi deneyim, sağlık ve güvenlik belgelerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS/ön değerlendirme",
+        "detail": "İlgili alan ve öğrenim düzeyinin puanı incelenir."
+      },
+      {
+        "name": "Mesleki uygulama veya yetenek sınavı",
+        "detail": "Restorasyon, sanat, sahne veya spor dalına göre pratik beceri değerlendirilir."
+      },
+      {
+        "name": "Sözlü sınav ve atama",
+        "detail": "İlanın öngördüğü sınav ve belge kontrolü tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Gençlik ve Spor il müdürlükleri",
+        "spor kulüpleri",
+        "tesisler ve milli takım altyapıları."
+      ],
+      "schedule": "Kurumun sezon, etkinlik, temsil, kazı veya spor takvimine göre mesai dışı ve hafta sonu görevleri olabilir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Performans baskısı, sakatlık önleme, sporcu motivasyonu ve düzensiz saatler.",
+      "responsibilities": [
+        "Sporcu yetiştirme, antrenman planı, performans takibi, teknik/taktik eğitim ve güvenli spor ortamı.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 arkeolog/müze araştırmacısı/restoratör ilanı",
+        "url": "https://www.ktb.gov.tr/TR-274005/sozlesmeli-personel-alim-ilani.html",
+        "why": "2026 arkeolog, müze araştırmacısı ve restoratör alım örneği."
+      },
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 Restoratör alımı",
+        "url": "https://pgm.ktb.gov.tr/TR-480871/6-sozlesmeli-restorator-alimi-hakkinda-duyuru-08122026.html",
+        "why": "Restoratör için program, deneyim ve mesleki uygulama sınavı koşulları."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı 2026 antrenör alımı",
+        "url": "https://gsb.gov.tr/tr/duyuru/300521-2026-yili-sozlesmeli-antrenor-alimi-duyurusu",
+        "why": "KPSS P3 ve sözlü/uygulamalı sınavla antrenör temini."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı Antrenör Eğitim Yönetmeliği",
+        "url": "https://sporegitim.gsb.gov.tr/Sayfalar/2873/2859/antrenor-egitim-yonetmeligi.aspx",
+        "why": "Antrenörlük belgesi ve kademeleri."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-151": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Spor uzmanı; Spor politikası, tesis ve organizasyon yönetimi, sporcu gelişimi, proje ve federasyon koordinasyonu. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Kültür ve Turizm Bakanlığı, GSB veya ilgili kamu kurumunun KPSS/uygulama sınavlı personel ilanı",
+    "education": "Spor bilimleri, beden eğitimi, spor yöneticiliği veya ilanın kabul ettiği lisans programı.",
+    "kpss": "Kamu sözleşmeli personel ilanlarında KPSS puanı ve/veya mesleki uygulama sınavı kullanılabilir. 2026 kültür alımlarında arkeolog, müze araştırmacısı ve restoratör pozisyonları için ayrı bölüm ve deneyim koşulları; antrenör alımında KPSS P3 ve sözlü/uygulamalı sınav örneği vardır.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği ilgili sanat, kültür, arkeoloji, restorasyon veya spor programından mezun olmak.",
+      "KPSS puan türü ve taban puanını veya ilgili özel yetenek/uygulama sınavı şartını sağlamak.",
+      "Varsa portfolyo, deneyim, repertuvar, antrenörlük belgesi veya mesleki yeterlik şartını taşımak.",
+      "Genel kamu personeli ve güvenlik koşullarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "Arkeolog ve müze araştırmacısı ilanlarında bölüm listesi, kazı deneyimi veya bilimsel çalışma koşulları görev yerine göre değişebilir.",
+      "Restoratör/konservatör kadrolarında belirli restorasyon programı ve uygulama deneyimi aranabilir; 2026 KTB ilanında bazı pozisyonlar için en az bir yıllık deneyim veya iki kazı sezonu belgesi istenmiştir.",
+      "Antrenörlükte ilgili spor dalı belgesi, kademe ve federasyon tanıması önemlidir; spor bilimleri diploması tek başına her spor dalında tüm kademeleri otomatik vermez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın istediği alan."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın kabul ettiği puan türü."
+      },
+      {
+        "name": "Portfolyo, deneyim veya mesleki uygulama belgesi",
+        "where": "Önceki işveren, proje/kazı başkanlığı, federasyon veya yetkili kurum",
+        "note": "Yalnızca ilan istiyorsa."
+      },
+      {
+        "name": "Antrenörlük belgesi (antrenör kadrosu için)",
+        "where": "Gençlik ve Spor Bakanlığı / ilgili federasyon",
+        "note": "Spor dalı ve kademe şartı."
+      }
+    ],
+    "applicationSteps": [
+      "Kültür Bakanlığı, GSB ve ilgili kurumların resmî personel duyurularını takip et.",
+      "İlanın bölüm, KPSS, portfolyo, deneyim ve spor dalı/mesleki yeterlik koşullarını kontrol et.",
+      "Kariyer Kapısı üzerinden başvur; tek il/pozisyon seçme kuralı varsa dikkat et.",
+      "Uygulamalı sınav, portfolyo değerlendirmesi veya sözlü sınav çağrılarını takip et.",
+      "Atama öncesi deneyim, sağlık ve güvenlik belgelerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS/ön değerlendirme",
+        "detail": "İlgili alan ve öğrenim düzeyinin puanı incelenir."
+      },
+      {
+        "name": "Mesleki uygulama veya yetenek sınavı",
+        "detail": "Restorasyon, sanat, sahne veya spor dalına göre pratik beceri değerlendirilir."
+      },
+      {
+        "name": "Sözlü sınav ve atama",
+        "detail": "İlanın öngördüğü sınav ve belge kontrolü tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Gençlik ve Spor Bakanlığı",
+        "il müdürlükleri",
+        "spor tesisleri ve federasyon koordinasyon birimleri."
+      ],
+      "schedule": "Kurumun sezon, etkinlik, temsil, kazı veya spor takvimine göre mesai dışı ve hafta sonu görevleri olabilir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Etkinlik takvimi, tesis işletimi, bütçe ve çok paydaşlı koordinasyon.",
+      "responsibilities": [
+        "Spor politikası, tesis ve organizasyon yönetimi, sporcu gelişimi, proje ve federasyon koordinasyonu.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 arkeolog/müze araştırmacısı/restoratör ilanı",
+        "url": "https://www.ktb.gov.tr/TR-274005/sozlesmeli-personel-alim-ilani.html",
+        "why": "2026 arkeolog, müze araştırmacısı ve restoratör alım örneği."
+      },
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 Restoratör alımı",
+        "url": "https://pgm.ktb.gov.tr/TR-480871/6-sozlesmeli-restorator-alimi-hakkinda-duyuru-08122026.html",
+        "why": "Restoratör için program, deneyim ve mesleki uygulama sınavı koşulları."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı 2026 antrenör alımı",
+        "url": "https://gsb.gov.tr/tr/duyuru/300521-2026-yili-sozlesmeli-antrenor-alimi-duyurusu",
+        "why": "KPSS P3 ve sözlü/uygulamalı sınavla antrenör temini."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı Antrenör Eğitim Yönetmeliği",
+        "url": "https://sporegitim.gsb.gov.tr/Sayfalar/2873/2859/antrenor-egitim-yonetmeligi.aspx",
+        "why": "Antrenörlük belgesi ve kademeleri."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-152": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Müzisyen / sanatçı; Konser, temsil, kayıt, prova, kültür-sanat etkinliği ve kamu sanat topluluğu üretimleri. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Kültür ve Turizm Bakanlığı, GSB veya ilgili kamu kurumunun KPSS/uygulama sınavlı personel ilanı",
+    "education": "Konservatuvar, müzik, sahne sanatları veya ilgili sanat alanı eğitimi; özel yetenek/uygulama sınavı olabilir.",
+    "kpss": "Kamu sözleşmeli personel ilanlarında KPSS puanı ve/veya mesleki uygulama sınavı kullanılabilir. 2026 kültür alımlarında arkeolog, müze araştırmacısı ve restoratör pozisyonları için ayrı bölüm ve deneyim koşulları; antrenör alımında KPSS P3 ve sözlü/uygulamalı sınav örneği vardır.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği ilgili sanat, kültür, arkeoloji, restorasyon veya spor programından mezun olmak.",
+      "KPSS puan türü ve taban puanını veya ilgili özel yetenek/uygulama sınavı şartını sağlamak.",
+      "Varsa portfolyo, deneyim, repertuvar, antrenörlük belgesi veya mesleki yeterlik şartını taşımak.",
+      "Genel kamu personeli ve güvenlik koşullarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "Arkeolog ve müze araştırmacısı ilanlarında bölüm listesi, kazı deneyimi veya bilimsel çalışma koşulları görev yerine göre değişebilir.",
+      "Restoratör/konservatör kadrolarında belirli restorasyon programı ve uygulama deneyimi aranabilir; 2026 KTB ilanında bazı pozisyonlar için en az bir yıllık deneyim veya iki kazı sezonu belgesi istenmiştir.",
+      "Antrenörlükte ilgili spor dalı belgesi, kademe ve federasyon tanıması önemlidir; spor bilimleri diploması tek başına her spor dalında tüm kademeleri otomatik vermez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın istediği alan."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın kabul ettiği puan türü."
+      },
+      {
+        "name": "Portfolyo, deneyim veya mesleki uygulama belgesi",
+        "where": "Önceki işveren, proje/kazı başkanlığı, federasyon veya yetkili kurum",
+        "note": "Yalnızca ilan istiyorsa."
+      },
+      {
+        "name": "Antrenörlük belgesi (antrenör kadrosu için)",
+        "where": "Gençlik ve Spor Bakanlığı / ilgili federasyon",
+        "note": "Spor dalı ve kademe şartı."
+      }
+    ],
+    "applicationSteps": [
+      "Kültür Bakanlığı, GSB ve ilgili kurumların resmî personel duyurularını takip et.",
+      "İlanın bölüm, KPSS, portfolyo, deneyim ve spor dalı/mesleki yeterlik koşullarını kontrol et.",
+      "Kariyer Kapısı üzerinden başvur; tek il/pozisyon seçme kuralı varsa dikkat et.",
+      "Uygulamalı sınav, portfolyo değerlendirmesi veya sözlü sınav çağrılarını takip et.",
+      "Atama öncesi deneyim, sağlık ve güvenlik belgelerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS/ön değerlendirme",
+        "detail": "İlgili alan ve öğrenim düzeyinin puanı incelenir."
+      },
+      {
+        "name": "Mesleki uygulama veya yetenek sınavı",
+        "detail": "Restorasyon, sanat, sahne veya spor dalına göre pratik beceri değerlendirilir."
+      },
+      {
+        "name": "Sözlü sınav ve atama",
+        "detail": "İlanın öngördüğü sınav ve belge kontrolü tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Devlet opera ve balesi",
+        "devlet tiyatroları",
+        "senfoni orkestraları",
+        "korolar ve kültür kurumları."
+      ],
+      "schedule": "Kurumun sezon, etkinlik, temsil, kazı veya spor takvimine göre mesai dışı ve hafta sonu görevleri olabilir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Prova/turne temposu, seçme sınavı, performans baskısı ve fiziksel/işitsel dayanıklılık.",
+      "responsibilities": [
+        "Konser, temsil, kayıt, prova, kültür-sanat etkinliği ve kamu sanat topluluğu üretimleri.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 arkeolog/müze araştırmacısı/restoratör ilanı",
+        "url": "https://www.ktb.gov.tr/TR-274005/sozlesmeli-personel-alim-ilani.html",
+        "why": "2026 arkeolog, müze araştırmacısı ve restoratör alım örneği."
+      },
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 Restoratör alımı",
+        "url": "https://pgm.ktb.gov.tr/TR-480871/6-sozlesmeli-restorator-alimi-hakkinda-duyuru-08122026.html",
+        "why": "Restoratör için program, deneyim ve mesleki uygulama sınavı koşulları."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı 2026 antrenör alımı",
+        "url": "https://gsb.gov.tr/tr/duyuru/300521-2026-yili-sozlesmeli-antrenor-alimi-duyurusu",
+        "why": "KPSS P3 ve sözlü/uygulamalı sınavla antrenör temini."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı Antrenör Eğitim Yönetmeliği",
+        "url": "https://sporegitim.gsb.gov.tr/Sayfalar/2873/2859/antrenor-egitim-yonetmeligi.aspx",
+        "why": "Antrenörlük belgesi ve kademeleri."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-153": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Tiyatro sanatçısı; Rol hazırlığı, prova, sahne performansı, metin analizi ve temsil. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Kültür ve Turizm Bakanlığı, GSB veya ilgili kamu kurumunun KPSS/uygulama sınavlı personel ilanı",
+    "education": "Konservatuvar tiyatro/oyunculuk veya kurumun kabul ettiği sahne sanatları eğitimi; yetenek ve repertuvar sınavı.",
+    "kpss": "Kamu sözleşmeli personel ilanlarında KPSS puanı ve/veya mesleki uygulama sınavı kullanılabilir. 2026 kültür alımlarında arkeolog, müze araştırmacısı ve restoratör pozisyonları için ayrı bölüm ve deneyim koşulları; antrenör alımında KPSS P3 ve sözlü/uygulamalı sınav örneği vardır.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği ilgili sanat, kültür, arkeoloji, restorasyon veya spor programından mezun olmak.",
+      "KPSS puan türü ve taban puanını veya ilgili özel yetenek/uygulama sınavı şartını sağlamak.",
+      "Varsa portfolyo, deneyim, repertuvar, antrenörlük belgesi veya mesleki yeterlik şartını taşımak.",
+      "Genel kamu personeli ve güvenlik koşullarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "Arkeolog ve müze araştırmacısı ilanlarında bölüm listesi, kazı deneyimi veya bilimsel çalışma koşulları görev yerine göre değişebilir.",
+      "Restoratör/konservatör kadrolarında belirli restorasyon programı ve uygulama deneyimi aranabilir; 2026 KTB ilanında bazı pozisyonlar için en az bir yıllık deneyim veya iki kazı sezonu belgesi istenmiştir.",
+      "Antrenörlükte ilgili spor dalı belgesi, kademe ve federasyon tanıması önemlidir; spor bilimleri diploması tek başına her spor dalında tüm kademeleri otomatik vermez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi / okul",
+        "note": "İlanın istediği alan."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın kabul ettiği puan türü."
+      },
+      {
+        "name": "Portfolyo, deneyim veya mesleki uygulama belgesi",
+        "where": "Önceki işveren, proje/kazı başkanlığı, federasyon veya yetkili kurum",
+        "note": "Yalnızca ilan istiyorsa."
+      },
+      {
+        "name": "Antrenörlük belgesi (antrenör kadrosu için)",
+        "where": "Gençlik ve Spor Bakanlığı / ilgili federasyon",
+        "note": "Spor dalı ve kademe şartı."
+      }
+    ],
+    "applicationSteps": [
+      "Kültür Bakanlığı, GSB ve ilgili kurumların resmî personel duyurularını takip et.",
+      "İlanın bölüm, KPSS, portfolyo, deneyim ve spor dalı/mesleki yeterlik koşullarını kontrol et.",
+      "Kariyer Kapısı üzerinden başvur; tek il/pozisyon seçme kuralı varsa dikkat et.",
+      "Uygulamalı sınav, portfolyo değerlendirmesi veya sözlü sınav çağrılarını takip et.",
+      "Atama öncesi deneyim, sağlık ve güvenlik belgelerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS/ön değerlendirme",
+        "detail": "İlgili alan ve öğrenim düzeyinin puanı incelenir."
+      },
+      {
+        "name": "Mesleki uygulama veya yetenek sınavı",
+        "detail": "Restorasyon, sanat, sahne veya spor dalına göre pratik beceri değerlendirilir."
+      },
+      {
+        "name": "Sözlü sınav ve atama",
+        "detail": "İlanın öngördüğü sınav ve belge kontrolü tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Devlet Tiyatroları",
+        "şehir tiyatroları ve kamu kültür-sanat kurumları."
+      ],
+      "schedule": "Kurumun sezon, etkinlik, temsil, kazı veya spor takvimine göre mesai dışı ve hafta sonu görevleri olabilir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Düzensiz temsil saatleri, prova yoğunluğu, rol seçmeleri ve fiziksel/duygusal yük.",
+      "responsibilities": [
+        "Rol hazırlığı, prova, sahne performansı, metin analizi ve temsil.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 arkeolog/müze araştırmacısı/restoratör ilanı",
+        "url": "https://www.ktb.gov.tr/TR-274005/sozlesmeli-personel-alim-ilani.html",
+        "why": "2026 arkeolog, müze araştırmacısı ve restoratör alım örneği."
+      },
+      {
+        "name": "Kültür ve Turizm Bakanlığı 2026 Restoratör alımı",
+        "url": "https://pgm.ktb.gov.tr/TR-480871/6-sozlesmeli-restorator-alimi-hakkinda-duyuru-08122026.html",
+        "why": "Restoratör için program, deneyim ve mesleki uygulama sınavı koşulları."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı 2026 antrenör alımı",
+        "url": "https://gsb.gov.tr/tr/duyuru/300521-2026-yili-sozlesmeli-antrenor-alimi-duyurusu",
+        "why": "KPSS P3 ve sözlü/uygulamalı sınavla antrenör temini."
+      },
+      {
+        "name": "Gençlik ve Spor Bakanlığı Antrenör Eğitim Yönetmeliği",
+        "url": "https://sporegitim.gsb.gov.tr/Sayfalar/2873/2859/antrenor-egitim-yonetmeligi.aspx",
+        "why": "Antrenörlük belgesi ve kademeleri."
+      },
+      {
+        "name": "Kariyer Kapısı",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-154": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Temizlik görevlisi (kamu işçisi); Kamu binası, hastane, okul veya tesislerde temizlik, hijyen ve atık ayrıştırma. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "İŞKUR üzerinden kamu işçisi ilanı; sürekli, geçici veya özel statülü işçi alımı",
+    "education": "İŞKUR ilanında belirtilen öğrenim ve özel koşullar; bazı alımlarda eğitim şartı aranmayabilir.",
+    "kpss": "İŞKUR üzerinden yürütülen kamu işçisi alımlarında başvuru ve sıralama/kura yöntemi ilan özelinde belirlenir; KPSS çoğu işçi ilanında aranmaz.",
+    "ordinaryRequirements": [
+      "İŞKUR kaydını ve ilanda belirtilen başvuru statüsünü karşılamak.",
+      "İlanın istediği öğrenim, mesleki belge, sürücü belgesi veya deneyim şartını taşımak.",
+      "Engelli veya eski hükümlü kontenjanında başvuruluyorsa ilgili yasal statü ve belge koşullarını sağlamak.",
+      "İşin fiziki ve vardiya koşullarını yerine getirebilmek; iş güvenliği kurallarına uymak.",
+      "Kurumun başvuru, kura/sınav ve belge teslim sürecini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Sürekli işçi, geçici işçi ve engelli/eski hükümlü işçi alımı farklı statülerdir; birinin başvuru şartları diğerine taşınmamalıdır.",
+      "İŞKUR ilanında işyeri, meslek, vardiya, eğitim, kura/sınav, belge ve başvuru süresi ayrı ayrı kontrol edilmelidir.",
+      "İş makinesi operatörü, şoför, kalorifer ateşçisi ve aşçı gibi unvanlarda ilgili ehliyet/sertifika/ustalık belgesi zorunlu olabilir."
+    ],
+    "documents": [
+      {
+        "name": "İŞKUR iş arayan kaydı",
+        "where": "İŞKUR e-Şube veya il müdürlüğü",
+        "note": "Başvuru için güncel kayıt."
+      },
+      {
+        "name": "Kimlik ve iletişim bilgileri",
+        "where": "e-Devlet / Nüfus kayıtları",
+        "note": "İlan ve kurum işlemleri."
+      },
+      {
+        "name": "Öğrenim belgesi",
+        "where": "e-Devlet / mezun olunan okul",
+        "note": "İlanın istediği eğitim seviyesi."
+      },
+      {
+        "name": "Mesleki belge/ehliyet/ustalık belgesi",
+        "where": "Yetkili belgelendirme kurumu",
+        "note": "İlan isterse."
+      },
+      {
+        "name": "Engelli/eski hükümlü statü belgesi (ilgili kontenjanda)",
+        "where": "Yetkili sağlık kurulu / adli makam ve İŞKUR",
+        "note": "Yalnızca ilgili kontenjanda."
+      }
+    ],
+    "applicationSteps": [
+      "İŞKUR e-Şube'de il/meslek ve kamu işyeri ilanını ara.",
+      "Sürekli/geçici işçi ve engelli/eski hükümlü kontenjanını doğru seç.",
+      "Eğitim, meslek belgesi, ehliyet ve diğer koşulları ilanla karşılaştır.",
+      "İŞKUR üzerinden süresi içinde başvur; ilan kura veya sınav öngörüyorsa tarihini takip et.",
+      "Kura/sınav sonucu sonrası kurumun belge teslimi ve işe başlama talimatını uygula."
+    ],
+    "examStages": [
+      {
+        "name": "İŞKUR başvuru kontrolü",
+        "detail": "İş arayan kaydı, statü ve özel koşullar incelenir."
+      },
+      {
+        "name": "Kura veya sınav",
+        "detail": "İlanın öngördüğü kura, yazılı/sözlü/uygulamalı sınav uygulanır."
+      },
+      {
+        "name": "Belge ve işe giriş",
+        "detail": "Kurumun istediği belgeler ve sağlık/iş güvenliği işlemleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Hastaneler",
+        "okullar",
+        "belediyeler",
+        "üniversiteler ve kamu hizmet binaları."
+      ],
+      "schedule": "Vardiya, hafta sonu, mevsimlik veya fiziksel saha çalışması ilan edilen işyerine göre değişir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Ayakta/fiziksel çalışma, vardiya, kimyasal temizlik ürünleri ve yoğun alanlar.",
+      "responsibilities": [
+        "Kamu binası, hastane, okul veya tesislerde temizlik, hijyen ve atık ayrıştırma.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "İŞKUR",
+        "url": "https://www.iskur.gov.tr/",
+        "why": "Kamu işçisi, engelli ve eski hükümlü işçi ilanları."
+      },
+      {
+        "name": "İŞKUR e-Şube",
+        "url": "https://esube.iskur.gov.tr/",
+        "why": "İlan arama ve başvuru ekranı."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu işçi alım ilanları ve ilgili mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-155": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Sürekli işçi; İşçi statüsünde bakım, üretim, temizlik, taşıma, destek veya teknik işlerden ilanda belirtilen görevi yürütmek. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "İŞKUR üzerinden kamu işçisi ilanı; sürekli, geçici veya özel statülü işçi alımı",
+    "education": "Sürekli işçi bir meslek değil, kamu işçi statüsüdür; yapılacak iş ve mesleki koşullar İŞKUR ilanında belirlenir.",
+    "kpss": "İŞKUR üzerinden yürütülen kamu işçisi alımlarında başvuru ve sıralama/kura yöntemi ilan özelinde belirlenir; KPSS çoğu işçi ilanında aranmaz.",
+    "ordinaryRequirements": [
+      "İŞKUR kaydını ve ilanda belirtilen başvuru statüsünü karşılamak.",
+      "İlanın istediği öğrenim, mesleki belge, sürücü belgesi veya deneyim şartını taşımak.",
+      "Engelli veya eski hükümlü kontenjanında başvuruluyorsa ilgili yasal statü ve belge koşullarını sağlamak.",
+      "İşin fiziki ve vardiya koşullarını yerine getirebilmek; iş güvenliği kurallarına uymak.",
+      "Kurumun başvuru, kura/sınav ve belge teslim sürecini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Sürekli işçi, geçici işçi ve engelli/eski hükümlü işçi alımı farklı statülerdir; birinin başvuru şartları diğerine taşınmamalıdır.",
+      "İŞKUR ilanında işyeri, meslek, vardiya, eğitim, kura/sınav, belge ve başvuru süresi ayrı ayrı kontrol edilmelidir.",
+      "İş makinesi operatörü, şoför, kalorifer ateşçisi ve aşçı gibi unvanlarda ilgili ehliyet/sertifika/ustalık belgesi zorunlu olabilir."
+    ],
+    "documents": [
+      {
+        "name": "İŞKUR iş arayan kaydı",
+        "where": "İŞKUR e-Şube veya il müdürlüğü",
+        "note": "Başvuru için güncel kayıt."
+      },
+      {
+        "name": "Kimlik ve iletişim bilgileri",
+        "where": "e-Devlet / Nüfus kayıtları",
+        "note": "İlan ve kurum işlemleri."
+      },
+      {
+        "name": "Öğrenim belgesi",
+        "where": "e-Devlet / mezun olunan okul",
+        "note": "İlanın istediği eğitim seviyesi."
+      },
+      {
+        "name": "Mesleki belge/ehliyet/ustalık belgesi",
+        "where": "Yetkili belgelendirme kurumu",
+        "note": "İlan isterse."
+      },
+      {
+        "name": "Engelli/eski hükümlü statü belgesi (ilgili kontenjanda)",
+        "where": "Yetkili sağlık kurulu / adli makam ve İŞKUR",
+        "note": "Yalnızca ilgili kontenjanda."
+      }
+    ],
+    "applicationSteps": [
+      "İŞKUR e-Şube'de il/meslek ve kamu işyeri ilanını ara.",
+      "Sürekli/geçici işçi ve engelli/eski hükümlü kontenjanını doğru seç.",
+      "Eğitim, meslek belgesi, ehliyet ve diğer koşulları ilanla karşılaştır.",
+      "İŞKUR üzerinden süresi içinde başvur; ilan kura veya sınav öngörüyorsa tarihini takip et.",
+      "Kura/sınav sonucu sonrası kurumun belge teslimi ve işe başlama talimatını uygula."
+    ],
+    "examStages": [
+      {
+        "name": "İŞKUR başvuru kontrolü",
+        "detail": "İş arayan kaydı, statü ve özel koşullar incelenir."
+      },
+      {
+        "name": "Kura veya sınav",
+        "detail": "İlanın öngördüğü kura, yazılı/sözlü/uygulamalı sınav uygulanır."
+      },
+      {
+        "name": "Belge ve işe giriş",
+        "detail": "Kurumun istediği belgeler ve sağlık/iş güvenliği işlemleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu kurumlarının ilan edilen işyeri ve birimleri."
+      ],
+      "schedule": "Vardiya, hafta sonu, mevsimlik veya fiziksel saha çalışması ilan edilen işyerine göre değişir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "İşin niteliğine göre fiziksel yük, vardiya, saha ve iş güvenliği sorumluluğu.",
+      "responsibilities": [
+        "İşçi statüsünde bakım, üretim, temizlik, taşıma, destek veya teknik işlerden ilanda belirtilen görevi yürütmek.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "İŞKUR",
+        "url": "https://www.iskur.gov.tr/",
+        "why": "Kamu işçisi, engelli ve eski hükümlü işçi ilanları."
+      },
+      {
+        "name": "İŞKUR e-Şube",
+        "url": "https://esube.iskur.gov.tr/",
+        "why": "İlan arama ve başvuru ekranı."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu işçi alım ilanları ve ilgili mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-156": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Geçici işçi; Belirli süreli veya mevsimlik kamu hizmetlerinde işçi görevlerini yürütmek. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "İŞKUR üzerinden kamu işçisi ilanı; sürekli, geçici veya özel statülü işçi alımı",
+    "education": "Geçici işçi bir istihdam statüsüdür; işin mevsimlik/süreli niteliği ve koşulları İŞKUR ilanında açıklanır.",
+    "kpss": "İŞKUR üzerinden yürütülen kamu işçisi alımlarında başvuru ve sıralama/kura yöntemi ilan özelinde belirlenir; KPSS çoğu işçi ilanında aranmaz.",
+    "ordinaryRequirements": [
+      "İŞKUR kaydını ve ilanda belirtilen başvuru statüsünü karşılamak.",
+      "İlanın istediği öğrenim, mesleki belge, sürücü belgesi veya deneyim şartını taşımak.",
+      "Engelli veya eski hükümlü kontenjanında başvuruluyorsa ilgili yasal statü ve belge koşullarını sağlamak.",
+      "İşin fiziki ve vardiya koşullarını yerine getirebilmek; iş güvenliği kurallarına uymak.",
+      "Kurumun başvuru, kura/sınav ve belge teslim sürecini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Sürekli işçi, geçici işçi ve engelli/eski hükümlü işçi alımı farklı statülerdir; birinin başvuru şartları diğerine taşınmamalıdır.",
+      "İŞKUR ilanında işyeri, meslek, vardiya, eğitim, kura/sınav, belge ve başvuru süresi ayrı ayrı kontrol edilmelidir.",
+      "İş makinesi operatörü, şoför, kalorifer ateşçisi ve aşçı gibi unvanlarda ilgili ehliyet/sertifika/ustalık belgesi zorunlu olabilir."
+    ],
+    "documents": [
+      {
+        "name": "İŞKUR iş arayan kaydı",
+        "where": "İŞKUR e-Şube veya il müdürlüğü",
+        "note": "Başvuru için güncel kayıt."
+      },
+      {
+        "name": "Kimlik ve iletişim bilgileri",
+        "where": "e-Devlet / Nüfus kayıtları",
+        "note": "İlan ve kurum işlemleri."
+      },
+      {
+        "name": "Öğrenim belgesi",
+        "where": "e-Devlet / mezun olunan okul",
+        "note": "İlanın istediği eğitim seviyesi."
+      },
+      {
+        "name": "Mesleki belge/ehliyet/ustalık belgesi",
+        "where": "Yetkili belgelendirme kurumu",
+        "note": "İlan isterse."
+      },
+      {
+        "name": "Engelli/eski hükümlü statü belgesi (ilgili kontenjanda)",
+        "where": "Yetkili sağlık kurulu / adli makam ve İŞKUR",
+        "note": "Yalnızca ilgili kontenjanda."
+      }
+    ],
+    "applicationSteps": [
+      "İŞKUR e-Şube'de il/meslek ve kamu işyeri ilanını ara.",
+      "Sürekli/geçici işçi ve engelli/eski hükümlü kontenjanını doğru seç.",
+      "Eğitim, meslek belgesi, ehliyet ve diğer koşulları ilanla karşılaştır.",
+      "İŞKUR üzerinden süresi içinde başvur; ilan kura veya sınav öngörüyorsa tarihini takip et.",
+      "Kura/sınav sonucu sonrası kurumun belge teslimi ve işe başlama talimatını uygula."
+    ],
+    "examStages": [
+      {
+        "name": "İŞKUR başvuru kontrolü",
+        "detail": "İş arayan kaydı, statü ve özel koşullar incelenir."
+      },
+      {
+        "name": "Kura veya sınav",
+        "detail": "İlanın öngördüğü kura, yazılı/sözlü/uygulamalı sınav uygulanır."
+      },
+      {
+        "name": "Belge ve işe giriş",
+        "detail": "Kurumun istediği belgeler ve sağlık/iş güvenliği işlemleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Orman",
+        "tarım",
+        "belediye",
+        "altyapı",
+        "sezonluk bakım ve kamu tesisleri."
+      ],
+      "schedule": "Vardiya, hafta sonu, mevsimlik veya fiziksel saha çalışması ilan edilen işyerine göre değişir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Süreli sözleşme, işin sezonla sınırlı olması ve gelir sürekliliğinin değişkenliği.",
+      "responsibilities": [
+        "Belirli süreli veya mevsimlik kamu hizmetlerinde işçi görevlerini yürütmek.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "İŞKUR",
+        "url": "https://www.iskur.gov.tr/",
+        "why": "Kamu işçisi, engelli ve eski hükümlü işçi ilanları."
+      },
+      {
+        "name": "İŞKUR e-Şube",
+        "url": "https://esube.iskur.gov.tr/",
+        "why": "İlan arama ve başvuru ekranı."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu işçi alım ilanları ve ilgili mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-157": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Bakım-onarım işçisi; Kamu binaları, makine ve tesislerde arıza tespiti, bakım, onarım ve güvenli çalıştırma desteği. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "İŞKUR üzerinden kamu işçisi ilanı; sürekli, geçici veya özel statülü işçi alımı",
+    "education": "İŞKUR ilanında belirtilen mesleki/teknik eğitim, ustalık-kalfalık veya deneyim koşulları; branş bazında değişir.",
+    "kpss": "İŞKUR üzerinden yürütülen kamu işçisi alımlarında başvuru ve sıralama/kura yöntemi ilan özelinde belirlenir; KPSS çoğu işçi ilanında aranmaz.",
+    "ordinaryRequirements": [
+      "İŞKUR kaydını ve ilanda belirtilen başvuru statüsünü karşılamak.",
+      "İlanın istediği öğrenim, mesleki belge, sürücü belgesi veya deneyim şartını taşımak.",
+      "Engelli veya eski hükümlü kontenjanında başvuruluyorsa ilgili yasal statü ve belge koşullarını sağlamak.",
+      "İşin fiziki ve vardiya koşullarını yerine getirebilmek; iş güvenliği kurallarına uymak.",
+      "Kurumun başvuru, kura/sınav ve belge teslim sürecini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Sürekli işçi, geçici işçi ve engelli/eski hükümlü işçi alımı farklı statülerdir; birinin başvuru şartları diğerine taşınmamalıdır.",
+      "İŞKUR ilanında işyeri, meslek, vardiya, eğitim, kura/sınav, belge ve başvuru süresi ayrı ayrı kontrol edilmelidir.",
+      "İş makinesi operatörü, şoför, kalorifer ateşçisi ve aşçı gibi unvanlarda ilgili ehliyet/sertifika/ustalık belgesi zorunlu olabilir."
+    ],
+    "documents": [
+      {
+        "name": "İŞKUR iş arayan kaydı",
+        "where": "İŞKUR e-Şube veya il müdürlüğü",
+        "note": "Başvuru için güncel kayıt."
+      },
+      {
+        "name": "Kimlik ve iletişim bilgileri",
+        "where": "e-Devlet / Nüfus kayıtları",
+        "note": "İlan ve kurum işlemleri."
+      },
+      {
+        "name": "Öğrenim belgesi",
+        "where": "e-Devlet / mezun olunan okul",
+        "note": "İlanın istediği eğitim seviyesi."
+      },
+      {
+        "name": "Mesleki belge/ehliyet/ustalık belgesi",
+        "where": "Yetkili belgelendirme kurumu",
+        "note": "İlan isterse."
+      },
+      {
+        "name": "Engelli/eski hükümlü statü belgesi (ilgili kontenjanda)",
+        "where": "Yetkili sağlık kurulu / adli makam ve İŞKUR",
+        "note": "Yalnızca ilgili kontenjanda."
+      }
+    ],
+    "applicationSteps": [
+      "İŞKUR e-Şube'de il/meslek ve kamu işyeri ilanını ara.",
+      "Sürekli/geçici işçi ve engelli/eski hükümlü kontenjanını doğru seç.",
+      "Eğitim, meslek belgesi, ehliyet ve diğer koşulları ilanla karşılaştır.",
+      "İŞKUR üzerinden süresi içinde başvur; ilan kura veya sınav öngörüyorsa tarihini takip et.",
+      "Kura/sınav sonucu sonrası kurumun belge teslimi ve işe başlama talimatını uygula."
+    ],
+    "examStages": [
+      {
+        "name": "İŞKUR başvuru kontrolü",
+        "detail": "İş arayan kaydı, statü ve özel koşullar incelenir."
+      },
+      {
+        "name": "Kura veya sınav",
+        "detail": "İlanın öngördüğü kura, yazılı/sözlü/uygulamalı sınav uygulanır."
+      },
+      {
+        "name": "Belge ve işe giriş",
+        "detail": "Kurumun istediği belgeler ve sağlık/iş güvenliği işlemleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu atölyeleri",
+        "hastaneler",
+        "okullar",
+        "belediyeler ve teknik işletmeler."
+      ],
+      "schedule": "Vardiya, hafta sonu, mevsimlik veya fiziksel saha çalışması ilan edilen işyerine göre değişir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Fiziksel iş, tehlikeli ekipman, vardiya ve arıza anında müdahale.",
+      "responsibilities": [
+        "Kamu binaları, makine ve tesislerde arıza tespiti, bakım, onarım ve güvenli çalıştırma desteği.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "İŞKUR",
+        "url": "https://www.iskur.gov.tr/",
+        "why": "Kamu işçisi, engelli ve eski hükümlü işçi ilanları."
+      },
+      {
+        "name": "İŞKUR e-Şube",
+        "url": "https://esube.iskur.gov.tr/",
+        "why": "İlan arama ve başvuru ekranı."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu işçi alım ilanları ve ilgili mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-158": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Şoför (kamu işçisi); Kamu personeli, malzeme, hasta, yolcu veya hizmet aracının güvenli taşınması; araç bakım ve kayıt işlemleri. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "İŞKUR üzerinden kamu işçisi ilanı; sürekli, geçici veya özel statülü işçi alımı",
+    "education": "İŞKUR ilanında istenen sürücü belgesi sınıfı, SRC/psikoteknik ve deneyim koşulları; araç türüne göre değişir.",
+    "kpss": "İŞKUR üzerinden yürütülen kamu işçisi alımlarında başvuru ve sıralama/kura yöntemi ilan özelinde belirlenir; KPSS çoğu işçi ilanında aranmaz.",
+    "ordinaryRequirements": [
+      "İŞKUR kaydını ve ilanda belirtilen başvuru statüsünü karşılamak.",
+      "İlanın istediği öğrenim, mesleki belge, sürücü belgesi veya deneyim şartını taşımak.",
+      "Engelli veya eski hükümlü kontenjanında başvuruluyorsa ilgili yasal statü ve belge koşullarını sağlamak.",
+      "İşin fiziki ve vardiya koşullarını yerine getirebilmek; iş güvenliği kurallarına uymak.",
+      "Kurumun başvuru, kura/sınav ve belge teslim sürecini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Sürekli işçi, geçici işçi ve engelli/eski hükümlü işçi alımı farklı statülerdir; birinin başvuru şartları diğerine taşınmamalıdır.",
+      "İŞKUR ilanında işyeri, meslek, vardiya, eğitim, kura/sınav, belge ve başvuru süresi ayrı ayrı kontrol edilmelidir.",
+      "İş makinesi operatörü, şoför, kalorifer ateşçisi ve aşçı gibi unvanlarda ilgili ehliyet/sertifika/ustalık belgesi zorunlu olabilir."
+    ],
+    "documents": [
+      {
+        "name": "İŞKUR iş arayan kaydı",
+        "where": "İŞKUR e-Şube veya il müdürlüğü",
+        "note": "Başvuru için güncel kayıt."
+      },
+      {
+        "name": "Kimlik ve iletişim bilgileri",
+        "where": "e-Devlet / Nüfus kayıtları",
+        "note": "İlan ve kurum işlemleri."
+      },
+      {
+        "name": "Öğrenim belgesi",
+        "where": "e-Devlet / mezun olunan okul",
+        "note": "İlanın istediği eğitim seviyesi."
+      },
+      {
+        "name": "Mesleki belge/ehliyet/ustalık belgesi",
+        "where": "Yetkili belgelendirme kurumu",
+        "note": "İlan isterse."
+      },
+      {
+        "name": "Engelli/eski hükümlü statü belgesi (ilgili kontenjanda)",
+        "where": "Yetkili sağlık kurulu / adli makam ve İŞKUR",
+        "note": "Yalnızca ilgili kontenjanda."
+      }
+    ],
+    "applicationSteps": [
+      "İŞKUR e-Şube'de il/meslek ve kamu işyeri ilanını ara.",
+      "Sürekli/geçici işçi ve engelli/eski hükümlü kontenjanını doğru seç.",
+      "Eğitim, meslek belgesi, ehliyet ve diğer koşulları ilanla karşılaştır.",
+      "İŞKUR üzerinden süresi içinde başvur; ilan kura veya sınav öngörüyorsa tarihini takip et.",
+      "Kura/sınav sonucu sonrası kurumun belge teslimi ve işe başlama talimatını uygula."
+    ],
+    "examStages": [
+      {
+        "name": "İŞKUR başvuru kontrolü",
+        "detail": "İş arayan kaydı, statü ve özel koşullar incelenir."
+      },
+      {
+        "name": "Kura veya sınav",
+        "detail": "İlanın öngördüğü kura, yazılı/sözlü/uygulamalı sınav uygulanır."
+      },
+      {
+        "name": "Belge ve işe giriş",
+        "detail": "Kurumun istediği belgeler ve sağlık/iş güvenliği işlemleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu kurumları",
+        "belediyeler",
+        "hastaneler",
+        "lojistik ve saha birimleri."
+      ],
+      "schedule": "Vardiya, hafta sonu, mevsimlik veya fiziksel saha çalışması ilan edilen işyerine göre değişir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Trafik riski, uzun yol, vardiya ve araç sorumluluğu.",
+      "responsibilities": [
+        "Kamu personeli, malzeme, hasta, yolcu veya hizmet aracının güvenli taşınması; araç bakım ve kayıt işlemleri.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "İŞKUR",
+        "url": "https://www.iskur.gov.tr/",
+        "why": "Kamu işçisi, engelli ve eski hükümlü işçi ilanları."
+      },
+      {
+        "name": "İŞKUR e-Şube",
+        "url": "https://esube.iskur.gov.tr/",
+        "why": "İlan arama ve başvuru ekranı."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu işçi alım ilanları ve ilgili mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-159": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "İş makinesi operatörü; Ekskavatör, yükleyici, greyder, dozer veya diğer iş makinelerini güvenli kullanmak ve günlük kontrollerini yapmak. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "İŞKUR üzerinden kamu işçisi ilanı; sürekli, geçici veya özel statülü işçi alımı",
+    "education": "İŞKUR ilanında belirtilen operatörlük belgesi/sertifikası, sürücü belgesi ve deneyim koşulları; makine türüne göre değişir.",
+    "kpss": "İŞKUR üzerinden yürütülen kamu işçisi alımlarında başvuru ve sıralama/kura yöntemi ilan özelinde belirlenir; KPSS çoğu işçi ilanında aranmaz.",
+    "ordinaryRequirements": [
+      "İŞKUR kaydını ve ilanda belirtilen başvuru statüsünü karşılamak.",
+      "İlanın istediği öğrenim, mesleki belge, sürücü belgesi veya deneyim şartını taşımak.",
+      "Engelli veya eski hükümlü kontenjanında başvuruluyorsa ilgili yasal statü ve belge koşullarını sağlamak.",
+      "İşin fiziki ve vardiya koşullarını yerine getirebilmek; iş güvenliği kurallarına uymak.",
+      "Kurumun başvuru, kura/sınav ve belge teslim sürecini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Sürekli işçi, geçici işçi ve engelli/eski hükümlü işçi alımı farklı statülerdir; birinin başvuru şartları diğerine taşınmamalıdır.",
+      "İŞKUR ilanında işyeri, meslek, vardiya, eğitim, kura/sınav, belge ve başvuru süresi ayrı ayrı kontrol edilmelidir.",
+      "İş makinesi operatörü, şoför, kalorifer ateşçisi ve aşçı gibi unvanlarda ilgili ehliyet/sertifika/ustalık belgesi zorunlu olabilir."
+    ],
+    "documents": [
+      {
+        "name": "İŞKUR iş arayan kaydı",
+        "where": "İŞKUR e-Şube veya il müdürlüğü",
+        "note": "Başvuru için güncel kayıt."
+      },
+      {
+        "name": "Kimlik ve iletişim bilgileri",
+        "where": "e-Devlet / Nüfus kayıtları",
+        "note": "İlan ve kurum işlemleri."
+      },
+      {
+        "name": "Öğrenim belgesi",
+        "where": "e-Devlet / mezun olunan okul",
+        "note": "İlanın istediği eğitim seviyesi."
+      },
+      {
+        "name": "Mesleki belge/ehliyet/ustalık belgesi",
+        "where": "Yetkili belgelendirme kurumu",
+        "note": "İlan isterse."
+      },
+      {
+        "name": "Engelli/eski hükümlü statü belgesi (ilgili kontenjanda)",
+        "where": "Yetkili sağlık kurulu / adli makam ve İŞKUR",
+        "note": "Yalnızca ilgili kontenjanda."
+      }
+    ],
+    "applicationSteps": [
+      "İŞKUR e-Şube'de il/meslek ve kamu işyeri ilanını ara.",
+      "Sürekli/geçici işçi ve engelli/eski hükümlü kontenjanını doğru seç.",
+      "Eğitim, meslek belgesi, ehliyet ve diğer koşulları ilanla karşılaştır.",
+      "İŞKUR üzerinden süresi içinde başvur; ilan kura veya sınav öngörüyorsa tarihini takip et.",
+      "Kura/sınav sonucu sonrası kurumun belge teslimi ve işe başlama talimatını uygula."
+    ],
+    "examStages": [
+      {
+        "name": "İŞKUR başvuru kontrolü",
+        "detail": "İş arayan kaydı, statü ve özel koşullar incelenir."
+      },
+      {
+        "name": "Kura veya sınav",
+        "detail": "İlanın öngördüğü kura, yazılı/sözlü/uygulamalı sınav uygulanır."
+      },
+      {
+        "name": "Belge ve işe giriş",
+        "detail": "Kurumun istediği belgeler ve sağlık/iş güvenliği işlemleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Belediye",
+        "karayolları",
+        "DSİ",
+        "altyapı",
+        "maden ve kamu şantiye sahaları."
+      ],
+      "schedule": "Vardiya, hafta sonu, mevsimlik veya fiziksel saha çalışması ilan edilen işyerine göre değişir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Ağır makine riski, saha koşulları, dikkat ve bakım sorumluluğu.",
+      "responsibilities": [
+        "Ekskavatör, yükleyici, greyder, dozer veya diğer iş makinelerini güvenli kullanmak ve günlük kontrollerini yapmak.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "İŞKUR",
+        "url": "https://www.iskur.gov.tr/",
+        "why": "Kamu işçisi, engelli ve eski hükümlü işçi ilanları."
+      },
+      {
+        "name": "İŞKUR e-Şube",
+        "url": "https://esube.iskur.gov.tr/",
+        "why": "İlan arama ve başvuru ekranı."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu işçi alım ilanları ve ilgili mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-160": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Aşçı (kamu işçisi); Toplu yemek üretimi, menü uygulama, gıda hijyeni, stok ve mutfak ekipmanı yönetimi. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "İŞKUR üzerinden kamu işçisi ilanı; sürekli, geçici veya özel statülü işçi alımı",
+    "education": "İŞKUR ilanında belirtilen aşçılık/yiyecek içecek hizmetleri eğitimi, ustalık belgesi veya deneyim şartları.",
+    "kpss": "İŞKUR üzerinden yürütülen kamu işçisi alımlarında başvuru ve sıralama/kura yöntemi ilan özelinde belirlenir; KPSS çoğu işçi ilanında aranmaz.",
+    "ordinaryRequirements": [
+      "İŞKUR kaydını ve ilanda belirtilen başvuru statüsünü karşılamak.",
+      "İlanın istediği öğrenim, mesleki belge, sürücü belgesi veya deneyim şartını taşımak.",
+      "Engelli veya eski hükümlü kontenjanında başvuruluyorsa ilgili yasal statü ve belge koşullarını sağlamak.",
+      "İşin fiziki ve vardiya koşullarını yerine getirebilmek; iş güvenliği kurallarına uymak.",
+      "Kurumun başvuru, kura/sınav ve belge teslim sürecini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Sürekli işçi, geçici işçi ve engelli/eski hükümlü işçi alımı farklı statülerdir; birinin başvuru şartları diğerine taşınmamalıdır.",
+      "İŞKUR ilanında işyeri, meslek, vardiya, eğitim, kura/sınav, belge ve başvuru süresi ayrı ayrı kontrol edilmelidir.",
+      "İş makinesi operatörü, şoför, kalorifer ateşçisi ve aşçı gibi unvanlarda ilgili ehliyet/sertifika/ustalık belgesi zorunlu olabilir."
+    ],
+    "documents": [
+      {
+        "name": "İŞKUR iş arayan kaydı",
+        "where": "İŞKUR e-Şube veya il müdürlüğü",
+        "note": "Başvuru için güncel kayıt."
+      },
+      {
+        "name": "Kimlik ve iletişim bilgileri",
+        "where": "e-Devlet / Nüfus kayıtları",
+        "note": "İlan ve kurum işlemleri."
+      },
+      {
+        "name": "Öğrenim belgesi",
+        "where": "e-Devlet / mezun olunan okul",
+        "note": "İlanın istediği eğitim seviyesi."
+      },
+      {
+        "name": "Mesleki belge/ehliyet/ustalık belgesi",
+        "where": "Yetkili belgelendirme kurumu",
+        "note": "İlan isterse."
+      },
+      {
+        "name": "Engelli/eski hükümlü statü belgesi (ilgili kontenjanda)",
+        "where": "Yetkili sağlık kurulu / adli makam ve İŞKUR",
+        "note": "Yalnızca ilgili kontenjanda."
+      }
+    ],
+    "applicationSteps": [
+      "İŞKUR e-Şube'de il/meslek ve kamu işyeri ilanını ara.",
+      "Sürekli/geçici işçi ve engelli/eski hükümlü kontenjanını doğru seç.",
+      "Eğitim, meslek belgesi, ehliyet ve diğer koşulları ilanla karşılaştır.",
+      "İŞKUR üzerinden süresi içinde başvur; ilan kura veya sınav öngörüyorsa tarihini takip et.",
+      "Kura/sınav sonucu sonrası kurumun belge teslimi ve işe başlama talimatını uygula."
+    ],
+    "examStages": [
+      {
+        "name": "İŞKUR başvuru kontrolü",
+        "detail": "İş arayan kaydı, statü ve özel koşullar incelenir."
+      },
+      {
+        "name": "Kura veya sınav",
+        "detail": "İlanın öngördüğü kura, yazılı/sözlü/uygulamalı sınav uygulanır."
+      },
+      {
+        "name": "Belge ve işe giriş",
+        "detail": "Kurumun istediği belgeler ve sağlık/iş güvenliği işlemleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Hastaneler",
+        "yurtlar",
+        "kamu tesisleri",
+        "üniversiteler ve sosyal tesisler."
+      ],
+      "schedule": "Vardiya, hafta sonu, mevsimlik veya fiziksel saha çalışması ilan edilen işyerine göre değişir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Erken/geç vardiya, yüksek üretim hacmi, gıda güvenliği ve fiziksel tempo.",
+      "responsibilities": [
+        "Toplu yemek üretimi, menü uygulama, gıda hijyeni, stok ve mutfak ekipmanı yönetimi.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "İŞKUR",
+        "url": "https://www.iskur.gov.tr/",
+        "why": "Kamu işçisi, engelli ve eski hükümlü işçi ilanları."
+      },
+      {
+        "name": "İŞKUR e-Şube",
+        "url": "https://esube.iskur.gov.tr/",
+        "why": "İlan arama ve başvuru ekranı."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu işçi alım ilanları ve ilgili mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-161": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Kalorifer ateşçisi / ısıtma görevlisi; Kazan, merkezi ısıtma ve yakıt sistemlerinin güvenli işletimi, günlük kontrol, bakım ve kayıt. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "İŞKUR üzerinden kamu işçisi ilanı; sürekli, geçici veya özel statülü işçi alımı",
+    "education": "İlgili ısıtma sistemi ve yakıt türüne uygun kazan/ateşçi belgesi veya mesleki eğitim; ilan özel şartı esas alınır.",
+    "kpss": "İŞKUR üzerinden yürütülen kamu işçisi alımlarında başvuru ve sıralama/kura yöntemi ilan özelinde belirlenir; KPSS çoğu işçi ilanında aranmaz.",
+    "ordinaryRequirements": [
+      "İŞKUR kaydını ve ilanda belirtilen başvuru statüsünü karşılamak.",
+      "İlanın istediği öğrenim, mesleki belge, sürücü belgesi veya deneyim şartını taşımak.",
+      "Engelli veya eski hükümlü kontenjanında başvuruluyorsa ilgili yasal statü ve belge koşullarını sağlamak.",
+      "İşin fiziki ve vardiya koşullarını yerine getirebilmek; iş güvenliği kurallarına uymak.",
+      "Kurumun başvuru, kura/sınav ve belge teslim sürecini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Sürekli işçi, geçici işçi ve engelli/eski hükümlü işçi alımı farklı statülerdir; birinin başvuru şartları diğerine taşınmamalıdır.",
+      "İŞKUR ilanında işyeri, meslek, vardiya, eğitim, kura/sınav, belge ve başvuru süresi ayrı ayrı kontrol edilmelidir.",
+      "İş makinesi operatörü, şoför, kalorifer ateşçisi ve aşçı gibi unvanlarda ilgili ehliyet/sertifika/ustalık belgesi zorunlu olabilir."
+    ],
+    "documents": [
+      {
+        "name": "İŞKUR iş arayan kaydı",
+        "where": "İŞKUR e-Şube veya il müdürlüğü",
+        "note": "Başvuru için güncel kayıt."
+      },
+      {
+        "name": "Kimlik ve iletişim bilgileri",
+        "where": "e-Devlet / Nüfus kayıtları",
+        "note": "İlan ve kurum işlemleri."
+      },
+      {
+        "name": "Öğrenim belgesi",
+        "where": "e-Devlet / mezun olunan okul",
+        "note": "İlanın istediği eğitim seviyesi."
+      },
+      {
+        "name": "Mesleki belge/ehliyet/ustalık belgesi",
+        "where": "Yetkili belgelendirme kurumu",
+        "note": "İlan isterse."
+      },
+      {
+        "name": "Engelli/eski hükümlü statü belgesi (ilgili kontenjanda)",
+        "where": "Yetkili sağlık kurulu / adli makam ve İŞKUR",
+        "note": "Yalnızca ilgili kontenjanda."
+      }
+    ],
+    "applicationSteps": [
+      "İŞKUR e-Şube'de il/meslek ve kamu işyeri ilanını ara.",
+      "Sürekli/geçici işçi ve engelli/eski hükümlü kontenjanını doğru seç.",
+      "Eğitim, meslek belgesi, ehliyet ve diğer koşulları ilanla karşılaştır.",
+      "İŞKUR üzerinden süresi içinde başvur; ilan kura veya sınav öngörüyorsa tarihini takip et.",
+      "Kura/sınav sonucu sonrası kurumun belge teslimi ve işe başlama talimatını uygula."
+    ],
+    "examStages": [
+      {
+        "name": "İŞKUR başvuru kontrolü",
+        "detail": "İş arayan kaydı, statü ve özel koşullar incelenir."
+      },
+      {
+        "name": "Kura veya sınav",
+        "detail": "İlanın öngördüğü kura, yazılı/sözlü/uygulamalı sınav uygulanır."
+      },
+      {
+        "name": "Belge ve işe giriş",
+        "detail": "Kurumun istediği belgeler ve sağlık/iş güvenliği işlemleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Okullar",
+        "hastaneler",
+        "yurtlar",
+        "kamu binaları ve sosyal tesisler."
+      ],
+      "schedule": "Vardiya, hafta sonu, mevsimlik veya fiziksel saha çalışması ilan edilen işyerine göre değişir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Yanma/karbonmonoksit riski, kış sezonu, nöbet ve güvenlik prosedürleri.",
+      "responsibilities": [
+        "Kazan, merkezi ısıtma ve yakıt sistemlerinin güvenli işletimi, günlük kontrol, bakım ve kayıt.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "İŞKUR",
+        "url": "https://www.iskur.gov.tr/",
+        "why": "Kamu işçisi, engelli ve eski hükümlü işçi ilanları."
+      },
+      {
+        "name": "İŞKUR e-Şube",
+        "url": "https://esube.iskur.gov.tr/",
+        "why": "İlan arama ve başvuru ekranı."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu işçi alım ilanları ve ilgili mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-162": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Engelli kamu işçisi; İlan edilen işçi görevini, gerekli makul düzenlemeler ve iş güvenliği koşulları sağlanarak yürütmek. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "İŞKUR üzerinden kamu işçisi ilanı; sürekli, geçici veya özel statülü işçi alımı",
+    "education": "İŞKUR engelli işçi ilanında belirtilen öğrenim, meslek ve işe uygun koşullar; engelli sağlık kurulu raporu ve İŞKUR kaydı gerekir.",
+    "kpss": "İŞKUR üzerinden yürütülen kamu işçisi alımlarında başvuru ve sıralama/kura yöntemi ilan özelinde belirlenir; KPSS çoğu işçi ilanında aranmaz.",
+    "ordinaryRequirements": [
+      "İŞKUR kaydını ve ilanda belirtilen başvuru statüsünü karşılamak.",
+      "İlanın istediği öğrenim, mesleki belge, sürücü belgesi veya deneyim şartını taşımak.",
+      "Engelli veya eski hükümlü kontenjanında başvuruluyorsa ilgili yasal statü ve belge koşullarını sağlamak.",
+      "İşin fiziki ve vardiya koşullarını yerine getirebilmek; iş güvenliği kurallarına uymak.",
+      "Kurumun başvuru, kura/sınav ve belge teslim sürecini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Sürekli işçi, geçici işçi ve engelli/eski hükümlü işçi alımı farklı statülerdir; birinin başvuru şartları diğerine taşınmamalıdır.",
+      "İŞKUR ilanında işyeri, meslek, vardiya, eğitim, kura/sınav, belge ve başvuru süresi ayrı ayrı kontrol edilmelidir.",
+      "İş makinesi operatörü, şoför, kalorifer ateşçisi ve aşçı gibi unvanlarda ilgili ehliyet/sertifika/ustalık belgesi zorunlu olabilir."
+    ],
+    "documents": [
+      {
+        "name": "İŞKUR iş arayan kaydı",
+        "where": "İŞKUR e-Şube veya il müdürlüğü",
+        "note": "Başvuru için güncel kayıt."
+      },
+      {
+        "name": "Kimlik ve iletişim bilgileri",
+        "where": "e-Devlet / Nüfus kayıtları",
+        "note": "İlan ve kurum işlemleri."
+      },
+      {
+        "name": "Öğrenim belgesi",
+        "where": "e-Devlet / mezun olunan okul",
+        "note": "İlanın istediği eğitim seviyesi."
+      },
+      {
+        "name": "Mesleki belge/ehliyet/ustalık belgesi",
+        "where": "Yetkili belgelendirme kurumu",
+        "note": "İlan isterse."
+      },
+      {
+        "name": "Engelli/eski hükümlü statü belgesi (ilgili kontenjanda)",
+        "where": "Yetkili sağlık kurulu / adli makam ve İŞKUR",
+        "note": "Yalnızca ilgili kontenjanda."
+      }
+    ],
+    "applicationSteps": [
+      "İŞKUR e-Şube'de il/meslek ve kamu işyeri ilanını ara.",
+      "Sürekli/geçici işçi ve engelli/eski hükümlü kontenjanını doğru seç.",
+      "Eğitim, meslek belgesi, ehliyet ve diğer koşulları ilanla karşılaştır.",
+      "İŞKUR üzerinden süresi içinde başvur; ilan kura veya sınav öngörüyorsa tarihini takip et.",
+      "Kura/sınav sonucu sonrası kurumun belge teslimi ve işe başlama talimatını uygula."
+    ],
+    "examStages": [
+      {
+        "name": "İŞKUR başvuru kontrolü",
+        "detail": "İş arayan kaydı, statü ve özel koşullar incelenir."
+      },
+      {
+        "name": "Kura veya sınav",
+        "detail": "İlanın öngördüğü kura, yazılı/sözlü/uygulamalı sınav uygulanır."
+      },
+      {
+        "name": "Belge ve işe giriş",
+        "detail": "Kurumun istediği belgeler ve sağlık/iş güvenliği işlemleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İŞKUR ilanında belirtilen kamu işyeri ve görev birimi."
+      ],
+      "schedule": "Vardiya, hafta sonu, mevsimlik veya fiziksel saha çalışması ilan edilen işyerine göre değişir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "İşin fiziki gerekleri ile erişilebilirlik/uyarlamaların uyumu; görev yeri ve ulaşım.",
+      "responsibilities": [
+        "İlan edilen işçi görevini, gerekli makul düzenlemeler ve iş güvenliği koşulları sağlanarak yürütmek.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "İŞKUR",
+        "url": "https://www.iskur.gov.tr/",
+        "why": "Kamu işçisi, engelli ve eski hükümlü işçi ilanları."
+      },
+      {
+        "name": "İŞKUR e-Şube",
+        "url": "https://esube.iskur.gov.tr/",
+        "why": "İlan arama ve başvuru ekranı."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu işçi alım ilanları ve ilgili mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-163": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Eski hükümlü kamu işçisi; İlan edilen kamu işçisi görevini, ilgili mevzuat ve işyeri güvenliği koşulları içinde yürütmek. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "İŞKUR üzerinden kamu işçisi ilanı; sürekli, geçici veya özel statülü işçi alımı",
+    "education": "İŞKUR eski hükümlü/TMY ilanında tanımlanan yasal statü ve öğrenim/meslek koşulları; ilgili belge ve kayıt şartları gerekir.",
+    "kpss": "İŞKUR üzerinden yürütülen kamu işçisi alımlarında başvuru ve sıralama/kura yöntemi ilan özelinde belirlenir; KPSS çoğu işçi ilanında aranmaz.",
+    "ordinaryRequirements": [
+      "İŞKUR kaydını ve ilanda belirtilen başvuru statüsünü karşılamak.",
+      "İlanın istediği öğrenim, mesleki belge, sürücü belgesi veya deneyim şartını taşımak.",
+      "Engelli veya eski hükümlü kontenjanında başvuruluyorsa ilgili yasal statü ve belge koşullarını sağlamak.",
+      "İşin fiziki ve vardiya koşullarını yerine getirebilmek; iş güvenliği kurallarına uymak.",
+      "Kurumun başvuru, kura/sınav ve belge teslim sürecini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Sürekli işçi, geçici işçi ve engelli/eski hükümlü işçi alımı farklı statülerdir; birinin başvuru şartları diğerine taşınmamalıdır.",
+      "İŞKUR ilanında işyeri, meslek, vardiya, eğitim, kura/sınav, belge ve başvuru süresi ayrı ayrı kontrol edilmelidir.",
+      "İş makinesi operatörü, şoför, kalorifer ateşçisi ve aşçı gibi unvanlarda ilgili ehliyet/sertifika/ustalık belgesi zorunlu olabilir."
+    ],
+    "documents": [
+      {
+        "name": "İŞKUR iş arayan kaydı",
+        "where": "İŞKUR e-Şube veya il müdürlüğü",
+        "note": "Başvuru için güncel kayıt."
+      },
+      {
+        "name": "Kimlik ve iletişim bilgileri",
+        "where": "e-Devlet / Nüfus kayıtları",
+        "note": "İlan ve kurum işlemleri."
+      },
+      {
+        "name": "Öğrenim belgesi",
+        "where": "e-Devlet / mezun olunan okul",
+        "note": "İlanın istediği eğitim seviyesi."
+      },
+      {
+        "name": "Mesleki belge/ehliyet/ustalık belgesi",
+        "where": "Yetkili belgelendirme kurumu",
+        "note": "İlan isterse."
+      },
+      {
+        "name": "Engelli/eski hükümlü statü belgesi (ilgili kontenjanda)",
+        "where": "Yetkili sağlık kurulu / adli makam ve İŞKUR",
+        "note": "Yalnızca ilgili kontenjanda."
+      }
+    ],
+    "applicationSteps": [
+      "İŞKUR e-Şube'de il/meslek ve kamu işyeri ilanını ara.",
+      "Sürekli/geçici işçi ve engelli/eski hükümlü kontenjanını doğru seç.",
+      "Eğitim, meslek belgesi, ehliyet ve diğer koşulları ilanla karşılaştır.",
+      "İŞKUR üzerinden süresi içinde başvur; ilan kura veya sınav öngörüyorsa tarihini takip et.",
+      "Kura/sınav sonucu sonrası kurumun belge teslimi ve işe başlama talimatını uygula."
+    ],
+    "examStages": [
+      {
+        "name": "İŞKUR başvuru kontrolü",
+        "detail": "İş arayan kaydı, statü ve özel koşullar incelenir."
+      },
+      {
+        "name": "Kura veya sınav",
+        "detail": "İlanın öngördüğü kura, yazılı/sözlü/uygulamalı sınav uygulanır."
+      },
+      {
+        "name": "Belge ve işe giriş",
+        "detail": "Kurumun istediği belgeler ve sağlık/iş güvenliği işlemleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İŞKUR ilanındaki kamu kurumu",
+        "tesis ve işyeri."
+      ],
+      "schedule": "Vardiya, hafta sonu, mevsimlik veya fiziksel saha çalışması ilan edilen işyerine göre değişir.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "İlan şartlarının doğru belgeyle kanıtlanması, işin fiziki niteliği ve işyeri uyumu.",
+      "responsibilities": [
+        "İlan edilen kamu işçisi görevini, ilgili mevzuat ve işyeri güvenliği koşulları içinde yürütmek.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "İŞKUR",
+        "url": "https://www.iskur.gov.tr/",
+        "why": "Kamu işçisi, engelli ve eski hükümlü işçi ilanları."
+      },
+      {
+        "name": "İŞKUR e-Şube",
+        "url": "https://esube.iskur.gov.tr/",
+        "why": "İlan arama ve başvuru ekranı."
+      },
+      {
+        "name": "Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/",
+        "why": "Kamu işçi alım ilanları ve ilgili mevzuat."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-164": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "İmam-hatip; Camide namaz ve din hizmetleri, hutbe/vaaz hazırlığına destek, cemaat ve yerel din hizmetleri. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Diyanet İşleri Başkanlığı aday din görevlisi temini, DHBT ve sözlü sınav/Diyanet Akademisi",
+    "education": "Diyanet'in kontenjan grubuna göre İlahiyat Fakültesi, İlahiyat ön lisans, İmam Hatip Lisesi ve hafızlık koşulları; ilgili yıl DHBT puan türü gerekir.",
+    "kpss": "Din hizmetlerinde öğrenim düzeyine göre DHBT puan türü ve Diyanet sözlü/uygulamalı sınavı uygulanır.",
+    "ordinaryRequirements": [
+      "Diyanet Atama ve Yer Değiştirme Yönetmeliği ile 657 sayılı Kanunun genel şartlarını taşımak.",
+      "İlgili kontenjan grubunun dinî öğrenim, hafızlık ve mezuniyet koşullarını karşılamak.",
+      "İlgili öğrenim düzeyi için KPSS-DHBT puan türü ve taban puanını sağlamak.",
+      "Sözlü/uygulamalı sınavda Kur'an-ı Kerim, tecvid, ezber, temel dinî bilgiler ve hitabet ölçütlerini karşılamak.",
+      "Diyanet Akademisi mesleki eğitim ve adaylık şartlarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "İmam-hatip, müezzin-kayyım, vaiz ve Kur'an kursu öğreticisi kadrolarının mezuniyet ve yeterlik koşulları aynı değildir.",
+      "2026 merkezi aday din görevlisi alımında imam-hatip ve Kur'an kursu öğreticisi kontenjanları vardı; müezzin-kayyım ve vaizlik için ayrı ilan/atama yolu kontrol edilmelidir.",
+      "Vaizlik ve din hizmetleri uzmanlığı bazı durumlarda kurum içi hizmet, ihtisas kursu ve görevde yükselme koşullarına bağlıdır."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma ve öğrenim belgesi",
+        "where": "e-Devlet mezun belgesi / okul",
+        "note": "Kontenjan grubuna uygun dinî öğrenim."
+      },
+      {
+        "name": "KPSS-DHBT sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili öğrenim düzeyi puan türü."
+      },
+      {
+        "name": "Hafızlık belgesi (kontenjan isterse)",
+        "where": "Diyanet İşleri Başkanlığı veya yetkili kurum",
+        "note": "Hafız kontenjanı için."
+      },
+      {
+        "name": "Yeterlik/mesleki eğitim belgeleri",
+        "where": "Diyanet ve Diyanet Akademisi",
+        "note": "İlanın istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Diyanet İnsan Kaynakları duyurularından hedef unvanın ve kontenjan grubunun ilanını bul.",
+      "Mezuniyet, DHBT puan türü, hafızlık ve diğer özel şartları kontrol et.",
+      "Diyanet'in gösterdiği sınav başvuru sisteminden başvuruyu tamamla.",
+      "KPSS sıralaması sonrası sözlü/uygulamalı sınava katıl; sınav giriş belgesi ve müfredatı takip et.",
+      "Diyanet Akademisi eğitimini ve atama işlemlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS-DHBT sıralaması",
+        "detail": "İlgili öğrenim düzeyi ve kontenjan grubuna göre adaylar sıralanır."
+      },
+      {
+        "name": "Sözlü/uygulamalı sınav",
+        "detail": "Kur'an-ı Kerim, tecvid, ezber, temel dinî bilgiler ve hitabet gibi ölçütler değerlendirilir."
+      },
+      {
+        "name": "Diyanet Akademisi eğitimi",
+        "detail": "Aday din görevlileri mesleki eğitime alınır; başarı ve atama süreci tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Diyanet taşra teşkilatı camileri",
+        "cezaevi/hastane gibi özel din hizmeti alanları."
+      ],
+      "schedule": "İbadet vakitleri, kurs takvimi, özel günler ve cemaat/öğrenci hizmetleri çalışma düzenini etkiler.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Düzenli ibadet vakitleri, cemaat iletişimi, hafta sonu/özel gün hizmeti ve temsil sorumluluğu.",
+      "responsibilities": [
+        "Camide namaz ve din hizmetleri, hutbe/vaaz hazırlığına destek, cemaat ve yerel din hizmetleri.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Diyanet 2026 aday din görevlisi alımı – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260414.pdf",
+        "why": "3.209 imam-hatip ve Kur'an kursu öğreticisi için KPSS-DHBT, öğrenim grupları ve sözlü sınav örneği."
+      },
+      {
+        "name": "Diyanet Atama ve Yer Değiştirme Yönetmeliği",
+        "url": "https://hukukmusavirligi.diyanet.gov.tr/Documents/Diyanet%20%C4%B0%C5%9Fleri%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Atama%20ve%20Yer%20De%C4%9Fi%C5%9Ftirme%20Y%C3%B6netmeli%C4%9Fi%20%282004%29.pdf",
+        "why": "Din görevlisi kadrolarının eğitim, yeterlik ve atama şartları."
+      },
+      {
+        "name": "633 sayılı Diyanet İşleri Başkanlığı Kanunu",
+        "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=633&MevzuatTertip=5&MevzuatTur=1",
+        "why": "Sözleşmeli din görevlisi ve Diyanet Akademisi süreçleri."
+      },
+      {
+        "name": "Diyanet İnsan Kaynakları",
+        "url": "https://insankaynaklari.diyanet.gov.tr/",
+        "why": "Güncel personel ve sınav duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-165": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Müezzin-kayyım; Ezan, kamet, namaz düzeni, cami hizmetleri ve müftülükçe verilen görevler. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Diyanet İşleri Başkanlığı aday din görevlisi temini, DHBT ve sözlü sınav/Diyanet Akademisi",
+    "education": "İmam Hatip Lisesi veya ilanın kabul ettiği dinî öğrenim; bazı vekil alımlarda diğer lise mezunları için hafızlık belgesi koşulu olabilir.",
+    "kpss": "Din hizmetlerinde öğrenim düzeyine göre DHBT puan türü ve Diyanet sözlü/uygulamalı sınavı uygulanır.",
+    "ordinaryRequirements": [
+      "Diyanet Atama ve Yer Değiştirme Yönetmeliği ile 657 sayılı Kanunun genel şartlarını taşımak.",
+      "İlgili kontenjan grubunun dinî öğrenim, hafızlık ve mezuniyet koşullarını karşılamak.",
+      "İlgili öğrenim düzeyi için KPSS-DHBT puan türü ve taban puanını sağlamak.",
+      "Sözlü/uygulamalı sınavda Kur'an-ı Kerim, tecvid, ezber, temel dinî bilgiler ve hitabet ölçütlerini karşılamak.",
+      "Diyanet Akademisi mesleki eğitim ve adaylık şartlarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "İmam-hatip, müezzin-kayyım, vaiz ve Kur'an kursu öğreticisi kadrolarının mezuniyet ve yeterlik koşulları aynı değildir.",
+      "2026 merkezi aday din görevlisi alımında imam-hatip ve Kur'an kursu öğreticisi kontenjanları vardı; müezzin-kayyım ve vaizlik için ayrı ilan/atama yolu kontrol edilmelidir.",
+      "Vaizlik ve din hizmetleri uzmanlığı bazı durumlarda kurum içi hizmet, ihtisas kursu ve görevde yükselme koşullarına bağlıdır."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma ve öğrenim belgesi",
+        "where": "e-Devlet mezun belgesi / okul",
+        "note": "Kontenjan grubuna uygun dinî öğrenim."
+      },
+      {
+        "name": "KPSS-DHBT sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili öğrenim düzeyi puan türü."
+      },
+      {
+        "name": "Hafızlık belgesi (kontenjan isterse)",
+        "where": "Diyanet İşleri Başkanlığı veya yetkili kurum",
+        "note": "Hafız kontenjanı için."
+      },
+      {
+        "name": "Yeterlik/mesleki eğitim belgeleri",
+        "where": "Diyanet ve Diyanet Akademisi",
+        "note": "İlanın istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Diyanet İnsan Kaynakları duyurularından hedef unvanın ve kontenjan grubunun ilanını bul.",
+      "Mezuniyet, DHBT puan türü, hafızlık ve diğer özel şartları kontrol et.",
+      "Diyanet'in gösterdiği sınav başvuru sisteminden başvuruyu tamamla.",
+      "KPSS sıralaması sonrası sözlü/uygulamalı sınava katıl; sınav giriş belgesi ve müfredatı takip et.",
+      "Diyanet Akademisi eğitimini ve atama işlemlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS-DHBT sıralaması",
+        "detail": "İlgili öğrenim düzeyi ve kontenjan grubuna göre adaylar sıralanır."
+      },
+      {
+        "name": "Sözlü/uygulamalı sınav",
+        "detail": "Kur'an-ı Kerim, tecvid, ezber, temel dinî bilgiler ve hitabet gibi ölçütler değerlendirilir."
+      },
+      {
+        "name": "Diyanet Akademisi eğitimi",
+        "detail": "Aday din görevlileri mesleki eğitime alınır; başarı ve atama süreci tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Diyanet taşra teşkilatı camileri ve vekil görevlendirme yapılan camiler."
+      ],
+      "schedule": "İbadet vakitleri, kurs takvimi, özel günler ve cemaat/öğrenci hizmetleri çalışma düzenini etkiler.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Vakitlere bağlı çalışma, ses/tilavet yeterliği, cemaat iletişimi ve nöbet.",
+      "responsibilities": [
+        "Ezan, kamet, namaz düzeni, cami hizmetleri ve müftülükçe verilen görevler.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Diyanet 2026 aday din görevlisi alımı – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260414.pdf",
+        "why": "3.209 imam-hatip ve Kur'an kursu öğreticisi için KPSS-DHBT, öğrenim grupları ve sözlü sınav örneği."
+      },
+      {
+        "name": "Diyanet Atama ve Yer Değiştirme Yönetmeliği",
+        "url": "https://hukukmusavirligi.diyanet.gov.tr/Documents/Diyanet%20%C4%B0%C5%9Fleri%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Atama%20ve%20Yer%20De%C4%9Fi%C5%9Ftirme%20Y%C3%B6netmeli%C4%9Fi%20%282004%29.pdf",
+        "why": "Din görevlisi kadrolarının eğitim, yeterlik ve atama şartları."
+      },
+      {
+        "name": "633 sayılı Diyanet İşleri Başkanlığı Kanunu",
+        "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=633&MevzuatTertip=5&MevzuatTur=1",
+        "why": "Sözleşmeli din görevlisi ve Diyanet Akademisi süreçleri."
+      },
+      {
+        "name": "Diyanet İnsan Kaynakları",
+        "url": "https://insankaynaklari.diyanet.gov.tr/",
+        "why": "Güncel personel ve sınav duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-166": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Vaiz; Dinî rehberlik, vaaz ve irşat, toplumsal din hizmetleri, eğitim ve danışmanlık. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Diyanet İşleri Başkanlığı aday din görevlisi temini, DHBT ve sözlü sınav/Diyanet Akademisi",
+    "education": "Dört yıllık dinî yükseköğrenim, ilgili ihtisas kursu ve kurum içi hizmet süresi gibi özel şartlar; Diyanet'in güncel ilan/yönetmeliği belirleyicidir.",
+    "kpss": "Din hizmetlerinde öğrenim düzeyine göre DHBT puan türü ve Diyanet sözlü/uygulamalı sınavı uygulanır.",
+    "ordinaryRequirements": [
+      "Diyanet Atama ve Yer Değiştirme Yönetmeliği ile 657 sayılı Kanunun genel şartlarını taşımak.",
+      "İlgili kontenjan grubunun dinî öğrenim, hafızlık ve mezuniyet koşullarını karşılamak.",
+      "İlgili öğrenim düzeyi için KPSS-DHBT puan türü ve taban puanını sağlamak.",
+      "Sözlü/uygulamalı sınavda Kur'an-ı Kerim, tecvid, ezber, temel dinî bilgiler ve hitabet ölçütlerini karşılamak.",
+      "Diyanet Akademisi mesleki eğitim ve adaylık şartlarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "İmam-hatip, müezzin-kayyım, vaiz ve Kur'an kursu öğreticisi kadrolarının mezuniyet ve yeterlik koşulları aynı değildir.",
+      "2026 merkezi aday din görevlisi alımında imam-hatip ve Kur'an kursu öğreticisi kontenjanları vardı; müezzin-kayyım ve vaizlik için ayrı ilan/atama yolu kontrol edilmelidir.",
+      "Vaizlik ve din hizmetleri uzmanlığı bazı durumlarda kurum içi hizmet, ihtisas kursu ve görevde yükselme koşullarına bağlıdır."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma ve öğrenim belgesi",
+        "where": "e-Devlet mezun belgesi / okul",
+        "note": "Kontenjan grubuna uygun dinî öğrenim."
+      },
+      {
+        "name": "KPSS-DHBT sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili öğrenim düzeyi puan türü."
+      },
+      {
+        "name": "Hafızlık belgesi (kontenjan isterse)",
+        "where": "Diyanet İşleri Başkanlığı veya yetkili kurum",
+        "note": "Hafız kontenjanı için."
+      },
+      {
+        "name": "Yeterlik/mesleki eğitim belgeleri",
+        "where": "Diyanet ve Diyanet Akademisi",
+        "note": "İlanın istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Diyanet İnsan Kaynakları duyurularından hedef unvanın ve kontenjan grubunun ilanını bul.",
+      "Mezuniyet, DHBT puan türü, hafızlık ve diğer özel şartları kontrol et.",
+      "Diyanet'in gösterdiği sınav başvuru sisteminden başvuruyu tamamla.",
+      "KPSS sıralaması sonrası sözlü/uygulamalı sınava katıl; sınav giriş belgesi ve müfredatı takip et.",
+      "Diyanet Akademisi eğitimini ve atama işlemlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS-DHBT sıralaması",
+        "detail": "İlgili öğrenim düzeyi ve kontenjan grubuna göre adaylar sıralanır."
+      },
+      {
+        "name": "Sözlü/uygulamalı sınav",
+        "detail": "Kur'an-ı Kerim, tecvid, ezber, temel dinî bilgiler ve hitabet gibi ölçütler değerlendirilir."
+      },
+      {
+        "name": "Diyanet Akademisi eğitimi",
+        "detail": "Aday din görevlileri mesleki eğitime alınır; başarı ve atama süreci tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İl/ilçe müftülükleri",
+        "camiler",
+        "ceza infaz kurumları ve hastaneler."
+      ],
+      "schedule": "İbadet vakitleri, kurs takvimi, özel günler ve cemaat/öğrenci hizmetleri çalışma düzenini etkiler.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Toplumsal hassasiyet, yoğun hazırlık, farklı gruplara hitap ve kurum içi görevlendirme.",
+      "responsibilities": [
+        "Dinî rehberlik, vaaz ve irşat, toplumsal din hizmetleri, eğitim ve danışmanlık.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Diyanet 2026 aday din görevlisi alımı – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260414.pdf",
+        "why": "3.209 imam-hatip ve Kur'an kursu öğreticisi için KPSS-DHBT, öğrenim grupları ve sözlü sınav örneği."
+      },
+      {
+        "name": "Diyanet Atama ve Yer Değiştirme Yönetmeliği",
+        "url": "https://hukukmusavirligi.diyanet.gov.tr/Documents/Diyanet%20%C4%B0%C5%9Fleri%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Atama%20ve%20Yer%20De%C4%9Fi%C5%9Ftirme%20Y%C3%B6netmeli%C4%9Fi%20%282004%29.pdf",
+        "why": "Din görevlisi kadrolarının eğitim, yeterlik ve atama şartları."
+      },
+      {
+        "name": "633 sayılı Diyanet İşleri Başkanlığı Kanunu",
+        "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=633&MevzuatTertip=5&MevzuatTur=1",
+        "why": "Sözleşmeli din görevlisi ve Diyanet Akademisi süreçleri."
+      },
+      {
+        "name": "Diyanet İnsan Kaynakları",
+        "url": "https://insankaynaklari.diyanet.gov.tr/",
+        "why": "Güncel personel ve sınav duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-167": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Kur'an kursu öğreticisi; Kur'an-ı Kerim, temel dinî bilgiler ve ilgili programların öğretimi; yaş grubuna uygun eğitim planlama. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Diyanet İşleri Başkanlığı aday din görevlisi temini, DHBT ve sözlü sınav/Diyanet Akademisi",
+    "education": "Diyanet ilanındaki kontenjan grubuna göre İlahiyat lisans/ön lisans, İmam Hatip Lisesi ve hafızlık koşulları; DHBT puanı gerekir.",
+    "kpss": "Din hizmetlerinde öğrenim düzeyine göre DHBT puan türü ve Diyanet sözlü/uygulamalı sınavı uygulanır.",
+    "ordinaryRequirements": [
+      "Diyanet Atama ve Yer Değiştirme Yönetmeliği ile 657 sayılı Kanunun genel şartlarını taşımak.",
+      "İlgili kontenjan grubunun dinî öğrenim, hafızlık ve mezuniyet koşullarını karşılamak.",
+      "İlgili öğrenim düzeyi için KPSS-DHBT puan türü ve taban puanını sağlamak.",
+      "Sözlü/uygulamalı sınavda Kur'an-ı Kerim, tecvid, ezber, temel dinî bilgiler ve hitabet ölçütlerini karşılamak.",
+      "Diyanet Akademisi mesleki eğitim ve adaylık şartlarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "İmam-hatip, müezzin-kayyım, vaiz ve Kur'an kursu öğreticisi kadrolarının mezuniyet ve yeterlik koşulları aynı değildir.",
+      "2026 merkezi aday din görevlisi alımında imam-hatip ve Kur'an kursu öğreticisi kontenjanları vardı; müezzin-kayyım ve vaizlik için ayrı ilan/atama yolu kontrol edilmelidir.",
+      "Vaizlik ve din hizmetleri uzmanlığı bazı durumlarda kurum içi hizmet, ihtisas kursu ve görevde yükselme koşullarına bağlıdır."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma ve öğrenim belgesi",
+        "where": "e-Devlet mezun belgesi / okul",
+        "note": "Kontenjan grubuna uygun dinî öğrenim."
+      },
+      {
+        "name": "KPSS-DHBT sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili öğrenim düzeyi puan türü."
+      },
+      {
+        "name": "Hafızlık belgesi (kontenjan isterse)",
+        "where": "Diyanet İşleri Başkanlığı veya yetkili kurum",
+        "note": "Hafız kontenjanı için."
+      },
+      {
+        "name": "Yeterlik/mesleki eğitim belgeleri",
+        "where": "Diyanet ve Diyanet Akademisi",
+        "note": "İlanın istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Diyanet İnsan Kaynakları duyurularından hedef unvanın ve kontenjan grubunun ilanını bul.",
+      "Mezuniyet, DHBT puan türü, hafızlık ve diğer özel şartları kontrol et.",
+      "Diyanet'in gösterdiği sınav başvuru sisteminden başvuruyu tamamla.",
+      "KPSS sıralaması sonrası sözlü/uygulamalı sınava katıl; sınav giriş belgesi ve müfredatı takip et.",
+      "Diyanet Akademisi eğitimini ve atama işlemlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS-DHBT sıralaması",
+        "detail": "İlgili öğrenim düzeyi ve kontenjan grubuna göre adaylar sıralanır."
+      },
+      {
+        "name": "Sözlü/uygulamalı sınav",
+        "detail": "Kur'an-ı Kerim, tecvid, ezber, temel dinî bilgiler ve hitabet gibi ölçütler değerlendirilir."
+      },
+      {
+        "name": "Diyanet Akademisi eğitimi",
+        "detail": "Aday din görevlileri mesleki eğitime alınır; başarı ve atama süreci tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Diyanet Kur'an kursları",
+        "4-6 yaş grubu kursları ve hafızlık eğitim merkezleri."
+      ],
+      "schedule": "İbadet vakitleri, kurs takvimi, özel günler ve cemaat/öğrenci hizmetleri çalışma düzenini etkiler.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Öğrenci seviyeleri, aile iletişimi, eğitim hazırlığı ve hafızlık programının yoğunluğu.",
+      "responsibilities": [
+        "Kur'an-ı Kerim, temel dinî bilgiler ve ilgili programların öğretimi; yaş grubuna uygun eğitim planlama.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Diyanet 2026 aday din görevlisi alımı – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260414.pdf",
+        "why": "3.209 imam-hatip ve Kur'an kursu öğreticisi için KPSS-DHBT, öğrenim grupları ve sözlü sınav örneği."
+      },
+      {
+        "name": "Diyanet Atama ve Yer Değiştirme Yönetmeliği",
+        "url": "https://hukukmusavirligi.diyanet.gov.tr/Documents/Diyanet%20%C4%B0%C5%9Fleri%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Atama%20ve%20Yer%20De%C4%9Fi%C5%9Ftirme%20Y%C3%B6netmeli%C4%9Fi%20%282004%29.pdf",
+        "why": "Din görevlisi kadrolarının eğitim, yeterlik ve atama şartları."
+      },
+      {
+        "name": "633 sayılı Diyanet İşleri Başkanlığı Kanunu",
+        "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=633&MevzuatTertip=5&MevzuatTur=1",
+        "why": "Sözleşmeli din görevlisi ve Diyanet Akademisi süreçleri."
+      },
+      {
+        "name": "Diyanet İnsan Kaynakları",
+        "url": "https://insankaynaklari.diyanet.gov.tr/",
+        "why": "Güncel personel ve sınav duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
+  },
+  "kh-168": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Kültür Bakanlığı, GSB, İŞKUR ve Diyanet'in 2026 duyuruları ve ilgili yönetmelikler kontrol edildi",
+    "summary": "Din hizmetleri uzmanı; Din hizmetleri politika ve programları, eğitim içeriği, mevzuat, araştırma, raporlama ve kurum içi danışmanlık. İstihdam şekli ve günlük görev kapsamı ilgili kamu kurumunun ilanı ve mesleki mevzuatına göre belirlenir.",
+    "entryType": "Diyanet İşleri Başkanlığı aday din görevlisi temini, DHBT ve sözlü sınav/Diyanet Akademisi",
+    "education": "İlahiyat veya ilgili dört yıllık dinî yükseköğrenim ve Diyanet'in görevde yükselme/atama mevzuatındaki hizmet ve sınav koşulları.",
+    "kpss": "Din hizmetlerinde öğrenim düzeyine göre DHBT puan türü ve Diyanet sözlü/uygulamalı sınavı uygulanır.",
+    "ordinaryRequirements": [
+      "Diyanet Atama ve Yer Değiştirme Yönetmeliği ile 657 sayılı Kanunun genel şartlarını taşımak.",
+      "İlgili kontenjan grubunun dinî öğrenim, hafızlık ve mezuniyet koşullarını karşılamak.",
+      "İlgili öğrenim düzeyi için KPSS-DHBT puan türü ve taban puanını sağlamak.",
+      "Sözlü/uygulamalı sınavda Kur'an-ı Kerim, tecvid, ezber, temel dinî bilgiler ve hitabet ölçütlerini karşılamak.",
+      "Diyanet Akademisi mesleki eğitim ve adaylık şartlarını tamamlamak."
+    ],
+    "specialRequirements": [
+      "İmam-hatip, müezzin-kayyım, vaiz ve Kur'an kursu öğreticisi kadrolarının mezuniyet ve yeterlik koşulları aynı değildir.",
+      "2026 merkezi aday din görevlisi alımında imam-hatip ve Kur'an kursu öğreticisi kontenjanları vardı; müezzin-kayyım ve vaizlik için ayrı ilan/atama yolu kontrol edilmelidir.",
+      "Vaizlik ve din hizmetleri uzmanlığı bazı durumlarda kurum içi hizmet, ihtisas kursu ve görevde yükselme koşullarına bağlıdır."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "e-Devlet / T.C. kimlik kartı",
+        "note": "Başvuru."
+      },
+      {
+        "name": "Diploma ve öğrenim belgesi",
+        "where": "e-Devlet mezun belgesi / okul",
+        "note": "Kontenjan grubuna uygun dinî öğrenim."
+      },
+      {
+        "name": "KPSS-DHBT sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili öğrenim düzeyi puan türü."
+      },
+      {
+        "name": "Hafızlık belgesi (kontenjan isterse)",
+        "where": "Diyanet İşleri Başkanlığı veya yetkili kurum",
+        "note": "Hafız kontenjanı için."
+      },
+      {
+        "name": "Yeterlik/mesleki eğitim belgeleri",
+        "where": "Diyanet ve Diyanet Akademisi",
+        "note": "İlanın istediği aşamada."
+      }
+    ],
+    "applicationSteps": [
+      "Diyanet İnsan Kaynakları duyurularından hedef unvanın ve kontenjan grubunun ilanını bul.",
+      "Mezuniyet, DHBT puan türü, hafızlık ve diğer özel şartları kontrol et.",
+      "Diyanet'in gösterdiği sınav başvuru sisteminden başvuruyu tamamla.",
+      "KPSS sıralaması sonrası sözlü/uygulamalı sınava katıl; sınav giriş belgesi ve müfredatı takip et.",
+      "Diyanet Akademisi eğitimini ve atama işlemlerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS-DHBT sıralaması",
+        "detail": "İlgili öğrenim düzeyi ve kontenjan grubuna göre adaylar sıralanır."
+      },
+      {
+        "name": "Sözlü/uygulamalı sınav",
+        "detail": "Kur'an-ı Kerim, tecvid, ezber, temel dinî bilgiler ve hitabet gibi ölçütler değerlendirilir."
+      },
+      {
+        "name": "Diyanet Akademisi eğitimi",
+        "detail": "Aday din görevlileri mesleki eğitime alınır; başarı ve atama süreci tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Diyanet merkez/taşra teşkilatı",
+        "eğitim merkezleri ve uzmanlık birimleri."
+      ],
+      "schedule": "İbadet vakitleri, kurs takvimi, özel günler ve cemaat/öğrenci hizmetleri çalışma düzenini etkiler.",
+      "easy": "Görev planı, ekip koordinasyonu ve standart çalışma prosedürleri oturdukça günlük iş akışı düzenlenir.",
+      "hard": "Mevzuat, eğitim ve saha ihtiyaçlarını bir arada değerlendirme; kurum içi koordinasyon.",
+      "responsibilities": [
+        "Din hizmetleri politika ve programları, eğitim içeriği, mevzuat, araştırma, raporlama ve kurum içi danışmanlık.",
+        "Görev ve yetki sınırları ile iş güvenliği kurallarına uymak.",
+        "Kamu malı, eser, ekipman veya hizmet alanını korumak.",
+        "Kayıt, rapor ve kurum talimatlarını zamanında yerine getirmek."
+      ]
+    },
+    "limits": [
+      "İstihdam statüsü, görev tanımı ve mesleki yetki ilgili kurum mevzuatı ve ilanıyla belirlenir.",
+      "Geçici/vekil görevlendirme, sürekli işçi veya 4/B sözleşmeli personel statüsü kadrolu memuriyetle aynı değildir."
+    ],
+    "preparation": [
+      "İlgili kurumun ilan ve mevzuatını takip et.",
+      "Diploma, mesleki belge, portfolyo veya İŞKUR statü belgelerini erkenden hazırla.",
+      "Sınav varsa ilgili alanın uygulama ve sözlü değerlendirmesine hazırlan.",
+      "Görev yeri, vardiya, fiziksel iş ve sözleşme süresini başvurmadan önce değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Diyanet 2026 aday din görevlisi alımı – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260414.pdf",
+        "why": "3.209 imam-hatip ve Kur'an kursu öğreticisi için KPSS-DHBT, öğrenim grupları ve sözlü sınav örneği."
+      },
+      {
+        "name": "Diyanet Atama ve Yer Değiştirme Yönetmeliği",
+        "url": "https://hukukmusavirligi.diyanet.gov.tr/Documents/Diyanet%20%C4%B0%C5%9Fleri%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Atama%20ve%20Yer%20De%C4%9Fi%C5%9Ftirme%20Y%C3%B6netmeli%C4%9Fi%20%282004%29.pdf",
+        "why": "Din görevlisi kadrolarının eğitim, yeterlik ve atama şartları."
+      },
+      {
+        "name": "633 sayılı Diyanet İşleri Başkanlığı Kanunu",
+        "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=633&MevzuatTertip=5&MevzuatTur=1",
+        "why": "Sözleşmeli din görevlisi ve Diyanet Akademisi süreçleri."
+      },
+      {
+        "name": "Diyanet İnsan Kaynakları",
+        "url": "https://insankaynaklari.diyanet.gov.tr/",
+        "why": "Güncel personel ve sınav duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu mesleklerde KPSS şart mı?",
+        "a": "Kültür ve spor kadrolarında ilana göre KPSS ve uygulama sınavı; kamu işçilerinde İŞKUR; din hizmetlerinde DHBT ve Diyanet sınavı kullanılabilir."
+      },
+      {
+        "q": "Sertifika veya deneyim şart mı?",
+        "a": "Mesleğe göre değişir. Restorasyon, antrenörlük, şoförlük, operatörlük ve bazı din hizmetlerinde özel belge gerekebilir."
+      },
+      {
+        "q": "Geçici işçi ile sürekli işçi aynı mı?",
+        "a": "Hayır. İstihdam süresi ve özlük koşulları farklıdır; İŞKUR ilanındaki statü esas alınır."
+      }
+    ]
   }
 }
