@@ -6875,5 +6875,2274 @@
         "a": "Mesleki yetki sınırları mevzuatla belirlenir; ancak birim ve kurumun iş akışı günlük görev dağılımını etkileyebilir."
       }
     ]
+  },
+  "kh-048": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "MEB 2026 Millî Eğitim Akademisi duyuruları ve alan kaynak program ilkeleri kontrol edildi",
+    "summary": "Sınıf öğretmeni; İlkokul düzeyinde Türkçe, matematik, hayat bilgisi, fen ve sosyal öğrenme alanlarını bütüncül biçimde öğretmek. Kamu öğretmenliği atamasında alan, diploma ve hazırlık eğitimi koşulları MEB'in güncel alan listesi ve ilgili yıl duyurusuna göre belirlenir.",
+    "entryType": "MEB-AGS sonrası Millî Eğitim Akademisi hazırlık eğitimi ve başarıyla tamamlama süreci",
+    "education": "Sınıf Öğretmenliği lisans programı veya Talim ve Terbiye Kurulu kaynak program listesinde kabul edilen diploma gerekir.",
+    "kpss": "Öğretmen adaylarının yeni sistemde MEB-AGS puanı ve alan bazlı kontenjanla Millî Eğitim Akademisi hazırlık eğitimine seçilmesi esastır. 2026 Kasım duyurusunda başvurulan alan için en az 50 MEB-AGS puanı şartı açıklanmıştır. Eski KPSS/ÖABT atama yöntemini yeni dönem için otomatik varsayma.",
+    "ordinaryRequirements": [
+      "İlgili öğretmenlik alanına kaynak teşkil eden lisans programından mezun olmak veya MEB'in kabul ettiği denk program koşulunu sağlamak.",
+      "Başvurulan alan için ilgili yıl MEB-AGS puan türü ve taban puanını sağlamak.",
+      "MEB'in hazırlık eğitimi duyurusunda yer alan genel öğretmenlik ve kamu görevi şartlarını taşımak.",
+      "Mezuniyet programının Talim ve Terbiye Kurulu kaynak program/alan listesinde uygun olması.",
+      "Başvuru, belge ve güvenlik soruşturması süreçlerini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Alanlar arası diploma eşleştirmesi çok önemlidir; yalnızca bölüm adının benzemesi başvuru hakkı vermez.",
+      "2026 duyurusunda alan bazında kontenjan, asıl/yedek sıralaması ve MEB-AGS puan üstünlüğü uygulanmıştır; sonraki yılın kontenjanı ve barajı değişebilir.",
+      "Öğretmenlik alanı birden fazla programa kaynak olabiliyorsa aday yalnızca bir alan için başvurabilir.",
+      "Millî Eğitim Akademisi hazırlık eğitimini başarıyla tamamlamak ve ilgili atama/yerleştirme sürecini izlemek gerekir."
+    ],
+    "documents": [
+      {
+        "name": "Lisans diploması/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi veya üniversite",
+        "note": "Alan kaynak programı koşulunu kanıtlar."
+      },
+      {
+        "name": "MEB-AGS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili alanın puan türü ve yıl şartı."
+      },
+      {
+        "name": "Denklik veya kaynak program belgesi (gerekiyorsa)",
+        "where": "YÖK / üniversite / il millî eğitim müdürlüğü",
+        "note": "Başvuru sisteminde mezuniyet bulunmuyorsa duyurudaki düzeltme süreci izlenir."
+      },
+      {
+        "name": "Kimlik ve güncel iletişim bilgileri",
+        "where": "e-Devlet ve MERNİS",
+        "note": "Güvenlik araştırması ve elektronik başvuru için."
+      },
+      {
+        "name": "Sağlık, askerlik ve adli sicil beyanı",
+        "where": "Başvuru formu; kayıt aşamasında kurumun belirttiği belgeler",
+        "note": "2026 duyurusunda ilk başvuruda beyan, kayıt sırasında belge kontrolü uygulanmıştır."
+      }
+    ],
+    "applicationSteps": [
+      "MEB'in öğretmenlik alanlarına kaynak teşkil eden programlar listesini aç ve diplomanı alanla eşleştir.",
+      "İlgili yıl MEB-AGS sınavına başvur; alanın için gereken puan türünü kontrol et.",
+      "MEB'in Millî Eğitim Akademisi hazırlık eğitimi kontenjan ve başvuru duyurusunu takip et.",
+      "e-Devlet ile akademibasvuru.meb.gov.tr sistemine gir; tek bir alan seçerek başvur.",
+      "Mezuniyet ve denklik belgelerini yükle, seçtiğin il/ilçe millî eğitim müdürlüğü onayını sistemden takip et.",
+      "Puan sıralaması, asıl/yedek listesi ve eğitim merkezi yerleştirmesini takip et.",
+      "Hazırlık eğitimini başarıyla tamamla; atama ve göreve başlama aşamalarını MEB duyurularından izle."
+    ],
+    "examStages": [
+      {
+        "name": "MEB-AGS",
+        "detail": "İlgili öğretmenlik alanı için puan türü ve sınav içeriği ÖSYM kılavuzunda belirlenir."
+      },
+      {
+        "name": "Akademi hazırlık eğitimine seçilme",
+        "detail": "2026 örneğinde alan bazında MEB-AGS puan üstünlüğü, kontenjan ve asıl/yedek listesi uygulanmıştır."
+      },
+      {
+        "name": "Hazırlık eğitimi",
+        "detail": "Eğitim ve uygulama merkezinde mesleki hazırlık, uygulama ve değerlendirme süreçleri yürütülür."
+      },
+      {
+        "name": "Başarı ve atama",
+        "detail": "Eğitim başarıyla tamamlandıktan sonra ilgili mevzuat ve kontenjana göre atama süreci işler."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İlkokul sınıfları",
+        "destek eğitim ve okul rehberlik iş birliği."
+      ],
+      "schedule": "Okulun ders çizelgesi ve eğitim-öğretim takvimine bağlıdır; ders dışı hazırlık, kurul, veli görüşmesi ve nöbet görevleri olabilir.",
+      "easy": "Yıllık plan, kazanım takibi, materyal hazırlığı ve sınıf rutinleri oturdukça öğretim süreci daha sistemli yürür.",
+      "hard": "Sınıf yönetimi, farklı öğrenme hızları, veli iletişimi ve çok yönlü ders hazırlığı.",
+      "responsibilities": [
+        "İlkokul düzeyinde Türkçe, matematik, hayat bilgisi, fen ve sosyal öğrenme alanlarını bütüncül biçimde öğretmek.",
+        "Öğrencilerin güvenliğini ve gelişimini gözetmek.",
+        "Ölçme-değerlendirme, kayıt ve veli iletişimini mevzuata uygun yürütmek.",
+        "Eşitlik, kapsayıcılık, mesleki etik ve kişisel veri gizliliğini korumak."
+      ]
+    },
+    "limits": [
+      "Öğretmenlik alanına atama ve diploma eşleştirmesi MEB/Talim ve Terbiye Kurulu kararlarıyla belirlenir; farklı branşların alan koşulları birbirinin yerine geçmez.",
+      "Akademi hazırlık eğitimine seçilmek, eğitimi başarıyla tamamlama ve atama koşullarını ortadan kaldırmaz."
+    ],
+    "preparation": [
+      "MEB-AGS alan puan türü ve konu dağılımını incele.",
+      "Diplomanın kaynak program/alan uygunluğunu başvuru döneminden önce kontrol et.",
+      "Öğretim yöntemleri, sınıf yönetimi, ölçme-değerlendirme ve çocuk/ergen gelişimi konularını geliştir.",
+      "Alanına uygun ders planı, materyal ve uygulama örnekleri hazırla.",
+      "Akademi başvuru ve yerleştirme duyurularını resmî MEB sayfalarından izle."
+    ],
+    "officialSources": [
+      {
+        "name": "MEB 2026 Millî Eğitim Akademisi 15 bin öğretmen adayı duyurusu",
+        "url": "https://meb.gov.tr/hazirlik-egitimine-alinacak-15-bin-ogretmen-adayi-icin-alan-bazinda-kontenjan-dagilimi-belli-oldu/haber/42684/tr",
+        "why": "2026 MEB-AGS, alan kontenjanı, 50 puan ve Akademi başvuru süreci."
+      },
+      {
+        "name": "MEB Personel Genel Müdürlüğü – 2026 hazırlık eğitimi duyurusu",
+        "url": "https://personel.meb.gov.tr/www/milli-egitim-akademisi-ogretmenlik-meslegine-hazirlik-egitimi-basvuru-ve-kayit-duyurusu-kasim-2026/icerik/1785/tr",
+        "why": "Öğretmen adaylarının alan ve başvuru şartları."
+      },
+      {
+        "name": "MEB Akademi başvuru sistemi",
+        "url": "https://akademibasvuru.meb.gov.tr/basvurugiris.aspx",
+        "why": "Hazırlık eğitimi elektronik başvuru ekranı."
+      },
+      {
+        "name": "Talim ve Terbiye Kurulu Başkanlığı",
+        "url": "https://ttkb.meb.gov.tr/",
+        "why": "Öğretmenlik alanlarına kaynak teşkil eden programlar ve alan kararları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "MEB-AGS sınav takvimi ve sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Öğretmen olmak için artık KPSS mi MEB-AGS mi?",
+        "a": "Yeni Millî Eğitim Akademisi hazırlık eğitimi yolunda MEB-AGS kullanılıyor. Dönem ve istihdam statüsüne göre güncel MEB duyurusu esas alınmalıdır."
+      },
+      {
+        "q": "Her bölüm mezunu öğretmen olabilir mi?",
+        "a": "Hayır. Diploma programının ilgili öğretmenlik alanına kaynak teşkil etmesi ve MEB'in alan koşulunu karşılaması gerekir."
+      },
+      {
+        "q": "50 MEB-AGS puanı atama garantisi mi?",
+        "a": "Hayır. Bu 2026 duyurusundaki asgari başvuru eşiğidir; alan kontenjanı ve puan sıralaması belirleyicidir."
+      }
+    ]
+  },
+  "kh-049": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "MEB 2026 Millî Eğitim Akademisi duyuruları ve alan kaynak program ilkeleri kontrol edildi",
+    "summary": "Okul öncesi öğretmeni; Okul öncesi çocukların gelişimini destekleyen oyun, dil, sosyal-duygusal, motor ve bilişsel etkinlikleri planlamak. Kamu öğretmenliği atamasında alan, diploma ve hazırlık eğitimi koşulları MEB'in güncel alan listesi ve ilgili yıl duyurusuna göre belirlenir.",
+    "entryType": "MEB-AGS sonrası Millî Eğitim Akademisi hazırlık eğitimi ve başarıyla tamamlama süreci",
+    "education": "Okul Öncesi Öğretmenliği lisans programı veya yürürlükteki kaynak program listesinde kabul edilen diploma gerekir.",
+    "kpss": "Öğretmen adaylarının yeni sistemde MEB-AGS puanı ve alan bazlı kontenjanla Millî Eğitim Akademisi hazırlık eğitimine seçilmesi esastır. 2026 Kasım duyurusunda başvurulan alan için en az 50 MEB-AGS puanı şartı açıklanmıştır. Eski KPSS/ÖABT atama yöntemini yeni dönem için otomatik varsayma.",
+    "ordinaryRequirements": [
+      "İlgili öğretmenlik alanına kaynak teşkil eden lisans programından mezun olmak veya MEB'in kabul ettiği denk program koşulunu sağlamak.",
+      "Başvurulan alan için ilgili yıl MEB-AGS puan türü ve taban puanını sağlamak.",
+      "MEB'in hazırlık eğitimi duyurusunda yer alan genel öğretmenlik ve kamu görevi şartlarını taşımak.",
+      "Mezuniyet programının Talim ve Terbiye Kurulu kaynak program/alan listesinde uygun olması.",
+      "Başvuru, belge ve güvenlik soruşturması süreçlerini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Alanlar arası diploma eşleştirmesi çok önemlidir; yalnızca bölüm adının benzemesi başvuru hakkı vermez.",
+      "2026 duyurusunda alan bazında kontenjan, asıl/yedek sıralaması ve MEB-AGS puan üstünlüğü uygulanmıştır; sonraki yılın kontenjanı ve barajı değişebilir.",
+      "Öğretmenlik alanı birden fazla programa kaynak olabiliyorsa aday yalnızca bir alan için başvurabilir.",
+      "Millî Eğitim Akademisi hazırlık eğitimini başarıyla tamamlamak ve ilgili atama/yerleştirme sürecini izlemek gerekir."
+    ],
+    "documents": [
+      {
+        "name": "Lisans diploması/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi veya üniversite",
+        "note": "Alan kaynak programı koşulunu kanıtlar."
+      },
+      {
+        "name": "MEB-AGS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili alanın puan türü ve yıl şartı."
+      },
+      {
+        "name": "Denklik veya kaynak program belgesi (gerekiyorsa)",
+        "where": "YÖK / üniversite / il millî eğitim müdürlüğü",
+        "note": "Başvuru sisteminde mezuniyet bulunmuyorsa duyurudaki düzeltme süreci izlenir."
+      },
+      {
+        "name": "Kimlik ve güncel iletişim bilgileri",
+        "where": "e-Devlet ve MERNİS",
+        "note": "Güvenlik araştırması ve elektronik başvuru için."
+      },
+      {
+        "name": "Sağlık, askerlik ve adli sicil beyanı",
+        "where": "Başvuru formu; kayıt aşamasında kurumun belirttiği belgeler",
+        "note": "2026 duyurusunda ilk başvuruda beyan, kayıt sırasında belge kontrolü uygulanmıştır."
+      }
+    ],
+    "applicationSteps": [
+      "MEB'in öğretmenlik alanlarına kaynak teşkil eden programlar listesini aç ve diplomanı alanla eşleştir.",
+      "İlgili yıl MEB-AGS sınavına başvur; alanın için gereken puan türünü kontrol et.",
+      "MEB'in Millî Eğitim Akademisi hazırlık eğitimi kontenjan ve başvuru duyurusunu takip et.",
+      "e-Devlet ile akademibasvuru.meb.gov.tr sistemine gir; tek bir alan seçerek başvur.",
+      "Mezuniyet ve denklik belgelerini yükle, seçtiğin il/ilçe millî eğitim müdürlüğü onayını sistemden takip et.",
+      "Puan sıralaması, asıl/yedek listesi ve eğitim merkezi yerleştirmesini takip et.",
+      "Hazırlık eğitimini başarıyla tamamla; atama ve göreve başlama aşamalarını MEB duyurularından izle."
+    ],
+    "examStages": [
+      {
+        "name": "MEB-AGS",
+        "detail": "İlgili öğretmenlik alanı için puan türü ve sınav içeriği ÖSYM kılavuzunda belirlenir."
+      },
+      {
+        "name": "Akademi hazırlık eğitimine seçilme",
+        "detail": "2026 örneğinde alan bazında MEB-AGS puan üstünlüğü, kontenjan ve asıl/yedek listesi uygulanmıştır."
+      },
+      {
+        "name": "Hazırlık eğitimi",
+        "detail": "Eğitim ve uygulama merkezinde mesleki hazırlık, uygulama ve değerlendirme süreçleri yürütülür."
+      },
+      {
+        "name": "Başarı ve atama",
+        "detail": "Eğitim başarıyla tamamlandıktan sonra ilgili mevzuat ve kontenjana göre atama süreci işler."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Anaokulu",
+        "anasınıfı ve okul öncesi eğitim kurumları."
+      ],
+      "schedule": "Okulun ders çizelgesi ve eğitim-öğretim takvimine bağlıdır; ders dışı hazırlık, kurul, veli görüşmesi ve nöbet görevleri olabilir.",
+      "easy": "Yıllık plan, kazanım takibi, materyal hazırlığı ve sınıf rutinleri oturdukça öğretim süreci daha sistemli yürür.",
+      "hard": "Küçük yaş grubu güvenliği, aile iletişimi, gelişim farklılıkları ve sürekli etkinlik planlaması.",
+      "responsibilities": [
+        "Okul öncesi çocukların gelişimini destekleyen oyun, dil, sosyal-duygusal, motor ve bilişsel etkinlikleri planlamak.",
+        "Öğrencilerin güvenliğini ve gelişimini gözetmek.",
+        "Ölçme-değerlendirme, kayıt ve veli iletişimini mevzuata uygun yürütmek.",
+        "Eşitlik, kapsayıcılık, mesleki etik ve kişisel veri gizliliğini korumak."
+      ]
+    },
+    "limits": [
+      "Öğretmenlik alanına atama ve diploma eşleştirmesi MEB/Talim ve Terbiye Kurulu kararlarıyla belirlenir; farklı branşların alan koşulları birbirinin yerine geçmez.",
+      "Akademi hazırlık eğitimine seçilmek, eğitimi başarıyla tamamlama ve atama koşullarını ortadan kaldırmaz."
+    ],
+    "preparation": [
+      "MEB-AGS alan puan türü ve konu dağılımını incele.",
+      "Diplomanın kaynak program/alan uygunluğunu başvuru döneminden önce kontrol et.",
+      "Öğretim yöntemleri, sınıf yönetimi, ölçme-değerlendirme ve çocuk/ergen gelişimi konularını geliştir.",
+      "Alanına uygun ders planı, materyal ve uygulama örnekleri hazırla.",
+      "Akademi başvuru ve yerleştirme duyurularını resmî MEB sayfalarından izle."
+    ],
+    "officialSources": [
+      {
+        "name": "MEB 2026 Millî Eğitim Akademisi 15 bin öğretmen adayı duyurusu",
+        "url": "https://meb.gov.tr/hazirlik-egitimine-alinacak-15-bin-ogretmen-adayi-icin-alan-bazinda-kontenjan-dagilimi-belli-oldu/haber/42684/tr",
+        "why": "2026 MEB-AGS, alan kontenjanı, 50 puan ve Akademi başvuru süreci."
+      },
+      {
+        "name": "MEB Personel Genel Müdürlüğü – 2026 hazırlık eğitimi duyurusu",
+        "url": "https://personel.meb.gov.tr/www/milli-egitim-akademisi-ogretmenlik-meslegine-hazirlik-egitimi-basvuru-ve-kayit-duyurusu-kasim-2026/icerik/1785/tr",
+        "why": "Öğretmen adaylarının alan ve başvuru şartları."
+      },
+      {
+        "name": "MEB Akademi başvuru sistemi",
+        "url": "https://akademibasvuru.meb.gov.tr/basvurugiris.aspx",
+        "why": "Hazırlık eğitimi elektronik başvuru ekranı."
+      },
+      {
+        "name": "Talim ve Terbiye Kurulu Başkanlığı",
+        "url": "https://ttkb.meb.gov.tr/",
+        "why": "Öğretmenlik alanlarına kaynak teşkil eden programlar ve alan kararları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "MEB-AGS sınav takvimi ve sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Öğretmen olmak için artık KPSS mi MEB-AGS mi?",
+        "a": "Yeni Millî Eğitim Akademisi hazırlık eğitimi yolunda MEB-AGS kullanılıyor. Dönem ve istihdam statüsüne göre güncel MEB duyurusu esas alınmalıdır."
+      },
+      {
+        "q": "Her bölüm mezunu öğretmen olabilir mi?",
+        "a": "Hayır. Diploma programının ilgili öğretmenlik alanına kaynak teşkil etmesi ve MEB'in alan koşulunu karşılaması gerekir."
+      },
+      {
+        "q": "50 MEB-AGS puanı atama garantisi mi?",
+        "a": "Hayır. Bu 2026 duyurusundaki asgari başvuru eşiğidir; alan kontenjanı ve puan sıralaması belirleyicidir."
+      }
+    ]
+  },
+  "kh-050": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "MEB 2026 Millî Eğitim Akademisi duyuruları ve alan kaynak program ilkeleri kontrol edildi",
+    "summary": "Türkçe öğretmeni; Ortaokul düzeyinde okuma, yazma, dinleme, konuşma, dil bilgisi ve metin inceleme becerilerini geliştirmek. Kamu öğretmenliği atamasında alan, diploma ve hazırlık eğitimi koşulları MEB'in güncel alan listesi ve ilgili yıl duyurusuna göre belirlenir.",
+    "entryType": "MEB-AGS sonrası Millî Eğitim Akademisi hazırlık eğitimi ve başarıyla tamamlama süreci",
+    "education": "Türkçe Öğretmenliği lisans programı veya MEB'in ilgili alan için kabul ettiği kaynak program ve pedagojik yeterlilik koşulları gerekir.",
+    "kpss": "Öğretmen adaylarının yeni sistemde MEB-AGS puanı ve alan bazlı kontenjanla Millî Eğitim Akademisi hazırlık eğitimine seçilmesi esastır. 2026 Kasım duyurusunda başvurulan alan için en az 50 MEB-AGS puanı şartı açıklanmıştır. Eski KPSS/ÖABT atama yöntemini yeni dönem için otomatik varsayma.",
+    "ordinaryRequirements": [
+      "İlgili öğretmenlik alanına kaynak teşkil eden lisans programından mezun olmak veya MEB'in kabul ettiği denk program koşulunu sağlamak.",
+      "Başvurulan alan için ilgili yıl MEB-AGS puan türü ve taban puanını sağlamak.",
+      "MEB'in hazırlık eğitimi duyurusunda yer alan genel öğretmenlik ve kamu görevi şartlarını taşımak.",
+      "Mezuniyet programının Talim ve Terbiye Kurulu kaynak program/alan listesinde uygun olması.",
+      "Başvuru, belge ve güvenlik soruşturması süreçlerini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Alanlar arası diploma eşleştirmesi çok önemlidir; yalnızca bölüm adının benzemesi başvuru hakkı vermez.",
+      "2026 duyurusunda alan bazında kontenjan, asıl/yedek sıralaması ve MEB-AGS puan üstünlüğü uygulanmıştır; sonraki yılın kontenjanı ve barajı değişebilir.",
+      "Öğretmenlik alanı birden fazla programa kaynak olabiliyorsa aday yalnızca bir alan için başvurabilir.",
+      "Millî Eğitim Akademisi hazırlık eğitimini başarıyla tamamlamak ve ilgili atama/yerleştirme sürecini izlemek gerekir."
+    ],
+    "documents": [
+      {
+        "name": "Lisans diploması/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi veya üniversite",
+        "note": "Alan kaynak programı koşulunu kanıtlar."
+      },
+      {
+        "name": "MEB-AGS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili alanın puan türü ve yıl şartı."
+      },
+      {
+        "name": "Denklik veya kaynak program belgesi (gerekiyorsa)",
+        "where": "YÖK / üniversite / il millî eğitim müdürlüğü",
+        "note": "Başvuru sisteminde mezuniyet bulunmuyorsa duyurudaki düzeltme süreci izlenir."
+      },
+      {
+        "name": "Kimlik ve güncel iletişim bilgileri",
+        "where": "e-Devlet ve MERNİS",
+        "note": "Güvenlik araştırması ve elektronik başvuru için."
+      },
+      {
+        "name": "Sağlık, askerlik ve adli sicil beyanı",
+        "where": "Başvuru formu; kayıt aşamasında kurumun belirttiği belgeler",
+        "note": "2026 duyurusunda ilk başvuruda beyan, kayıt sırasında belge kontrolü uygulanmıştır."
+      }
+    ],
+    "applicationSteps": [
+      "MEB'in öğretmenlik alanlarına kaynak teşkil eden programlar listesini aç ve diplomanı alanla eşleştir.",
+      "İlgili yıl MEB-AGS sınavına başvur; alanın için gereken puan türünü kontrol et.",
+      "MEB'in Millî Eğitim Akademisi hazırlık eğitimi kontenjan ve başvuru duyurusunu takip et.",
+      "e-Devlet ile akademibasvuru.meb.gov.tr sistemine gir; tek bir alan seçerek başvur.",
+      "Mezuniyet ve denklik belgelerini yükle, seçtiğin il/ilçe millî eğitim müdürlüğü onayını sistemden takip et.",
+      "Puan sıralaması, asıl/yedek listesi ve eğitim merkezi yerleştirmesini takip et.",
+      "Hazırlık eğitimini başarıyla tamamla; atama ve göreve başlama aşamalarını MEB duyurularından izle."
+    ],
+    "examStages": [
+      {
+        "name": "MEB-AGS",
+        "detail": "İlgili öğretmenlik alanı için puan türü ve sınav içeriği ÖSYM kılavuzunda belirlenir."
+      },
+      {
+        "name": "Akademi hazırlık eğitimine seçilme",
+        "detail": "2026 örneğinde alan bazında MEB-AGS puan üstünlüğü, kontenjan ve asıl/yedek listesi uygulanmıştır."
+      },
+      {
+        "name": "Hazırlık eğitimi",
+        "detail": "Eğitim ve uygulama merkezinde mesleki hazırlık, uygulama ve değerlendirme süreçleri yürütülür."
+      },
+      {
+        "name": "Başarı ve atama",
+        "detail": "Eğitim başarıyla tamamlandıktan sonra ilgili mevzuat ve kontenjana göre atama süreci işler."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Ortaokullar",
+        "destekleme kursları ve ilgili özel eğitim/uyum birimleri."
+      ],
+      "schedule": "Okulun ders çizelgesi ve eğitim-öğretim takvimine bağlıdır; ders dışı hazırlık, kurul, veli görüşmesi ve nöbet görevleri olabilir.",
+      "easy": "Yıllık plan, kazanım takibi, materyal hazırlığı ve sınıf rutinleri oturdukça öğretim süreci daha sistemli yürür.",
+      "hard": "Farklı okuma düzeyleri, ölçme-değerlendirme ve yazılı anlatım geri bildirimi.",
+      "responsibilities": [
+        "Ortaokul düzeyinde okuma, yazma, dinleme, konuşma, dil bilgisi ve metin inceleme becerilerini geliştirmek.",
+        "Öğrencilerin güvenliğini ve gelişimini gözetmek.",
+        "Ölçme-değerlendirme, kayıt ve veli iletişimini mevzuata uygun yürütmek.",
+        "Eşitlik, kapsayıcılık, mesleki etik ve kişisel veri gizliliğini korumak."
+      ]
+    },
+    "limits": [
+      "Öğretmenlik alanına atama ve diploma eşleştirmesi MEB/Talim ve Terbiye Kurulu kararlarıyla belirlenir; farklı branşların alan koşulları birbirinin yerine geçmez.",
+      "Akademi hazırlık eğitimine seçilmek, eğitimi başarıyla tamamlama ve atama koşullarını ortadan kaldırmaz."
+    ],
+    "preparation": [
+      "MEB-AGS alan puan türü ve konu dağılımını incele.",
+      "Diplomanın kaynak program/alan uygunluğunu başvuru döneminden önce kontrol et.",
+      "Öğretim yöntemleri, sınıf yönetimi, ölçme-değerlendirme ve çocuk/ergen gelişimi konularını geliştir.",
+      "Alanına uygun ders planı, materyal ve uygulama örnekleri hazırla.",
+      "Akademi başvuru ve yerleştirme duyurularını resmî MEB sayfalarından izle."
+    ],
+    "officialSources": [
+      {
+        "name": "MEB 2026 Millî Eğitim Akademisi 15 bin öğretmen adayı duyurusu",
+        "url": "https://meb.gov.tr/hazirlik-egitimine-alinacak-15-bin-ogretmen-adayi-icin-alan-bazinda-kontenjan-dagilimi-belli-oldu/haber/42684/tr",
+        "why": "2026 MEB-AGS, alan kontenjanı, 50 puan ve Akademi başvuru süreci."
+      },
+      {
+        "name": "MEB Personel Genel Müdürlüğü – 2026 hazırlık eğitimi duyurusu",
+        "url": "https://personel.meb.gov.tr/www/milli-egitim-akademisi-ogretmenlik-meslegine-hazirlik-egitimi-basvuru-ve-kayit-duyurusu-kasim-2026/icerik/1785/tr",
+        "why": "Öğretmen adaylarının alan ve başvuru şartları."
+      },
+      {
+        "name": "MEB Akademi başvuru sistemi",
+        "url": "https://akademibasvuru.meb.gov.tr/basvurugiris.aspx",
+        "why": "Hazırlık eğitimi elektronik başvuru ekranı."
+      },
+      {
+        "name": "Talim ve Terbiye Kurulu Başkanlığı",
+        "url": "https://ttkb.meb.gov.tr/",
+        "why": "Öğretmenlik alanlarına kaynak teşkil eden programlar ve alan kararları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "MEB-AGS sınav takvimi ve sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Öğretmen olmak için artık KPSS mi MEB-AGS mi?",
+        "a": "Yeni Millî Eğitim Akademisi hazırlık eğitimi yolunda MEB-AGS kullanılıyor. Dönem ve istihdam statüsüne göre güncel MEB duyurusu esas alınmalıdır."
+      },
+      {
+        "q": "Her bölüm mezunu öğretmen olabilir mi?",
+        "a": "Hayır. Diploma programının ilgili öğretmenlik alanına kaynak teşkil etmesi ve MEB'in alan koşulunu karşılaması gerekir."
+      },
+      {
+        "q": "50 MEB-AGS puanı atama garantisi mi?",
+        "a": "Hayır. Bu 2026 duyurusundaki asgari başvuru eşiğidir; alan kontenjanı ve puan sıralaması belirleyicidir."
+      }
+    ]
+  },
+  "kh-051": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "MEB 2026 Millî Eğitim Akademisi duyuruları ve alan kaynak program ilkeleri kontrol edildi",
+    "summary": "Matematik öğretmeni; Matematiksel düşünme, problem çözme, sayısal akıl yürütme ve müfredat kazanımlarını öğretmek. Kamu öğretmenliği atamasında alan, diploma ve hazırlık eğitimi koşulları MEB'in güncel alan listesi ve ilgili yıl duyurusuna göre belirlenir.",
+    "entryType": "MEB-AGS sonrası Millî Eğitim Akademisi hazırlık eğitimi ve başarıyla tamamlama süreci",
+    "education": "İlköğretim Matematik Öğretmenliği veya Matematik Öğretmenliği ve ilgili alan için kabul edilen kaynak program gerekir.",
+    "kpss": "Öğretmen adaylarının yeni sistemde MEB-AGS puanı ve alan bazlı kontenjanla Millî Eğitim Akademisi hazırlık eğitimine seçilmesi esastır. 2026 Kasım duyurusunda başvurulan alan için en az 50 MEB-AGS puanı şartı açıklanmıştır. Eski KPSS/ÖABT atama yöntemini yeni dönem için otomatik varsayma.",
+    "ordinaryRequirements": [
+      "İlgili öğretmenlik alanına kaynak teşkil eden lisans programından mezun olmak veya MEB'in kabul ettiği denk program koşulunu sağlamak.",
+      "Başvurulan alan için ilgili yıl MEB-AGS puan türü ve taban puanını sağlamak.",
+      "MEB'in hazırlık eğitimi duyurusunda yer alan genel öğretmenlik ve kamu görevi şartlarını taşımak.",
+      "Mezuniyet programının Talim ve Terbiye Kurulu kaynak program/alan listesinde uygun olması.",
+      "Başvuru, belge ve güvenlik soruşturması süreçlerini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Alanlar arası diploma eşleştirmesi çok önemlidir; yalnızca bölüm adının benzemesi başvuru hakkı vermez.",
+      "2026 duyurusunda alan bazında kontenjan, asıl/yedek sıralaması ve MEB-AGS puan üstünlüğü uygulanmıştır; sonraki yılın kontenjanı ve barajı değişebilir.",
+      "Öğretmenlik alanı birden fazla programa kaynak olabiliyorsa aday yalnızca bir alan için başvurabilir.",
+      "Millî Eğitim Akademisi hazırlık eğitimini başarıyla tamamlamak ve ilgili atama/yerleştirme sürecini izlemek gerekir."
+    ],
+    "documents": [
+      {
+        "name": "Lisans diploması/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi veya üniversite",
+        "note": "Alan kaynak programı koşulunu kanıtlar."
+      },
+      {
+        "name": "MEB-AGS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili alanın puan türü ve yıl şartı."
+      },
+      {
+        "name": "Denklik veya kaynak program belgesi (gerekiyorsa)",
+        "where": "YÖK / üniversite / il millî eğitim müdürlüğü",
+        "note": "Başvuru sisteminde mezuniyet bulunmuyorsa duyurudaki düzeltme süreci izlenir."
+      },
+      {
+        "name": "Kimlik ve güncel iletişim bilgileri",
+        "where": "e-Devlet ve MERNİS",
+        "note": "Güvenlik araştırması ve elektronik başvuru için."
+      },
+      {
+        "name": "Sağlık, askerlik ve adli sicil beyanı",
+        "where": "Başvuru formu; kayıt aşamasında kurumun belirttiği belgeler",
+        "note": "2026 duyurusunda ilk başvuruda beyan, kayıt sırasında belge kontrolü uygulanmıştır."
+      }
+    ],
+    "applicationSteps": [
+      "MEB'in öğretmenlik alanlarına kaynak teşkil eden programlar listesini aç ve diplomanı alanla eşleştir.",
+      "İlgili yıl MEB-AGS sınavına başvur; alanın için gereken puan türünü kontrol et.",
+      "MEB'in Millî Eğitim Akademisi hazırlık eğitimi kontenjan ve başvuru duyurusunu takip et.",
+      "e-Devlet ile akademibasvuru.meb.gov.tr sistemine gir; tek bir alan seçerek başvur.",
+      "Mezuniyet ve denklik belgelerini yükle, seçtiğin il/ilçe millî eğitim müdürlüğü onayını sistemden takip et.",
+      "Puan sıralaması, asıl/yedek listesi ve eğitim merkezi yerleştirmesini takip et.",
+      "Hazırlık eğitimini başarıyla tamamla; atama ve göreve başlama aşamalarını MEB duyurularından izle."
+    ],
+    "examStages": [
+      {
+        "name": "MEB-AGS",
+        "detail": "İlgili öğretmenlik alanı için puan türü ve sınav içeriği ÖSYM kılavuzunda belirlenir."
+      },
+      {
+        "name": "Akademi hazırlık eğitimine seçilme",
+        "detail": "2026 örneğinde alan bazında MEB-AGS puan üstünlüğü, kontenjan ve asıl/yedek listesi uygulanmıştır."
+      },
+      {
+        "name": "Hazırlık eğitimi",
+        "detail": "Eğitim ve uygulama merkezinde mesleki hazırlık, uygulama ve değerlendirme süreçleri yürütülür."
+      },
+      {
+        "name": "Başarı ve atama",
+        "detail": "Eğitim başarıyla tamamlandıktan sonra ilgili mevzuat ve kontenjana göre atama süreci işler."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Ortaokul veya lise kademesi; atama alanı diploma ve kılavuzla belirlenir."
+      ],
+      "schedule": "Okulun ders çizelgesi ve eğitim-öğretim takvimine bağlıdır; ders dışı hazırlık, kurul, veli görüşmesi ve nöbet görevleri olabilir.",
+      "easy": "Yıllık plan, kazanım takibi, materyal hazırlığı ve sınıf rutinleri oturdukça öğretim süreci daha sistemli yürür.",
+      "hard": "Öğrenci kaygısı, soyut konuları somutlaştırma ve öğrenme farklarını yönetme.",
+      "responsibilities": [
+        "Matematiksel düşünme, problem çözme, sayısal akıl yürütme ve müfredat kazanımlarını öğretmek.",
+        "Öğrencilerin güvenliğini ve gelişimini gözetmek.",
+        "Ölçme-değerlendirme, kayıt ve veli iletişimini mevzuata uygun yürütmek.",
+        "Eşitlik, kapsayıcılık, mesleki etik ve kişisel veri gizliliğini korumak."
+      ]
+    },
+    "limits": [
+      "Öğretmenlik alanına atama ve diploma eşleştirmesi MEB/Talim ve Terbiye Kurulu kararlarıyla belirlenir; farklı branşların alan koşulları birbirinin yerine geçmez.",
+      "Akademi hazırlık eğitimine seçilmek, eğitimi başarıyla tamamlama ve atama koşullarını ortadan kaldırmaz."
+    ],
+    "preparation": [
+      "MEB-AGS alan puan türü ve konu dağılımını incele.",
+      "Diplomanın kaynak program/alan uygunluğunu başvuru döneminden önce kontrol et.",
+      "Öğretim yöntemleri, sınıf yönetimi, ölçme-değerlendirme ve çocuk/ergen gelişimi konularını geliştir.",
+      "Alanına uygun ders planı, materyal ve uygulama örnekleri hazırla.",
+      "Akademi başvuru ve yerleştirme duyurularını resmî MEB sayfalarından izle."
+    ],
+    "officialSources": [
+      {
+        "name": "MEB 2026 Millî Eğitim Akademisi 15 bin öğretmen adayı duyurusu",
+        "url": "https://meb.gov.tr/hazirlik-egitimine-alinacak-15-bin-ogretmen-adayi-icin-alan-bazinda-kontenjan-dagilimi-belli-oldu/haber/42684/tr",
+        "why": "2026 MEB-AGS, alan kontenjanı, 50 puan ve Akademi başvuru süreci."
+      },
+      {
+        "name": "MEB Personel Genel Müdürlüğü – 2026 hazırlık eğitimi duyurusu",
+        "url": "https://personel.meb.gov.tr/www/milli-egitim-akademisi-ogretmenlik-meslegine-hazirlik-egitimi-basvuru-ve-kayit-duyurusu-kasim-2026/icerik/1785/tr",
+        "why": "Öğretmen adaylarının alan ve başvuru şartları."
+      },
+      {
+        "name": "MEB Akademi başvuru sistemi",
+        "url": "https://akademibasvuru.meb.gov.tr/basvurugiris.aspx",
+        "why": "Hazırlık eğitimi elektronik başvuru ekranı."
+      },
+      {
+        "name": "Talim ve Terbiye Kurulu Başkanlığı",
+        "url": "https://ttkb.meb.gov.tr/",
+        "why": "Öğretmenlik alanlarına kaynak teşkil eden programlar ve alan kararları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "MEB-AGS sınav takvimi ve sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Öğretmen olmak için artık KPSS mi MEB-AGS mi?",
+        "a": "Yeni Millî Eğitim Akademisi hazırlık eğitimi yolunda MEB-AGS kullanılıyor. Dönem ve istihdam statüsüne göre güncel MEB duyurusu esas alınmalıdır."
+      },
+      {
+        "q": "Her bölüm mezunu öğretmen olabilir mi?",
+        "a": "Hayır. Diploma programının ilgili öğretmenlik alanına kaynak teşkil etmesi ve MEB'in alan koşulunu karşılaması gerekir."
+      },
+      {
+        "q": "50 MEB-AGS puanı atama garantisi mi?",
+        "a": "Hayır. Bu 2026 duyurusundaki asgari başvuru eşiğidir; alan kontenjanı ve puan sıralaması belirleyicidir."
+      }
+    ]
+  },
+  "kh-052": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "MEB 2026 Millî Eğitim Akademisi duyuruları ve alan kaynak program ilkeleri kontrol edildi",
+    "summary": "Fen bilimleri öğretmeni; Fen bilimleri kazanımları, deney/gözlem, bilimsel yöntem ve laboratuvar güvenliğini öğretmek. Kamu öğretmenliği atamasında alan, diploma ve hazırlık eğitimi koşulları MEB'in güncel alan listesi ve ilgili yıl duyurusuna göre belirlenir.",
+    "entryType": "MEB-AGS sonrası Millî Eğitim Akademisi hazırlık eğitimi ve başarıyla tamamlama süreci",
+    "education": "Fen Bilgisi Öğretmenliği veya ilgili alan için MEB'in kabul ettiği kaynak program gerekir.",
+    "kpss": "Öğretmen adaylarının yeni sistemde MEB-AGS puanı ve alan bazlı kontenjanla Millî Eğitim Akademisi hazırlık eğitimine seçilmesi esastır. 2026 Kasım duyurusunda başvurulan alan için en az 50 MEB-AGS puanı şartı açıklanmıştır. Eski KPSS/ÖABT atama yöntemini yeni dönem için otomatik varsayma.",
+    "ordinaryRequirements": [
+      "İlgili öğretmenlik alanına kaynak teşkil eden lisans programından mezun olmak veya MEB'in kabul ettiği denk program koşulunu sağlamak.",
+      "Başvurulan alan için ilgili yıl MEB-AGS puan türü ve taban puanını sağlamak.",
+      "MEB'in hazırlık eğitimi duyurusunda yer alan genel öğretmenlik ve kamu görevi şartlarını taşımak.",
+      "Mezuniyet programının Talim ve Terbiye Kurulu kaynak program/alan listesinde uygun olması.",
+      "Başvuru, belge ve güvenlik soruşturması süreçlerini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Alanlar arası diploma eşleştirmesi çok önemlidir; yalnızca bölüm adının benzemesi başvuru hakkı vermez.",
+      "2026 duyurusunda alan bazında kontenjan, asıl/yedek sıralaması ve MEB-AGS puan üstünlüğü uygulanmıştır; sonraki yılın kontenjanı ve barajı değişebilir.",
+      "Öğretmenlik alanı birden fazla programa kaynak olabiliyorsa aday yalnızca bir alan için başvurabilir.",
+      "Millî Eğitim Akademisi hazırlık eğitimini başarıyla tamamlamak ve ilgili atama/yerleştirme sürecini izlemek gerekir."
+    ],
+    "documents": [
+      {
+        "name": "Lisans diploması/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi veya üniversite",
+        "note": "Alan kaynak programı koşulunu kanıtlar."
+      },
+      {
+        "name": "MEB-AGS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili alanın puan türü ve yıl şartı."
+      },
+      {
+        "name": "Denklik veya kaynak program belgesi (gerekiyorsa)",
+        "where": "YÖK / üniversite / il millî eğitim müdürlüğü",
+        "note": "Başvuru sisteminde mezuniyet bulunmuyorsa duyurudaki düzeltme süreci izlenir."
+      },
+      {
+        "name": "Kimlik ve güncel iletişim bilgileri",
+        "where": "e-Devlet ve MERNİS",
+        "note": "Güvenlik araştırması ve elektronik başvuru için."
+      },
+      {
+        "name": "Sağlık, askerlik ve adli sicil beyanı",
+        "where": "Başvuru formu; kayıt aşamasında kurumun belirttiği belgeler",
+        "note": "2026 duyurusunda ilk başvuruda beyan, kayıt sırasında belge kontrolü uygulanmıştır."
+      }
+    ],
+    "applicationSteps": [
+      "MEB'in öğretmenlik alanlarına kaynak teşkil eden programlar listesini aç ve diplomanı alanla eşleştir.",
+      "İlgili yıl MEB-AGS sınavına başvur; alanın için gereken puan türünü kontrol et.",
+      "MEB'in Millî Eğitim Akademisi hazırlık eğitimi kontenjan ve başvuru duyurusunu takip et.",
+      "e-Devlet ile akademibasvuru.meb.gov.tr sistemine gir; tek bir alan seçerek başvur.",
+      "Mezuniyet ve denklik belgelerini yükle, seçtiğin il/ilçe millî eğitim müdürlüğü onayını sistemden takip et.",
+      "Puan sıralaması, asıl/yedek listesi ve eğitim merkezi yerleştirmesini takip et.",
+      "Hazırlık eğitimini başarıyla tamamla; atama ve göreve başlama aşamalarını MEB duyurularından izle."
+    ],
+    "examStages": [
+      {
+        "name": "MEB-AGS",
+        "detail": "İlgili öğretmenlik alanı için puan türü ve sınav içeriği ÖSYM kılavuzunda belirlenir."
+      },
+      {
+        "name": "Akademi hazırlık eğitimine seçilme",
+        "detail": "2026 örneğinde alan bazında MEB-AGS puan üstünlüğü, kontenjan ve asıl/yedek listesi uygulanmıştır."
+      },
+      {
+        "name": "Hazırlık eğitimi",
+        "detail": "Eğitim ve uygulama merkezinde mesleki hazırlık, uygulama ve değerlendirme süreçleri yürütülür."
+      },
+      {
+        "name": "Başarı ve atama",
+        "detail": "Eğitim başarıyla tamamlandıktan sonra ilgili mevzuat ve kontenjana göre atama süreci işler."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Ortaokul fen bilimleri sınıfları ve okul laboratuvarları."
+      ],
+      "schedule": "Okulun ders çizelgesi ve eğitim-öğretim takvimine bağlıdır; ders dışı hazırlık, kurul, veli görüşmesi ve nöbet görevleri olabilir.",
+      "easy": "Yıllık plan, kazanım takibi, materyal hazırlığı ve sınıf rutinleri oturdukça öğretim süreci daha sistemli yürür.",
+      "hard": "Laboratuvar güvenliği, malzeme kısıtı ve deneyleri pedagojik biçimde planlama.",
+      "responsibilities": [
+        "Fen bilimleri kazanımları, deney/gözlem, bilimsel yöntem ve laboratuvar güvenliğini öğretmek.",
+        "Öğrencilerin güvenliğini ve gelişimini gözetmek.",
+        "Ölçme-değerlendirme, kayıt ve veli iletişimini mevzuata uygun yürütmek.",
+        "Eşitlik, kapsayıcılık, mesleki etik ve kişisel veri gizliliğini korumak."
+      ]
+    },
+    "limits": [
+      "Öğretmenlik alanına atama ve diploma eşleştirmesi MEB/Talim ve Terbiye Kurulu kararlarıyla belirlenir; farklı branşların alan koşulları birbirinin yerine geçmez.",
+      "Akademi hazırlık eğitimine seçilmek, eğitimi başarıyla tamamlama ve atama koşullarını ortadan kaldırmaz."
+    ],
+    "preparation": [
+      "MEB-AGS alan puan türü ve konu dağılımını incele.",
+      "Diplomanın kaynak program/alan uygunluğunu başvuru döneminden önce kontrol et.",
+      "Öğretim yöntemleri, sınıf yönetimi, ölçme-değerlendirme ve çocuk/ergen gelişimi konularını geliştir.",
+      "Alanına uygun ders planı, materyal ve uygulama örnekleri hazırla.",
+      "Akademi başvuru ve yerleştirme duyurularını resmî MEB sayfalarından izle."
+    ],
+    "officialSources": [
+      {
+        "name": "MEB 2026 Millî Eğitim Akademisi 15 bin öğretmen adayı duyurusu",
+        "url": "https://meb.gov.tr/hazirlik-egitimine-alinacak-15-bin-ogretmen-adayi-icin-alan-bazinda-kontenjan-dagilimi-belli-oldu/haber/42684/tr",
+        "why": "2026 MEB-AGS, alan kontenjanı, 50 puan ve Akademi başvuru süreci."
+      },
+      {
+        "name": "MEB Personel Genel Müdürlüğü – 2026 hazırlık eğitimi duyurusu",
+        "url": "https://personel.meb.gov.tr/www/milli-egitim-akademisi-ogretmenlik-meslegine-hazirlik-egitimi-basvuru-ve-kayit-duyurusu-kasim-2026/icerik/1785/tr",
+        "why": "Öğretmen adaylarının alan ve başvuru şartları."
+      },
+      {
+        "name": "MEB Akademi başvuru sistemi",
+        "url": "https://akademibasvuru.meb.gov.tr/basvurugiris.aspx",
+        "why": "Hazırlık eğitimi elektronik başvuru ekranı."
+      },
+      {
+        "name": "Talim ve Terbiye Kurulu Başkanlığı",
+        "url": "https://ttkb.meb.gov.tr/",
+        "why": "Öğretmenlik alanlarına kaynak teşkil eden programlar ve alan kararları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "MEB-AGS sınav takvimi ve sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Öğretmen olmak için artık KPSS mi MEB-AGS mi?",
+        "a": "Yeni Millî Eğitim Akademisi hazırlık eğitimi yolunda MEB-AGS kullanılıyor. Dönem ve istihdam statüsüne göre güncel MEB duyurusu esas alınmalıdır."
+      },
+      {
+        "q": "Her bölüm mezunu öğretmen olabilir mi?",
+        "a": "Hayır. Diploma programının ilgili öğretmenlik alanına kaynak teşkil etmesi ve MEB'in alan koşulunu karşılaması gerekir."
+      },
+      {
+        "q": "50 MEB-AGS puanı atama garantisi mi?",
+        "a": "Hayır. Bu 2026 duyurusundaki asgari başvuru eşiğidir; alan kontenjanı ve puan sıralaması belirleyicidir."
+      }
+    ]
+  },
+  "kh-053": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "MEB 2026 Millî Eğitim Akademisi duyuruları ve alan kaynak program ilkeleri kontrol edildi",
+    "summary": "İngilizce öğretmeni; Dinleme, konuşma, okuma, yazma ve iletişimsel dil becerilerini geliştirmek. Kamu öğretmenliği atamasında alan, diploma ve hazırlık eğitimi koşulları MEB'in güncel alan listesi ve ilgili yıl duyurusuna göre belirlenir.",
+    "entryType": "MEB-AGS sonrası Millî Eğitim Akademisi hazırlık eğitimi ve başarıyla tamamlama süreci",
+    "education": "İngilizce Öğretmenliği veya MEB'in ilgili alan için kabul ettiği yabancı dil kaynak programları gerekir.",
+    "kpss": "Öğretmen adaylarının yeni sistemde MEB-AGS puanı ve alan bazlı kontenjanla Millî Eğitim Akademisi hazırlık eğitimine seçilmesi esastır. 2026 Kasım duyurusunda başvurulan alan için en az 50 MEB-AGS puanı şartı açıklanmıştır. Eski KPSS/ÖABT atama yöntemini yeni dönem için otomatik varsayma.",
+    "ordinaryRequirements": [
+      "İlgili öğretmenlik alanına kaynak teşkil eden lisans programından mezun olmak veya MEB'in kabul ettiği denk program koşulunu sağlamak.",
+      "Başvurulan alan için ilgili yıl MEB-AGS puan türü ve taban puanını sağlamak.",
+      "MEB'in hazırlık eğitimi duyurusunda yer alan genel öğretmenlik ve kamu görevi şartlarını taşımak.",
+      "Mezuniyet programının Talim ve Terbiye Kurulu kaynak program/alan listesinde uygun olması.",
+      "Başvuru, belge ve güvenlik soruşturması süreçlerini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Alanlar arası diploma eşleştirmesi çok önemlidir; yalnızca bölüm adının benzemesi başvuru hakkı vermez.",
+      "2026 duyurusunda alan bazında kontenjan, asıl/yedek sıralaması ve MEB-AGS puan üstünlüğü uygulanmıştır; sonraki yılın kontenjanı ve barajı değişebilir.",
+      "Öğretmenlik alanı birden fazla programa kaynak olabiliyorsa aday yalnızca bir alan için başvurabilir.",
+      "Millî Eğitim Akademisi hazırlık eğitimini başarıyla tamamlamak ve ilgili atama/yerleştirme sürecini izlemek gerekir."
+    ],
+    "documents": [
+      {
+        "name": "Lisans diploması/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi veya üniversite",
+        "note": "Alan kaynak programı koşulunu kanıtlar."
+      },
+      {
+        "name": "MEB-AGS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili alanın puan türü ve yıl şartı."
+      },
+      {
+        "name": "Denklik veya kaynak program belgesi (gerekiyorsa)",
+        "where": "YÖK / üniversite / il millî eğitim müdürlüğü",
+        "note": "Başvuru sisteminde mezuniyet bulunmuyorsa duyurudaki düzeltme süreci izlenir."
+      },
+      {
+        "name": "Kimlik ve güncel iletişim bilgileri",
+        "where": "e-Devlet ve MERNİS",
+        "note": "Güvenlik araştırması ve elektronik başvuru için."
+      },
+      {
+        "name": "Sağlık, askerlik ve adli sicil beyanı",
+        "where": "Başvuru formu; kayıt aşamasında kurumun belirttiği belgeler",
+        "note": "2026 duyurusunda ilk başvuruda beyan, kayıt sırasında belge kontrolü uygulanmıştır."
+      }
+    ],
+    "applicationSteps": [
+      "MEB'in öğretmenlik alanlarına kaynak teşkil eden programlar listesini aç ve diplomanı alanla eşleştir.",
+      "İlgili yıl MEB-AGS sınavına başvur; alanın için gereken puan türünü kontrol et.",
+      "MEB'in Millî Eğitim Akademisi hazırlık eğitimi kontenjan ve başvuru duyurusunu takip et.",
+      "e-Devlet ile akademibasvuru.meb.gov.tr sistemine gir; tek bir alan seçerek başvur.",
+      "Mezuniyet ve denklik belgelerini yükle, seçtiğin il/ilçe millî eğitim müdürlüğü onayını sistemden takip et.",
+      "Puan sıralaması, asıl/yedek listesi ve eğitim merkezi yerleştirmesini takip et.",
+      "Hazırlık eğitimini başarıyla tamamla; atama ve göreve başlama aşamalarını MEB duyurularından izle."
+    ],
+    "examStages": [
+      {
+        "name": "MEB-AGS",
+        "detail": "İlgili öğretmenlik alanı için puan türü ve sınav içeriği ÖSYM kılavuzunda belirlenir."
+      },
+      {
+        "name": "Akademi hazırlık eğitimine seçilme",
+        "detail": "2026 örneğinde alan bazında MEB-AGS puan üstünlüğü, kontenjan ve asıl/yedek listesi uygulanmıştır."
+      },
+      {
+        "name": "Hazırlık eğitimi",
+        "detail": "Eğitim ve uygulama merkezinde mesleki hazırlık, uygulama ve değerlendirme süreçleri yürütülür."
+      },
+      {
+        "name": "Başarı ve atama",
+        "detail": "Eğitim başarıyla tamamlandıktan sonra ilgili mevzuat ve kontenjana göre atama süreci işler."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İlkokul",
+        "ortaokul veya lise; atama alanı kılavuz ve diploma eşleşmesine bağlıdır."
+      ],
+      "schedule": "Okulun ders çizelgesi ve eğitim-öğretim takvimine bağlıdır; ders dışı hazırlık, kurul, veli görüşmesi ve nöbet görevleri olabilir.",
+      "easy": "Yıllık plan, kazanım takibi, materyal hazırlığı ve sınıf rutinleri oturdukça öğretim süreci daha sistemli yürür.",
+      "hard": "Dil seviyeleri arasındaki fark, konuşma pratiği için zaman ve ölçme-değerlendirme.",
+      "responsibilities": [
+        "Dinleme, konuşma, okuma, yazma ve iletişimsel dil becerilerini geliştirmek.",
+        "Öğrencilerin güvenliğini ve gelişimini gözetmek.",
+        "Ölçme-değerlendirme, kayıt ve veli iletişimini mevzuata uygun yürütmek.",
+        "Eşitlik, kapsayıcılık, mesleki etik ve kişisel veri gizliliğini korumak."
+      ]
+    },
+    "limits": [
+      "Öğretmenlik alanına atama ve diploma eşleştirmesi MEB/Talim ve Terbiye Kurulu kararlarıyla belirlenir; farklı branşların alan koşulları birbirinin yerine geçmez.",
+      "Akademi hazırlık eğitimine seçilmek, eğitimi başarıyla tamamlama ve atama koşullarını ortadan kaldırmaz."
+    ],
+    "preparation": [
+      "MEB-AGS alan puan türü ve konu dağılımını incele.",
+      "Diplomanın kaynak program/alan uygunluğunu başvuru döneminden önce kontrol et.",
+      "Öğretim yöntemleri, sınıf yönetimi, ölçme-değerlendirme ve çocuk/ergen gelişimi konularını geliştir.",
+      "Alanına uygun ders planı, materyal ve uygulama örnekleri hazırla.",
+      "Akademi başvuru ve yerleştirme duyurularını resmî MEB sayfalarından izle."
+    ],
+    "officialSources": [
+      {
+        "name": "MEB 2026 Millî Eğitim Akademisi 15 bin öğretmen adayı duyurusu",
+        "url": "https://meb.gov.tr/hazirlik-egitimine-alinacak-15-bin-ogretmen-adayi-icin-alan-bazinda-kontenjan-dagilimi-belli-oldu/haber/42684/tr",
+        "why": "2026 MEB-AGS, alan kontenjanı, 50 puan ve Akademi başvuru süreci."
+      },
+      {
+        "name": "MEB Personel Genel Müdürlüğü – 2026 hazırlık eğitimi duyurusu",
+        "url": "https://personel.meb.gov.tr/www/milli-egitim-akademisi-ogretmenlik-meslegine-hazirlik-egitimi-basvuru-ve-kayit-duyurusu-kasim-2026/icerik/1785/tr",
+        "why": "Öğretmen adaylarının alan ve başvuru şartları."
+      },
+      {
+        "name": "MEB Akademi başvuru sistemi",
+        "url": "https://akademibasvuru.meb.gov.tr/basvurugiris.aspx",
+        "why": "Hazırlık eğitimi elektronik başvuru ekranı."
+      },
+      {
+        "name": "Talim ve Terbiye Kurulu Başkanlığı",
+        "url": "https://ttkb.meb.gov.tr/",
+        "why": "Öğretmenlik alanlarına kaynak teşkil eden programlar ve alan kararları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "MEB-AGS sınav takvimi ve sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Öğretmen olmak için artık KPSS mi MEB-AGS mi?",
+        "a": "Yeni Millî Eğitim Akademisi hazırlık eğitimi yolunda MEB-AGS kullanılıyor. Dönem ve istihdam statüsüne göre güncel MEB duyurusu esas alınmalıdır."
+      },
+      {
+        "q": "Her bölüm mezunu öğretmen olabilir mi?",
+        "a": "Hayır. Diploma programının ilgili öğretmenlik alanına kaynak teşkil etmesi ve MEB'in alan koşulunu karşılaması gerekir."
+      },
+      {
+        "q": "50 MEB-AGS puanı atama garantisi mi?",
+        "a": "Hayır. Bu 2026 duyurusundaki asgari başvuru eşiğidir; alan kontenjanı ve puan sıralaması belirleyicidir."
+      }
+    ]
+  },
+  "kh-054": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "MEB 2026 Millî Eğitim Akademisi duyuruları ve alan kaynak program ilkeleri kontrol edildi",
+    "summary": "Rehber öğretmen / psikolojik danışman; Öğrenci gelişimi, eğitsel/mesleki/kişisel-sosyal rehberlik, risk izleme ve uygun uzman birimlere yönlendirme. Kamu öğretmenliği atamasında alan, diploma ve hazırlık eğitimi koşulları MEB'in güncel alan listesi ve ilgili yıl duyurusuna göre belirlenir.",
+    "entryType": "MEB-AGS sonrası Millî Eğitim Akademisi hazırlık eğitimi ve başarıyla tamamlama süreci",
+    "education": "Rehberlik ve Psikolojik Danışmanlık lisans programı veya MEB'in kabul ettiği kaynak program gerekir.",
+    "kpss": "Öğretmen adaylarının yeni sistemde MEB-AGS puanı ve alan bazlı kontenjanla Millî Eğitim Akademisi hazırlık eğitimine seçilmesi esastır. 2026 Kasım duyurusunda başvurulan alan için en az 50 MEB-AGS puanı şartı açıklanmıştır. Eski KPSS/ÖABT atama yöntemini yeni dönem için otomatik varsayma.",
+    "ordinaryRequirements": [
+      "İlgili öğretmenlik alanına kaynak teşkil eden lisans programından mezun olmak veya MEB'in kabul ettiği denk program koşulunu sağlamak.",
+      "Başvurulan alan için ilgili yıl MEB-AGS puan türü ve taban puanını sağlamak.",
+      "MEB'in hazırlık eğitimi duyurusunda yer alan genel öğretmenlik ve kamu görevi şartlarını taşımak.",
+      "Mezuniyet programının Talim ve Terbiye Kurulu kaynak program/alan listesinde uygun olması.",
+      "Başvuru, belge ve güvenlik soruşturması süreçlerini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Alanlar arası diploma eşleştirmesi çok önemlidir; yalnızca bölüm adının benzemesi başvuru hakkı vermez.",
+      "2026 duyurusunda alan bazında kontenjan, asıl/yedek sıralaması ve MEB-AGS puan üstünlüğü uygulanmıştır; sonraki yılın kontenjanı ve barajı değişebilir.",
+      "Öğretmenlik alanı birden fazla programa kaynak olabiliyorsa aday yalnızca bir alan için başvurabilir.",
+      "Millî Eğitim Akademisi hazırlık eğitimini başarıyla tamamlamak ve ilgili atama/yerleştirme sürecini izlemek gerekir."
+    ],
+    "documents": [
+      {
+        "name": "Lisans diploması/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi veya üniversite",
+        "note": "Alan kaynak programı koşulunu kanıtlar."
+      },
+      {
+        "name": "MEB-AGS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili alanın puan türü ve yıl şartı."
+      },
+      {
+        "name": "Denklik veya kaynak program belgesi (gerekiyorsa)",
+        "where": "YÖK / üniversite / il millî eğitim müdürlüğü",
+        "note": "Başvuru sisteminde mezuniyet bulunmuyorsa duyurudaki düzeltme süreci izlenir."
+      },
+      {
+        "name": "Kimlik ve güncel iletişim bilgileri",
+        "where": "e-Devlet ve MERNİS",
+        "note": "Güvenlik araştırması ve elektronik başvuru için."
+      },
+      {
+        "name": "Sağlık, askerlik ve adli sicil beyanı",
+        "where": "Başvuru formu; kayıt aşamasında kurumun belirttiği belgeler",
+        "note": "2026 duyurusunda ilk başvuruda beyan, kayıt sırasında belge kontrolü uygulanmıştır."
+      }
+    ],
+    "applicationSteps": [
+      "MEB'in öğretmenlik alanlarına kaynak teşkil eden programlar listesini aç ve diplomanı alanla eşleştir.",
+      "İlgili yıl MEB-AGS sınavına başvur; alanın için gereken puan türünü kontrol et.",
+      "MEB'in Millî Eğitim Akademisi hazırlık eğitimi kontenjan ve başvuru duyurusunu takip et.",
+      "e-Devlet ile akademibasvuru.meb.gov.tr sistemine gir; tek bir alan seçerek başvur.",
+      "Mezuniyet ve denklik belgelerini yükle, seçtiğin il/ilçe millî eğitim müdürlüğü onayını sistemden takip et.",
+      "Puan sıralaması, asıl/yedek listesi ve eğitim merkezi yerleştirmesini takip et.",
+      "Hazırlık eğitimini başarıyla tamamla; atama ve göreve başlama aşamalarını MEB duyurularından izle."
+    ],
+    "examStages": [
+      {
+        "name": "MEB-AGS",
+        "detail": "İlgili öğretmenlik alanı için puan türü ve sınav içeriği ÖSYM kılavuzunda belirlenir."
+      },
+      {
+        "name": "Akademi hazırlık eğitimine seçilme",
+        "detail": "2026 örneğinde alan bazında MEB-AGS puan üstünlüğü, kontenjan ve asıl/yedek listesi uygulanmıştır."
+      },
+      {
+        "name": "Hazırlık eğitimi",
+        "detail": "Eğitim ve uygulama merkezinde mesleki hazırlık, uygulama ve değerlendirme süreçleri yürütülür."
+      },
+      {
+        "name": "Başarı ve atama",
+        "detail": "Eğitim başarıyla tamamlandıktan sonra ilgili mevzuat ve kontenjana göre atama süreci işler."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Okulların rehberlik ve psikolojik danışma servisleri",
+        "RAM iş birliği."
+      ],
+      "schedule": "Okulun ders çizelgesi ve eğitim-öğretim takvimine bağlıdır; ders dışı hazırlık, kurul, veli görüşmesi ve nöbet görevleri olabilir.",
+      "easy": "Yıllık plan, kazanım takibi, materyal hazırlığı ve sınıf rutinleri oturdukça öğretim süreci daha sistemli yürür.",
+      "hard": "Gizlilik, kriz ve risk vakaları, yüksek öğrenci/veli talebi ve çoklu paydaş koordinasyonu.",
+      "responsibilities": [
+        "Öğrenci gelişimi, eğitsel/mesleki/kişisel-sosyal rehberlik, risk izleme ve uygun uzman birimlere yönlendirme.",
+        "Öğrencilerin güvenliğini ve gelişimini gözetmek.",
+        "Ölçme-değerlendirme, kayıt ve veli iletişimini mevzuata uygun yürütmek.",
+        "Eşitlik, kapsayıcılık, mesleki etik ve kişisel veri gizliliğini korumak."
+      ]
+    },
+    "limits": [
+      "Öğretmenlik alanına atama ve diploma eşleştirmesi MEB/Talim ve Terbiye Kurulu kararlarıyla belirlenir; farklı branşların alan koşulları birbirinin yerine geçmez.",
+      "Akademi hazırlık eğitimine seçilmek, eğitimi başarıyla tamamlama ve atama koşullarını ortadan kaldırmaz."
+    ],
+    "preparation": [
+      "MEB-AGS alan puan türü ve konu dağılımını incele.",
+      "Diplomanın kaynak program/alan uygunluğunu başvuru döneminden önce kontrol et.",
+      "Öğretim yöntemleri, sınıf yönetimi, ölçme-değerlendirme ve çocuk/ergen gelişimi konularını geliştir.",
+      "Alanına uygun ders planı, materyal ve uygulama örnekleri hazırla.",
+      "Akademi başvuru ve yerleştirme duyurularını resmî MEB sayfalarından izle."
+    ],
+    "officialSources": [
+      {
+        "name": "MEB 2026 Millî Eğitim Akademisi 15 bin öğretmen adayı duyurusu",
+        "url": "https://meb.gov.tr/hazirlik-egitimine-alinacak-15-bin-ogretmen-adayi-icin-alan-bazinda-kontenjan-dagilimi-belli-oldu/haber/42684/tr",
+        "why": "2026 MEB-AGS, alan kontenjanı, 50 puan ve Akademi başvuru süreci."
+      },
+      {
+        "name": "MEB Personel Genel Müdürlüğü – 2026 hazırlık eğitimi duyurusu",
+        "url": "https://personel.meb.gov.tr/www/milli-egitim-akademisi-ogretmenlik-meslegine-hazirlik-egitimi-basvuru-ve-kayit-duyurusu-kasim-2026/icerik/1785/tr",
+        "why": "Öğretmen adaylarının alan ve başvuru şartları."
+      },
+      {
+        "name": "MEB Akademi başvuru sistemi",
+        "url": "https://akademibasvuru.meb.gov.tr/basvurugiris.aspx",
+        "why": "Hazırlık eğitimi elektronik başvuru ekranı."
+      },
+      {
+        "name": "Talim ve Terbiye Kurulu Başkanlığı",
+        "url": "https://ttkb.meb.gov.tr/",
+        "why": "Öğretmenlik alanlarına kaynak teşkil eden programlar ve alan kararları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "MEB-AGS sınav takvimi ve sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Öğretmen olmak için artık KPSS mi MEB-AGS mi?",
+        "a": "Yeni Millî Eğitim Akademisi hazırlık eğitimi yolunda MEB-AGS kullanılıyor. Dönem ve istihdam statüsüne göre güncel MEB duyurusu esas alınmalıdır."
+      },
+      {
+        "q": "Her bölüm mezunu öğretmen olabilir mi?",
+        "a": "Hayır. Diploma programının ilgili öğretmenlik alanına kaynak teşkil etmesi ve MEB'in alan koşulunu karşılaması gerekir."
+      },
+      {
+        "q": "50 MEB-AGS puanı atama garantisi mi?",
+        "a": "Hayır. Bu 2026 duyurusundaki asgari başvuru eşiğidir; alan kontenjanı ve puan sıralaması belirleyicidir."
+      }
+    ]
+  },
+  "kh-055": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "MEB 2026 Millî Eğitim Akademisi duyuruları ve alan kaynak program ilkeleri kontrol edildi",
+    "summary": "Özel eğitim öğretmeni; Özel gereksinimli öğrenciler için bireyselleştirilmiş eğitim programı, öğretim uyarlaması ve gelişim takibi yapmak. Kamu öğretmenliği atamasında alan, diploma ve hazırlık eğitimi koşulları MEB'in güncel alan listesi ve ilgili yıl duyurusuna göre belirlenir.",
+    "entryType": "MEB-AGS sonrası Millî Eğitim Akademisi hazırlık eğitimi ve başarıyla tamamlama süreci",
+    "education": "Özel Eğitim Öğretmenliği veya ilgili özel eğitim alanı için MEB'in kabul ettiği kaynak program gerekir.",
+    "kpss": "Öğretmen adaylarının yeni sistemde MEB-AGS puanı ve alan bazlı kontenjanla Millî Eğitim Akademisi hazırlık eğitimine seçilmesi esastır. 2026 Kasım duyurusunda başvurulan alan için en az 50 MEB-AGS puanı şartı açıklanmıştır. Eski KPSS/ÖABT atama yöntemini yeni dönem için otomatik varsayma.",
+    "ordinaryRequirements": [
+      "İlgili öğretmenlik alanına kaynak teşkil eden lisans programından mezun olmak veya MEB'in kabul ettiği denk program koşulunu sağlamak.",
+      "Başvurulan alan için ilgili yıl MEB-AGS puan türü ve taban puanını sağlamak.",
+      "MEB'in hazırlık eğitimi duyurusunda yer alan genel öğretmenlik ve kamu görevi şartlarını taşımak.",
+      "Mezuniyet programının Talim ve Terbiye Kurulu kaynak program/alan listesinde uygun olması.",
+      "Başvuru, belge ve güvenlik soruşturması süreçlerini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Alanlar arası diploma eşleştirmesi çok önemlidir; yalnızca bölüm adının benzemesi başvuru hakkı vermez.",
+      "2026 duyurusunda alan bazında kontenjan, asıl/yedek sıralaması ve MEB-AGS puan üstünlüğü uygulanmıştır; sonraki yılın kontenjanı ve barajı değişebilir.",
+      "Öğretmenlik alanı birden fazla programa kaynak olabiliyorsa aday yalnızca bir alan için başvurabilir.",
+      "Millî Eğitim Akademisi hazırlık eğitimini başarıyla tamamlamak ve ilgili atama/yerleştirme sürecini izlemek gerekir."
+    ],
+    "documents": [
+      {
+        "name": "Lisans diploması/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi veya üniversite",
+        "note": "Alan kaynak programı koşulunu kanıtlar."
+      },
+      {
+        "name": "MEB-AGS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili alanın puan türü ve yıl şartı."
+      },
+      {
+        "name": "Denklik veya kaynak program belgesi (gerekiyorsa)",
+        "where": "YÖK / üniversite / il millî eğitim müdürlüğü",
+        "note": "Başvuru sisteminde mezuniyet bulunmuyorsa duyurudaki düzeltme süreci izlenir."
+      },
+      {
+        "name": "Kimlik ve güncel iletişim bilgileri",
+        "where": "e-Devlet ve MERNİS",
+        "note": "Güvenlik araştırması ve elektronik başvuru için."
+      },
+      {
+        "name": "Sağlık, askerlik ve adli sicil beyanı",
+        "where": "Başvuru formu; kayıt aşamasında kurumun belirttiği belgeler",
+        "note": "2026 duyurusunda ilk başvuruda beyan, kayıt sırasında belge kontrolü uygulanmıştır."
+      }
+    ],
+    "applicationSteps": [
+      "MEB'in öğretmenlik alanlarına kaynak teşkil eden programlar listesini aç ve diplomanı alanla eşleştir.",
+      "İlgili yıl MEB-AGS sınavına başvur; alanın için gereken puan türünü kontrol et.",
+      "MEB'in Millî Eğitim Akademisi hazırlık eğitimi kontenjan ve başvuru duyurusunu takip et.",
+      "e-Devlet ile akademibasvuru.meb.gov.tr sistemine gir; tek bir alan seçerek başvur.",
+      "Mezuniyet ve denklik belgelerini yükle, seçtiğin il/ilçe millî eğitim müdürlüğü onayını sistemden takip et.",
+      "Puan sıralaması, asıl/yedek listesi ve eğitim merkezi yerleştirmesini takip et.",
+      "Hazırlık eğitimini başarıyla tamamla; atama ve göreve başlama aşamalarını MEB duyurularından izle."
+    ],
+    "examStages": [
+      {
+        "name": "MEB-AGS",
+        "detail": "İlgili öğretmenlik alanı için puan türü ve sınav içeriği ÖSYM kılavuzunda belirlenir."
+      },
+      {
+        "name": "Akademi hazırlık eğitimine seçilme",
+        "detail": "2026 örneğinde alan bazında MEB-AGS puan üstünlüğü, kontenjan ve asıl/yedek listesi uygulanmıştır."
+      },
+      {
+        "name": "Hazırlık eğitimi",
+        "detail": "Eğitim ve uygulama merkezinde mesleki hazırlık, uygulama ve değerlendirme süreçleri yürütülür."
+      },
+      {
+        "name": "Başarı ve atama",
+        "detail": "Eğitim başarıyla tamamlandıktan sonra ilgili mevzuat ve kontenjana göre atama süreci işler."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Özel eğitim uygulama okulları",
+        "kaynaştırma/bütünleştirme sınıfları ve destek eğitim odaları."
+      ],
+      "schedule": "Okulun ders çizelgesi ve eğitim-öğretim takvimine bağlıdır; ders dışı hazırlık, kurul, veli görüşmesi ve nöbet görevleri olabilir.",
+      "easy": "Yıllık plan, kazanım takibi, materyal hazırlığı ve sınıf rutinleri oturdukça öğretim süreci daha sistemli yürür.",
+      "hard": "Bireysel ihtiyaçların çeşitliliği, aile katılımı ve yoğun planlama.",
+      "responsibilities": [
+        "Özel gereksinimli öğrenciler için bireyselleştirilmiş eğitim programı, öğretim uyarlaması ve gelişim takibi yapmak.",
+        "Öğrencilerin güvenliğini ve gelişimini gözetmek.",
+        "Ölçme-değerlendirme, kayıt ve veli iletişimini mevzuata uygun yürütmek.",
+        "Eşitlik, kapsayıcılık, mesleki etik ve kişisel veri gizliliğini korumak."
+      ]
+    },
+    "limits": [
+      "Öğretmenlik alanına atama ve diploma eşleştirmesi MEB/Talim ve Terbiye Kurulu kararlarıyla belirlenir; farklı branşların alan koşulları birbirinin yerine geçmez.",
+      "Akademi hazırlık eğitimine seçilmek, eğitimi başarıyla tamamlama ve atama koşullarını ortadan kaldırmaz."
+    ],
+    "preparation": [
+      "MEB-AGS alan puan türü ve konu dağılımını incele.",
+      "Diplomanın kaynak program/alan uygunluğunu başvuru döneminden önce kontrol et.",
+      "Öğretim yöntemleri, sınıf yönetimi, ölçme-değerlendirme ve çocuk/ergen gelişimi konularını geliştir.",
+      "Alanına uygun ders planı, materyal ve uygulama örnekleri hazırla.",
+      "Akademi başvuru ve yerleştirme duyurularını resmî MEB sayfalarından izle."
+    ],
+    "officialSources": [
+      {
+        "name": "MEB 2026 Millî Eğitim Akademisi 15 bin öğretmen adayı duyurusu",
+        "url": "https://meb.gov.tr/hazirlik-egitimine-alinacak-15-bin-ogretmen-adayi-icin-alan-bazinda-kontenjan-dagilimi-belli-oldu/haber/42684/tr",
+        "why": "2026 MEB-AGS, alan kontenjanı, 50 puan ve Akademi başvuru süreci."
+      },
+      {
+        "name": "MEB Personel Genel Müdürlüğü – 2026 hazırlık eğitimi duyurusu",
+        "url": "https://personel.meb.gov.tr/www/milli-egitim-akademisi-ogretmenlik-meslegine-hazirlik-egitimi-basvuru-ve-kayit-duyurusu-kasim-2026/icerik/1785/tr",
+        "why": "Öğretmen adaylarının alan ve başvuru şartları."
+      },
+      {
+        "name": "MEB Akademi başvuru sistemi",
+        "url": "https://akademibasvuru.meb.gov.tr/basvurugiris.aspx",
+        "why": "Hazırlık eğitimi elektronik başvuru ekranı."
+      },
+      {
+        "name": "Talim ve Terbiye Kurulu Başkanlığı",
+        "url": "https://ttkb.meb.gov.tr/",
+        "why": "Öğretmenlik alanlarına kaynak teşkil eden programlar ve alan kararları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "MEB-AGS sınav takvimi ve sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Öğretmen olmak için artık KPSS mi MEB-AGS mi?",
+        "a": "Yeni Millî Eğitim Akademisi hazırlık eğitimi yolunda MEB-AGS kullanılıyor. Dönem ve istihdam statüsüne göre güncel MEB duyurusu esas alınmalıdır."
+      },
+      {
+        "q": "Her bölüm mezunu öğretmen olabilir mi?",
+        "a": "Hayır. Diploma programının ilgili öğretmenlik alanına kaynak teşkil etmesi ve MEB'in alan koşulunu karşılaması gerekir."
+      },
+      {
+        "q": "50 MEB-AGS puanı atama garantisi mi?",
+        "a": "Hayır. Bu 2026 duyurusundaki asgari başvuru eşiğidir; alan kontenjanı ve puan sıralaması belirleyicidir."
+      }
+    ]
+  },
+  "kh-056": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "MEB 2026 Millî Eğitim Akademisi duyuruları ve alan kaynak program ilkeleri kontrol edildi",
+    "summary": "Beden eğitimi öğretmeni; Fiziksel okuryazarlık, hareket becerileri, spor kültürü, oyun ve güvenli fiziksel etkinlikleri öğretmek. Kamu öğretmenliği atamasında alan, diploma ve hazırlık eğitimi koşulları MEB'in güncel alan listesi ve ilgili yıl duyurusuna göre belirlenir.",
+    "entryType": "MEB-AGS sonrası Millî Eğitim Akademisi hazırlık eğitimi ve başarıyla tamamlama süreci",
+    "education": "Beden Eğitimi ve Spor Öğretmenliği veya MEB'in ilgili alan için kabul ettiği kaynak program ve özel şartlar gerekir.",
+    "kpss": "Öğretmen adaylarının yeni sistemde MEB-AGS puanı ve alan bazlı kontenjanla Millî Eğitim Akademisi hazırlık eğitimine seçilmesi esastır. 2026 Kasım duyurusunda başvurulan alan için en az 50 MEB-AGS puanı şartı açıklanmıştır. Eski KPSS/ÖABT atama yöntemini yeni dönem için otomatik varsayma.",
+    "ordinaryRequirements": [
+      "İlgili öğretmenlik alanına kaynak teşkil eden lisans programından mezun olmak veya MEB'in kabul ettiği denk program koşulunu sağlamak.",
+      "Başvurulan alan için ilgili yıl MEB-AGS puan türü ve taban puanını sağlamak.",
+      "MEB'in hazırlık eğitimi duyurusunda yer alan genel öğretmenlik ve kamu görevi şartlarını taşımak.",
+      "Mezuniyet programının Talim ve Terbiye Kurulu kaynak program/alan listesinde uygun olması.",
+      "Başvuru, belge ve güvenlik soruşturması süreçlerini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Alanlar arası diploma eşleştirmesi çok önemlidir; yalnızca bölüm adının benzemesi başvuru hakkı vermez.",
+      "2026 duyurusunda alan bazında kontenjan, asıl/yedek sıralaması ve MEB-AGS puan üstünlüğü uygulanmıştır; sonraki yılın kontenjanı ve barajı değişebilir.",
+      "Öğretmenlik alanı birden fazla programa kaynak olabiliyorsa aday yalnızca bir alan için başvurabilir.",
+      "Millî Eğitim Akademisi hazırlık eğitimini başarıyla tamamlamak ve ilgili atama/yerleştirme sürecini izlemek gerekir."
+    ],
+    "documents": [
+      {
+        "name": "Lisans diploması/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi veya üniversite",
+        "note": "Alan kaynak programı koşulunu kanıtlar."
+      },
+      {
+        "name": "MEB-AGS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili alanın puan türü ve yıl şartı."
+      },
+      {
+        "name": "Denklik veya kaynak program belgesi (gerekiyorsa)",
+        "where": "YÖK / üniversite / il millî eğitim müdürlüğü",
+        "note": "Başvuru sisteminde mezuniyet bulunmuyorsa duyurudaki düzeltme süreci izlenir."
+      },
+      {
+        "name": "Kimlik ve güncel iletişim bilgileri",
+        "where": "e-Devlet ve MERNİS",
+        "note": "Güvenlik araştırması ve elektronik başvuru için."
+      },
+      {
+        "name": "Sağlık, askerlik ve adli sicil beyanı",
+        "where": "Başvuru formu; kayıt aşamasında kurumun belirttiği belgeler",
+        "note": "2026 duyurusunda ilk başvuruda beyan, kayıt sırasında belge kontrolü uygulanmıştır."
+      }
+    ],
+    "applicationSteps": [
+      "MEB'in öğretmenlik alanlarına kaynak teşkil eden programlar listesini aç ve diplomanı alanla eşleştir.",
+      "İlgili yıl MEB-AGS sınavına başvur; alanın için gereken puan türünü kontrol et.",
+      "MEB'in Millî Eğitim Akademisi hazırlık eğitimi kontenjan ve başvuru duyurusunu takip et.",
+      "e-Devlet ile akademibasvuru.meb.gov.tr sistemine gir; tek bir alan seçerek başvur.",
+      "Mezuniyet ve denklik belgelerini yükle, seçtiğin il/ilçe millî eğitim müdürlüğü onayını sistemden takip et.",
+      "Puan sıralaması, asıl/yedek listesi ve eğitim merkezi yerleştirmesini takip et.",
+      "Hazırlık eğitimini başarıyla tamamla; atama ve göreve başlama aşamalarını MEB duyurularından izle."
+    ],
+    "examStages": [
+      {
+        "name": "MEB-AGS",
+        "detail": "İlgili öğretmenlik alanı için puan türü ve sınav içeriği ÖSYM kılavuzunda belirlenir."
+      },
+      {
+        "name": "Akademi hazırlık eğitimine seçilme",
+        "detail": "2026 örneğinde alan bazında MEB-AGS puan üstünlüğü, kontenjan ve asıl/yedek listesi uygulanmıştır."
+      },
+      {
+        "name": "Hazırlık eğitimi",
+        "detail": "Eğitim ve uygulama merkezinde mesleki hazırlık, uygulama ve değerlendirme süreçleri yürütülür."
+      },
+      {
+        "name": "Başarı ve atama",
+        "detail": "Eğitim başarıyla tamamlandıktan sonra ilgili mevzuat ve kontenjana göre atama süreci işler."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "İlkokul",
+        "ortaokul ve lise spor salonları/sahaları."
+      ],
+      "schedule": "Okulun ders çizelgesi ve eğitim-öğretim takvimine bağlıdır; ders dışı hazırlık, kurul, veli görüşmesi ve nöbet görevleri olabilir.",
+      "easy": "Yıllık plan, kazanım takibi, materyal hazırlığı ve sınıf rutinleri oturdukça öğretim süreci daha sistemli yürür.",
+      "hard": "Açık alan ve hava koşulları, öğrenci güvenliği, ekipman ve farklı fiziksel yeterlilikler.",
+      "responsibilities": [
+        "Fiziksel okuryazarlık, hareket becerileri, spor kültürü, oyun ve güvenli fiziksel etkinlikleri öğretmek.",
+        "Öğrencilerin güvenliğini ve gelişimini gözetmek.",
+        "Ölçme-değerlendirme, kayıt ve veli iletişimini mevzuata uygun yürütmek.",
+        "Eşitlik, kapsayıcılık, mesleki etik ve kişisel veri gizliliğini korumak."
+      ]
+    },
+    "limits": [
+      "Öğretmenlik alanına atama ve diploma eşleştirmesi MEB/Talim ve Terbiye Kurulu kararlarıyla belirlenir; farklı branşların alan koşulları birbirinin yerine geçmez.",
+      "Akademi hazırlık eğitimine seçilmek, eğitimi başarıyla tamamlama ve atama koşullarını ortadan kaldırmaz."
+    ],
+    "preparation": [
+      "MEB-AGS alan puan türü ve konu dağılımını incele.",
+      "Diplomanın kaynak program/alan uygunluğunu başvuru döneminden önce kontrol et.",
+      "Öğretim yöntemleri, sınıf yönetimi, ölçme-değerlendirme ve çocuk/ergen gelişimi konularını geliştir.",
+      "Alanına uygun ders planı, materyal ve uygulama örnekleri hazırla.",
+      "Akademi başvuru ve yerleştirme duyurularını resmî MEB sayfalarından izle."
+    ],
+    "officialSources": [
+      {
+        "name": "MEB 2026 Millî Eğitim Akademisi 15 bin öğretmen adayı duyurusu",
+        "url": "https://meb.gov.tr/hazirlik-egitimine-alinacak-15-bin-ogretmen-adayi-icin-alan-bazinda-kontenjan-dagilimi-belli-oldu/haber/42684/tr",
+        "why": "2026 MEB-AGS, alan kontenjanı, 50 puan ve Akademi başvuru süreci."
+      },
+      {
+        "name": "MEB Personel Genel Müdürlüğü – 2026 hazırlık eğitimi duyurusu",
+        "url": "https://personel.meb.gov.tr/www/milli-egitim-akademisi-ogretmenlik-meslegine-hazirlik-egitimi-basvuru-ve-kayit-duyurusu-kasim-2026/icerik/1785/tr",
+        "why": "Öğretmen adaylarının alan ve başvuru şartları."
+      },
+      {
+        "name": "MEB Akademi başvuru sistemi",
+        "url": "https://akademibasvuru.meb.gov.tr/basvurugiris.aspx",
+        "why": "Hazırlık eğitimi elektronik başvuru ekranı."
+      },
+      {
+        "name": "Talim ve Terbiye Kurulu Başkanlığı",
+        "url": "https://ttkb.meb.gov.tr/",
+        "why": "Öğretmenlik alanlarına kaynak teşkil eden programlar ve alan kararları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "MEB-AGS sınav takvimi ve sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Öğretmen olmak için artık KPSS mi MEB-AGS mi?",
+        "a": "Yeni Millî Eğitim Akademisi hazırlık eğitimi yolunda MEB-AGS kullanılıyor. Dönem ve istihdam statüsüne göre güncel MEB duyurusu esas alınmalıdır."
+      },
+      {
+        "q": "Her bölüm mezunu öğretmen olabilir mi?",
+        "a": "Hayır. Diploma programının ilgili öğretmenlik alanına kaynak teşkil etmesi ve MEB'in alan koşulunu karşılaması gerekir."
+      },
+      {
+        "q": "50 MEB-AGS puanı atama garantisi mi?",
+        "a": "Hayır. Bu 2026 duyurusundaki asgari başvuru eşiğidir; alan kontenjanı ve puan sıralaması belirleyicidir."
+      }
+    ]
+  },
+  "kh-057": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "MEB 2026 Millî Eğitim Akademisi duyuruları ve alan kaynak program ilkeleri kontrol edildi",
+    "summary": "Meslek dersi öğretmeni; Mesleki bilgi, uygulama, atölye/laboratuvar güvenliği ve sektör becerilerini öğretmek. Kamu öğretmenliği atamasında alan, diploma ve hazırlık eğitimi koşulları MEB'in güncel alan listesi ve ilgili yıl duyurusuna göre belirlenir.",
+    "entryType": "MEB-AGS sonrası Millî Eğitim Akademisi hazırlık eğitimi ve başarıyla tamamlama süreci",
+    "education": "Öğretilecek meslek alanına uygun öğretmenlik veya teknik lisans programı ve MEB kaynak program/alan şartları gerekir.",
+    "kpss": "Öğretmen adaylarının yeni sistemde MEB-AGS puanı ve alan bazlı kontenjanla Millî Eğitim Akademisi hazırlık eğitimine seçilmesi esastır. 2026 Kasım duyurusunda başvurulan alan için en az 50 MEB-AGS puanı şartı açıklanmıştır. Eski KPSS/ÖABT atama yöntemini yeni dönem için otomatik varsayma.",
+    "ordinaryRequirements": [
+      "İlgili öğretmenlik alanına kaynak teşkil eden lisans programından mezun olmak veya MEB'in kabul ettiği denk program koşulunu sağlamak.",
+      "Başvurulan alan için ilgili yıl MEB-AGS puan türü ve taban puanını sağlamak.",
+      "MEB'in hazırlık eğitimi duyurusunda yer alan genel öğretmenlik ve kamu görevi şartlarını taşımak.",
+      "Mezuniyet programının Talim ve Terbiye Kurulu kaynak program/alan listesinde uygun olması.",
+      "Başvuru, belge ve güvenlik soruşturması süreçlerini tamamlamak."
+    ],
+    "specialRequirements": [
+      "Alanlar arası diploma eşleştirmesi çok önemlidir; yalnızca bölüm adının benzemesi başvuru hakkı vermez.",
+      "2026 duyurusunda alan bazında kontenjan, asıl/yedek sıralaması ve MEB-AGS puan üstünlüğü uygulanmıştır; sonraki yılın kontenjanı ve barajı değişebilir.",
+      "Öğretmenlik alanı birden fazla programa kaynak olabiliyorsa aday yalnızca bir alan için başvurabilir.",
+      "Millî Eğitim Akademisi hazırlık eğitimini başarıyla tamamlamak ve ilgili atama/yerleştirme sürecini izlemek gerekir."
+    ],
+    "documents": [
+      {
+        "name": "Lisans diploması/mezuniyet belgesi",
+        "where": "e-Devlet YÖK mezun belgesi veya üniversite",
+        "note": "Alan kaynak programı koşulunu kanıtlar."
+      },
+      {
+        "name": "MEB-AGS sonuç bilgisi",
+        "where": "ÖSYM AİS",
+        "note": "İlgili alanın puan türü ve yıl şartı."
+      },
+      {
+        "name": "Denklik veya kaynak program belgesi (gerekiyorsa)",
+        "where": "YÖK / üniversite / il millî eğitim müdürlüğü",
+        "note": "Başvuru sisteminde mezuniyet bulunmuyorsa duyurudaki düzeltme süreci izlenir."
+      },
+      {
+        "name": "Kimlik ve güncel iletişim bilgileri",
+        "where": "e-Devlet ve MERNİS",
+        "note": "Güvenlik araştırması ve elektronik başvuru için."
+      },
+      {
+        "name": "Sağlık, askerlik ve adli sicil beyanı",
+        "where": "Başvuru formu; kayıt aşamasında kurumun belirttiği belgeler",
+        "note": "2026 duyurusunda ilk başvuruda beyan, kayıt sırasında belge kontrolü uygulanmıştır."
+      }
+    ],
+    "applicationSteps": [
+      "MEB'in öğretmenlik alanlarına kaynak teşkil eden programlar listesini aç ve diplomanı alanla eşleştir.",
+      "İlgili yıl MEB-AGS sınavına başvur; alanın için gereken puan türünü kontrol et.",
+      "MEB'in Millî Eğitim Akademisi hazırlık eğitimi kontenjan ve başvuru duyurusunu takip et.",
+      "e-Devlet ile akademibasvuru.meb.gov.tr sistemine gir; tek bir alan seçerek başvur.",
+      "Mezuniyet ve denklik belgelerini yükle, seçtiğin il/ilçe millî eğitim müdürlüğü onayını sistemden takip et.",
+      "Puan sıralaması, asıl/yedek listesi ve eğitim merkezi yerleştirmesini takip et.",
+      "Hazırlık eğitimini başarıyla tamamla; atama ve göreve başlama aşamalarını MEB duyurularından izle."
+    ],
+    "examStages": [
+      {
+        "name": "MEB-AGS",
+        "detail": "İlgili öğretmenlik alanı için puan türü ve sınav içeriği ÖSYM kılavuzunda belirlenir."
+      },
+      {
+        "name": "Akademi hazırlık eğitimine seçilme",
+        "detail": "2026 örneğinde alan bazında MEB-AGS puan üstünlüğü, kontenjan ve asıl/yedek listesi uygulanmıştır."
+      },
+      {
+        "name": "Hazırlık eğitimi",
+        "detail": "Eğitim ve uygulama merkezinde mesleki hazırlık, uygulama ve değerlendirme süreçleri yürütülür."
+      },
+      {
+        "name": "Başarı ve atama",
+        "detail": "Eğitim başarıyla tamamlandıktan sonra ilgili mevzuat ve kontenjana göre atama süreci işler."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Mesleki ve teknik Anadolu liseleri",
+        "atölyeler",
+        "laboratuvar ve uygulama işletmeleri."
+      ],
+      "schedule": "Okulun ders çizelgesi ve eğitim-öğretim takvimine bağlıdır; ders dışı hazırlık, kurul, veli görüşmesi ve nöbet görevleri olabilir.",
+      "easy": "Yıllık plan, kazanım takibi, materyal hazırlığı ve sınıf rutinleri oturdukça öğretim süreci daha sistemli yürür.",
+      "hard": "Teknolojinin güncellenmesi, atölye güvenliği, ekipman bakımı ve sektörle bağ kurma.",
+      "responsibilities": [
+        "Mesleki bilgi, uygulama, atölye/laboratuvar güvenliği ve sektör becerilerini öğretmek.",
+        "Öğrencilerin güvenliğini ve gelişimini gözetmek.",
+        "Ölçme-değerlendirme, kayıt ve veli iletişimini mevzuata uygun yürütmek.",
+        "Eşitlik, kapsayıcılık, mesleki etik ve kişisel veri gizliliğini korumak."
+      ]
+    },
+    "limits": [
+      "Öğretmenlik alanına atama ve diploma eşleştirmesi MEB/Talim ve Terbiye Kurulu kararlarıyla belirlenir; farklı branşların alan koşulları birbirinin yerine geçmez.",
+      "Akademi hazırlık eğitimine seçilmek, eğitimi başarıyla tamamlama ve atama koşullarını ortadan kaldırmaz."
+    ],
+    "preparation": [
+      "MEB-AGS alan puan türü ve konu dağılımını incele.",
+      "Diplomanın kaynak program/alan uygunluğunu başvuru döneminden önce kontrol et.",
+      "Öğretim yöntemleri, sınıf yönetimi, ölçme-değerlendirme ve çocuk/ergen gelişimi konularını geliştir.",
+      "Alanına uygun ders planı, materyal ve uygulama örnekleri hazırla.",
+      "Akademi başvuru ve yerleştirme duyurularını resmî MEB sayfalarından izle."
+    ],
+    "officialSources": [
+      {
+        "name": "MEB 2026 Millî Eğitim Akademisi 15 bin öğretmen adayı duyurusu",
+        "url": "https://meb.gov.tr/hazirlik-egitimine-alinacak-15-bin-ogretmen-adayi-icin-alan-bazinda-kontenjan-dagilimi-belli-oldu/haber/42684/tr",
+        "why": "2026 MEB-AGS, alan kontenjanı, 50 puan ve Akademi başvuru süreci."
+      },
+      {
+        "name": "MEB Personel Genel Müdürlüğü – 2026 hazırlık eğitimi duyurusu",
+        "url": "https://personel.meb.gov.tr/www/milli-egitim-akademisi-ogretmenlik-meslegine-hazirlik-egitimi-basvuru-ve-kayit-duyurusu-kasim-2026/icerik/1785/tr",
+        "why": "Öğretmen adaylarının alan ve başvuru şartları."
+      },
+      {
+        "name": "MEB Akademi başvuru sistemi",
+        "url": "https://akademibasvuru.meb.gov.tr/basvurugiris.aspx",
+        "why": "Hazırlık eğitimi elektronik başvuru ekranı."
+      },
+      {
+        "name": "Talim ve Terbiye Kurulu Başkanlığı",
+        "url": "https://ttkb.meb.gov.tr/",
+        "why": "Öğretmenlik alanlarına kaynak teşkil eden programlar ve alan kararları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "MEB-AGS sınav takvimi ve sonuçları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Öğretmen olmak için artık KPSS mi MEB-AGS mi?",
+        "a": "Yeni Millî Eğitim Akademisi hazırlık eğitimi yolunda MEB-AGS kullanılıyor. Dönem ve istihdam statüsüne göre güncel MEB duyurusu esas alınmalıdır."
+      },
+      {
+        "q": "Her bölüm mezunu öğretmen olabilir mi?",
+        "a": "Hayır. Diploma programının ilgili öğretmenlik alanına kaynak teşkil etmesi ve MEB'in alan koşulunu karşılaması gerekir."
+      },
+      {
+        "q": "50 MEB-AGS puanı atama garantisi mi?",
+        "a": "Hayır. Bu 2026 duyurusundaki asgari başvuru eşiğidir; alan kontenjanı ve puan sıralaması belirleyicidir."
+      }
+    ]
+  },
+  "kh-058": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2547 sayılı Kanun, 2026 akademik kadro ilanı örneği ve YÖK/ÜAK süreçleri kontrol edildi",
+    "summary": "Araştırma görevlisi; Araştırma, literatür taraması, deney/veri toplama, akademik yayın ve ders/üniversite faaliyetlerine destek. Üniversite kadrolarında bölüm, bilim alanı, yayın ölçütleri ve deneyim şartları ilanı yayımlayan üniversite tarafından ayrıca belirlenir.",
+    "entryType": "Üniversitenin Resmî Gazete/ilan.gov.tr üzerinden yayımladığı akademik personel ilanı veya ÜAK doçentlik başvurusu",
+    "education": "İlgili anabilim dalında lisans mezuniyeti ve başvuru sırasında tezli yüksek lisans, doktora veya sanatta yeterlik öğrenciliği gerekir.",
+    "kpss": "Akademik personel alımları genel KPSS-B yerleştirmesiyle yapılmaz. Araştırma görevlisi ve öğretim görevlisi ilanlarında ALES ve yabancı dil puanı ile özel sınav/değerlendirme şartları bulunabilir; öğretim üyesi kadrolarında doktora/doçentlik ve üniversitenin akademik ölçütleri esas alınır.",
+    "ordinaryRequirements": [
+      "İlanın bilim alanı, bölüm, anabilim dalı ve özel mezuniyet koşulunu karşılamak.",
+      "Araştırma görevlisi/öğretim görevlisi kadrolarında ilgili mevzuat ve ilanda istenen ALES/yabancı dil koşullarını sağlamak.",
+      "Öğretim üyesi kadrolarında doktora/uzmanlık/doçentlik gibi ilgili akademik yeterliliğe sahip olmak.",
+      "İlanın yaş, lisansüstü öğrencilik, deneyim, yayın ve diğer özel şartlarını taşımak.",
+      "Başvuru evrakını ilanda belirtilen üniversite birimine ve süre içinde teslim etmek."
+    ],
+    "specialRequirements": [
+      "2026 tarihli resmî ilan örneğinde araştırma görevlisi için sınav yılının 1 Ocak günü itibarıyla 35 yaşını doldurmamış olmak ve tezli yüksek lisans/doktora/sanatta yeterlik öğrencisi olmak şartları yer almıştır; her yeni ilanın koşulu ayrıca okunmalıdır.",
+      "Araştırma görevlisi kadroları 2547 sayılı Kanunun 50/d statüsünde ilan edilebilir; kadro ve lisansüstü eğitim ilişkisini incele.",
+      "Anabilim dalı ve lisansüstü program uyumu önemlidir."
+    ],
+    "documents": [
+      {
+        "name": "Diploma ve mezuniyet belgeleri",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın istediği lisans, yüksek lisans, doktora veya uzmanlık dereceleri."
+      },
+      {
+        "name": "ALES sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlan gerektiriyorsa puan türü ve geçerlilik süresi."
+      },
+      {
+        "name": "Yabancı dil sonuç belgesi",
+        "where": "ÖSYM veya kabul edilen sınav kurumu",
+        "note": "İlanın kabul ettiği sınav ve puan."
+      },
+      {
+        "name": "Lisansüstü öğrenci belgesi",
+        "where": "Üniversite öğrenci işleri / e-Devlet",
+        "note": "Araştırma görevlisi ilanında istenebilir."
+      },
+      {
+        "name": "Yayın ve akademik faaliyet dosyası",
+        "where": "Adayın akademik kayıtları, ORCID/YÖKSİS ve yayıncı kayıtları",
+        "note": "Öğretim üyesi ve bazı akademik ilanlarda."
+      },
+      {
+        "name": "Özgeçmiş ve başvuru dilekçesi",
+        "where": "İlanı yayımlayan üniversitenin personel dairesi",
+        "note": "İlanın istediği format ve sayıda."
+      }
+    ],
+    "applicationSteps": [
+      "Üniversitenin ve ilgili fakültenin akademik kadro ilanını bul; bölüm/anabilim dalı ve özel şartları dikkatle oku.",
+      "ALES, yabancı dil, lisansüstü öğrenci olma, mezuniyet ve yayın koşullarını kontrol et.",
+      "Diploma, transkript, öğrenci belgesi, yayın listesi ve diğer belgeleri ilandaki biçimde hazırla.",
+      "Başvuruyu ilan metninde belirtilen elektronik sistem veya üniversite personel birimine yap.",
+      "Ön değerlendirme, giriş sınavı, jüri değerlendirmesi ve sonuç takvimini üniversitenin sitesinden izle.",
+      "Atama ve göreve başlama için istenen ek belgeleri tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "İlanın mezuniyet, ALES, yabancı dil, yaş ve özel koşulları kontrol edilir."
+      },
+      {
+        "name": "Giriş sınavı/jüri değerlendirmesi",
+        "detail": "Araştırma görevlisi ve öğretim görevlisi ilanlarında yazılı/sözlü sınav olabilir; öğretim üyesi başvurularında bilimsel dosya ve jüri değerlendirmesi yapılır."
+      },
+      {
+        "name": "Sonuç ve atama",
+        "detail": "Üniversite başarı sonuçlarını ilan eder; atama işlemi kadro ve mevzuat şartlarına göre tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Fakülte",
+        "enstitü",
+        "laboratuvar",
+        "araştırma merkezi ve saha çalışmaları."
+      ],
+      "schedule": "Akademik takvim, ders programı, araştırma projeleri ve bölüm görevlerine bağlıdır. Ders dışı hazırlık, yayın, kurul ve danışmanlık işleri de zaman alır.",
+      "easy": "Akademik takvim, araştırma planı ve bölüm içi iş bölümü oturdukça dönemsel iş akışı daha öngörülebilir olur.",
+      "hard": "Akademik yayın baskısı, lisansüstü eğitim ve araştırma görevlerini birlikte yürütme.",
+      "responsibilities": [
+        "Araştırma, literatür taraması, deney/veri toplama, akademik yayın ve ders/üniversite faaliyetlerine destek.",
+        "Bilimsel dürüstlük, kaynak gösterme ve araştırma etiğine uymak.",
+        "Öğrenci değerlendirmelerini şeffaf ve ölçülebilir yürütmek.",
+        "Üniversitenin eğitim, araştırma ve toplumsal katkı görevlerine katılmak."
+      ]
+    },
+    "limits": [
+      "Akademik kadro ilanlarında üniversiteye özgü özel şartlar belirleyici olabilir; başka üniversitenin ilanındaki şartları emsal sayma.",
+      "Araştırma görevlisi, öğretim görevlisi ve öğretim üyesi statüleri aynı kariyer basamağı veya sözleşme türü değildir."
+    ],
+    "preparation": [
+      "İlgili bilim alanında akademik CV ve yayın/tez dosyanı güncel tut.",
+      "ALES ve yabancı dil puanını ilanlarda istenen seviyeye göre hazırla.",
+      "Üniversitenin atama-yükseltme yönergesini ve ilan özel şartlarını oku.",
+      "Araştırma yöntemleri, akademik yazım ve bilimsel etik bilgisini geliştir.",
+      "Başvuru takvimini ve sonuçları üniversitenin resmî sitesinden takip et."
+    ],
+    "officialSources": [
+      {
+        "name": "2547 sayılı Yükseköğretim Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2547.htm",
+        "why": "Öğretim elemanı, araştırma görevlisi ve öğretim üyesi statüleri."
+      },
+      {
+        "name": "2026 öğretim elemanı alım ilanı örneği – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260722.pdf",
+        "why": "Araştırma görevlisi yaş/lisansüstü öğrenci şartı ve öğretim görevlisi tezli yüksek lisans koşulu örneği."
+      },
+      {
+        "name": "Yükseköğretim Kurulu",
+        "url": "https://www.yok.gov.tr/",
+        "why": "Yükseköğretim mevzuatı ve akademik personel duyuruları."
+      },
+      {
+        "name": "Üniversitelerarası Kurul",
+        "url": "https://www.uak.gov.tr/",
+        "why": "Doçentlik başvuru, alan ve değerlendirme süreçleri."
+      },
+      {
+        "name": "İlan.gov.tr",
+        "url": "https://www.ilan.gov.tr/",
+        "why": "Üniversite akademik kadro ilanlarının yayımlandığı resmî ilan platformu."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Akademik kadrolara KPSS ile mi girilir?",
+        "a": "Genel KPSS-B yerleştirmesi değildir; ALES, yabancı dil, akademik derece ve üniversite ilanındaki sınav koşulları uygulanır."
+      },
+      {
+        "q": "Araştırma görevlisi olmak için yüksek lisans şart mı?",
+        "a": "2026 resmî ilan örneğinde tezli yüksek lisans, doktora veya sanatta yeterlik öğrenciliği aranmıştır; güncel mevzuat ve ilan esas alınmalıdır."
+      },
+      {
+        "q": "Okutman kadrosu hâlâ var mı?",
+        "a": "Okutman unvanı 2018'de kaldırıldı. Güncel ilanlarda çoğunlukla öğretim görevlisi ve yabancı dil öğretim görevlisi unvanı kullanılır."
+      }
+    ]
+  },
+  "kh-059": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2547 sayılı Kanun, 2026 akademik kadro ilanı örneği ve YÖK/ÜAK süreçleri kontrol edildi",
+    "summary": "Öğretim görevlisi; Ders, uygulama, laboratuvar/atölye eğitimi ve alan uzmanlığına dayalı öğretim faaliyetleri. Üniversite kadrolarında bölüm, bilim alanı, yayın ölçütleri ve deneyim şartları ilanı yayımlayan üniversite tarafından ayrıca belirlenir.",
+    "entryType": "Üniversitenin Resmî Gazete/ilan.gov.tr üzerinden yayımladığı akademik personel ilanı veya ÜAK doçentlik başvurusu",
+    "education": "Genel kural olarak en az tezli yüksek lisans; bazı meslek yüksekokulu uzmanlık alanlarında mevzuatın izin verdiği farklı şartlar ve alan tecrübesi uygulanabilir.",
+    "kpss": "Akademik personel alımları genel KPSS-B yerleştirmesiyle yapılmaz. Araştırma görevlisi ve öğretim görevlisi ilanlarında ALES ve yabancı dil puanı ile özel sınav/değerlendirme şartları bulunabilir; öğretim üyesi kadrolarında doktora/doçentlik ve üniversitenin akademik ölçütleri esas alınır.",
+    "ordinaryRequirements": [
+      "İlanın bilim alanı, bölüm, anabilim dalı ve özel mezuniyet koşulunu karşılamak.",
+      "Araştırma görevlisi/öğretim görevlisi kadrolarında ilgili mevzuat ve ilanda istenen ALES/yabancı dil koşullarını sağlamak.",
+      "Öğretim üyesi kadrolarında doktora/uzmanlık/doçentlik gibi ilgili akademik yeterliliğe sahip olmak.",
+      "İlanın yaş, lisansüstü öğrencilik, deneyim, yayın ve diğer özel şartlarını taşımak.",
+      "Başvuru evrakını ilanda belirtilen üniversite birimine ve süre içinde teslim etmek."
+    ],
+    "specialRequirements": [
+      "Öğretim görevlisi kadrosunda genel kural tezli yüksek lisans derecesidir; YÖK'ün belirlediği MYO uzmanlık alanlarında özel istisnalar bulunabilir.",
+      "Yabancı dil öğretim elemanlarında yabancı dil puanı, alan diploması ve öğretim deneyimi ilanla belirlenir.",
+      "Okutman unvanı güncel kadro terminolojisi değildir; ilanlarda kullanılan yeni unvanı kontrol et."
+    ],
+    "documents": [
+      {
+        "name": "Diploma ve mezuniyet belgeleri",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın istediği lisans, yüksek lisans, doktora veya uzmanlık dereceleri."
+      },
+      {
+        "name": "ALES sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlan gerektiriyorsa puan türü ve geçerlilik süresi."
+      },
+      {
+        "name": "Yabancı dil sonuç belgesi",
+        "where": "ÖSYM veya kabul edilen sınav kurumu",
+        "note": "İlanın kabul ettiği sınav ve puan."
+      },
+      {
+        "name": "Lisansüstü öğrenci belgesi",
+        "where": "Üniversite öğrenci işleri / e-Devlet",
+        "note": "Araştırma görevlisi ilanında istenebilir."
+      },
+      {
+        "name": "Yayın ve akademik faaliyet dosyası",
+        "where": "Adayın akademik kayıtları, ORCID/YÖKSİS ve yayıncı kayıtları",
+        "note": "Öğretim üyesi ve bazı akademik ilanlarda."
+      },
+      {
+        "name": "Özgeçmiş ve başvuru dilekçesi",
+        "where": "İlanı yayımlayan üniversitenin personel dairesi",
+        "note": "İlanın istediği format ve sayıda."
+      }
+    ],
+    "applicationSteps": [
+      "Üniversitenin ve ilgili fakültenin akademik kadro ilanını bul; bölüm/anabilim dalı ve özel şartları dikkatle oku.",
+      "ALES, yabancı dil, lisansüstü öğrenci olma, mezuniyet ve yayın koşullarını kontrol et.",
+      "Diploma, transkript, öğrenci belgesi, yayın listesi ve diğer belgeleri ilandaki biçimde hazırla.",
+      "Başvuruyu ilan metninde belirtilen elektronik sistem veya üniversite personel birimine yap.",
+      "Ön değerlendirme, giriş sınavı, jüri değerlendirmesi ve sonuç takvimini üniversitenin sitesinden izle.",
+      "Atama ve göreve başlama için istenen ek belgeleri tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "İlanın mezuniyet, ALES, yabancı dil, yaş ve özel koşulları kontrol edilir."
+      },
+      {
+        "name": "Giriş sınavı/jüri değerlendirmesi",
+        "detail": "Araştırma görevlisi ve öğretim görevlisi ilanlarında yazılı/sözlü sınav olabilir; öğretim üyesi başvurularında bilimsel dosya ve jüri değerlendirmesi yapılır."
+      },
+      {
+        "name": "Sonuç ve atama",
+        "detail": "Üniversite başarı sonuçlarını ilan eder; atama işlemi kadro ve mevzuat şartlarına göre tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Üniversite fakülte ve yüksekokulları",
+        "meslek yüksekokulları",
+        "uygulama birimleri."
+      ],
+      "schedule": "Akademik takvim, ders programı, araştırma projeleri ve bölüm görevlerine bağlıdır. Ders dışı hazırlık, yayın, kurul ve danışmanlık işleri de zaman alır.",
+      "easy": "Akademik takvim, araştırma planı ve bölüm içi iş bölümü oturdukça dönemsel iş akışı daha öngörülebilir olur.",
+      "hard": "Ders yükü, öğrenci değerlendirmesi ve alan bilgisini güncel tutma.",
+      "responsibilities": [
+        "Ders, uygulama, laboratuvar/atölye eğitimi ve alan uzmanlığına dayalı öğretim faaliyetleri.",
+        "Bilimsel dürüstlük, kaynak gösterme ve araştırma etiğine uymak.",
+        "Öğrenci değerlendirmelerini şeffaf ve ölçülebilir yürütmek.",
+        "Üniversitenin eğitim, araştırma ve toplumsal katkı görevlerine katılmak."
+      ]
+    },
+    "limits": [
+      "Akademik kadro ilanlarında üniversiteye özgü özel şartlar belirleyici olabilir; başka üniversitenin ilanındaki şartları emsal sayma.",
+      "Araştırma görevlisi, öğretim görevlisi ve öğretim üyesi statüleri aynı kariyer basamağı veya sözleşme türü değildir."
+    ],
+    "preparation": [
+      "İlgili bilim alanında akademik CV ve yayın/tez dosyanı güncel tut.",
+      "ALES ve yabancı dil puanını ilanlarda istenen seviyeye göre hazırla.",
+      "Üniversitenin atama-yükseltme yönergesini ve ilan özel şartlarını oku.",
+      "Araştırma yöntemleri, akademik yazım ve bilimsel etik bilgisini geliştir.",
+      "Başvuru takvimini ve sonuçları üniversitenin resmî sitesinden takip et."
+    ],
+    "officialSources": [
+      {
+        "name": "2547 sayılı Yükseköğretim Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2547.htm",
+        "why": "Öğretim elemanı, araştırma görevlisi ve öğretim üyesi statüleri."
+      },
+      {
+        "name": "2026 öğretim elemanı alım ilanı örneği – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260722.pdf",
+        "why": "Araştırma görevlisi yaş/lisansüstü öğrenci şartı ve öğretim görevlisi tezli yüksek lisans koşulu örneği."
+      },
+      {
+        "name": "Yükseköğretim Kurulu",
+        "url": "https://www.yok.gov.tr/",
+        "why": "Yükseköğretim mevzuatı ve akademik personel duyuruları."
+      },
+      {
+        "name": "Üniversitelerarası Kurul",
+        "url": "https://www.uak.gov.tr/",
+        "why": "Doçentlik başvuru, alan ve değerlendirme süreçleri."
+      },
+      {
+        "name": "İlan.gov.tr",
+        "url": "https://www.ilan.gov.tr/",
+        "why": "Üniversite akademik kadro ilanlarının yayımlandığı resmî ilan platformu."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Akademik kadrolara KPSS ile mi girilir?",
+        "a": "Genel KPSS-B yerleştirmesi değildir; ALES, yabancı dil, akademik derece ve üniversite ilanındaki sınav koşulları uygulanır."
+      },
+      {
+        "q": "Araştırma görevlisi olmak için yüksek lisans şart mı?",
+        "a": "2026 resmî ilan örneğinde tezli yüksek lisans, doktora veya sanatta yeterlik öğrenciliği aranmıştır; güncel mevzuat ve ilan esas alınmalıdır."
+      },
+      {
+        "q": "Okutman kadrosu hâlâ var mı?",
+        "a": "Okutman unvanı 2018'de kaldırıldı. Güncel ilanlarda çoğunlukla öğretim görevlisi ve yabancı dil öğretim görevlisi unvanı kullanılır."
+      }
+    ]
+  },
+  "kh-060": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2547 sayılı Kanun, 2026 akademik kadro ilanı örneği ve YÖK/ÜAK süreçleri kontrol edildi",
+    "summary": "Doktor öğretim üyesi; Lisans/lisansüstü ders, bilimsel araştırma, yayın, proje, tez danışmanlığı ve akademik hizmet. Üniversite kadrolarında bölüm, bilim alanı, yayın ölçütleri ve deneyim şartları ilanı yayımlayan üniversite tarafından ayrıca belirlenir.",
+    "entryType": "Üniversitenin Resmî Gazete/ilan.gov.tr üzerinden yayımladığı akademik personel ilanı veya ÜAK doçentlik başvurusu",
+    "education": "Doktora veya tıpta/diş hekimliğinde/eczacılıkta/veteriner hekimlikte uzmanlık ya da sanatta yeterlik gibi ilgili akademik yeterlilik gerekir.",
+    "kpss": "Akademik personel alımları genel KPSS-B yerleştirmesiyle yapılmaz. Araştırma görevlisi ve öğretim görevlisi ilanlarında ALES ve yabancı dil puanı ile özel sınav/değerlendirme şartları bulunabilir; öğretim üyesi kadrolarında doktora/doçentlik ve üniversitenin akademik ölçütleri esas alınır.",
+    "ordinaryRequirements": [
+      "İlanın bilim alanı, bölüm, anabilim dalı ve özel mezuniyet koşulunu karşılamak.",
+      "Araştırma görevlisi/öğretim görevlisi kadrolarında ilgili mevzuat ve ilanda istenen ALES/yabancı dil koşullarını sağlamak.",
+      "Öğretim üyesi kadrolarında doktora/uzmanlık/doçentlik gibi ilgili akademik yeterliliğe sahip olmak.",
+      "İlanın yaş, lisansüstü öğrencilik, deneyim, yayın ve diğer özel şartlarını taşımak.",
+      "Başvuru evrakını ilanda belirtilen üniversite birimine ve süre içinde teslim etmek."
+    ],
+    "specialRequirements": [
+      "Doktor öğretim üyesi, doçent ve profesör kadrolarında üniversitenin akademik yükseltme/atama ölçütleri ve bilim alanı koşulları önemlidir.",
+      "Doçentlik unvanı ÜAK sürecinden alınır; doçent kadrosuna atanma ayrıca üniversitenin ilan ve atama şartlarına bağlıdır.",
+      "Profesörlük için doçentlik sonrası süre ve bilimsel çalışma şartları yürürlükteki mevzuat ve üniversite ölçütlerine göre kontrol edilir."
+    ],
+    "documents": [
+      {
+        "name": "Diploma ve mezuniyet belgeleri",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın istediği lisans, yüksek lisans, doktora veya uzmanlık dereceleri."
+      },
+      {
+        "name": "ALES sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlan gerektiriyorsa puan türü ve geçerlilik süresi."
+      },
+      {
+        "name": "Yabancı dil sonuç belgesi",
+        "where": "ÖSYM veya kabul edilen sınav kurumu",
+        "note": "İlanın kabul ettiği sınav ve puan."
+      },
+      {
+        "name": "Lisansüstü öğrenci belgesi",
+        "where": "Üniversite öğrenci işleri / e-Devlet",
+        "note": "Araştırma görevlisi ilanında istenebilir."
+      },
+      {
+        "name": "Yayın ve akademik faaliyet dosyası",
+        "where": "Adayın akademik kayıtları, ORCID/YÖKSİS ve yayıncı kayıtları",
+        "note": "Öğretim üyesi ve bazı akademik ilanlarda."
+      },
+      {
+        "name": "Özgeçmiş ve başvuru dilekçesi",
+        "where": "İlanı yayımlayan üniversitenin personel dairesi",
+        "note": "İlanın istediği format ve sayıda."
+      }
+    ],
+    "applicationSteps": [
+      "Üniversitenin ve ilgili fakültenin akademik kadro ilanını bul; bölüm/anabilim dalı ve özel şartları dikkatle oku.",
+      "ALES, yabancı dil, lisansüstü öğrenci olma, mezuniyet ve yayın koşullarını kontrol et.",
+      "Diploma, transkript, öğrenci belgesi, yayın listesi ve diğer belgeleri ilandaki biçimde hazırla.",
+      "Başvuruyu ilan metninde belirtilen elektronik sistem veya üniversite personel birimine yap.",
+      "Ön değerlendirme, giriş sınavı, jüri değerlendirmesi ve sonuç takvimini üniversitenin sitesinden izle.",
+      "Atama ve göreve başlama için istenen ek belgeleri tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "İlanın mezuniyet, ALES, yabancı dil, yaş ve özel koşulları kontrol edilir."
+      },
+      {
+        "name": "Giriş sınavı/jüri değerlendirmesi",
+        "detail": "Araştırma görevlisi ve öğretim görevlisi ilanlarında yazılı/sözlü sınav olabilir; öğretim üyesi başvurularında bilimsel dosya ve jüri değerlendirmesi yapılır."
+      },
+      {
+        "name": "Sonuç ve atama",
+        "detail": "Üniversite başarı sonuçlarını ilan eder; atama işlemi kadro ve mevzuat şartlarına göre tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Üniversite bölüm ve anabilim dalları",
+        "araştırma merkezleri ve laboratuvarlar."
+      ],
+      "schedule": "Akademik takvim, ders programı, araştırma projeleri ve bölüm görevlerine bağlıdır. Ders dışı hazırlık, yayın, kurul ve danışmanlık işleri de zaman alır.",
+      "easy": "Akademik takvim, araştırma planı ve bölüm içi iş bölümü oturdukça dönemsel iş akışı daha öngörülebilir olur.",
+      "hard": "Yayın/proje üretimi, ders ve idari görevleri birlikte yürütme.",
+      "responsibilities": [
+        "Lisans/lisansüstü ders, bilimsel araştırma, yayın, proje, tez danışmanlığı ve akademik hizmet.",
+        "Bilimsel dürüstlük, kaynak gösterme ve araştırma etiğine uymak.",
+        "Öğrenci değerlendirmelerini şeffaf ve ölçülebilir yürütmek.",
+        "Üniversitenin eğitim, araştırma ve toplumsal katkı görevlerine katılmak."
+      ]
+    },
+    "limits": [
+      "Akademik kadro ilanlarında üniversiteye özgü özel şartlar belirleyici olabilir; başka üniversitenin ilanındaki şartları emsal sayma.",
+      "Araştırma görevlisi, öğretim görevlisi ve öğretim üyesi statüleri aynı kariyer basamağı veya sözleşme türü değildir."
+    ],
+    "preparation": [
+      "İlgili bilim alanında akademik CV ve yayın/tez dosyanı güncel tut.",
+      "ALES ve yabancı dil puanını ilanlarda istenen seviyeye göre hazırla.",
+      "Üniversitenin atama-yükseltme yönergesini ve ilan özel şartlarını oku.",
+      "Araştırma yöntemleri, akademik yazım ve bilimsel etik bilgisini geliştir.",
+      "Başvuru takvimini ve sonuçları üniversitenin resmî sitesinden takip et."
+    ],
+    "officialSources": [
+      {
+        "name": "2547 sayılı Yükseköğretim Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2547.htm",
+        "why": "Öğretim elemanı, araştırma görevlisi ve öğretim üyesi statüleri."
+      },
+      {
+        "name": "2026 öğretim elemanı alım ilanı örneği – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260722.pdf",
+        "why": "Araştırma görevlisi yaş/lisansüstü öğrenci şartı ve öğretim görevlisi tezli yüksek lisans koşulu örneği."
+      },
+      {
+        "name": "Yükseköğretim Kurulu",
+        "url": "https://www.yok.gov.tr/",
+        "why": "Yükseköğretim mevzuatı ve akademik personel duyuruları."
+      },
+      {
+        "name": "Üniversitelerarası Kurul",
+        "url": "https://www.uak.gov.tr/",
+        "why": "Doçentlik başvuru, alan ve değerlendirme süreçleri."
+      },
+      {
+        "name": "İlan.gov.tr",
+        "url": "https://www.ilan.gov.tr/",
+        "why": "Üniversite akademik kadro ilanlarının yayımlandığı resmî ilan platformu."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Akademik kadrolara KPSS ile mi girilir?",
+        "a": "Genel KPSS-B yerleştirmesi değildir; ALES, yabancı dil, akademik derece ve üniversite ilanındaki sınav koşulları uygulanır."
+      },
+      {
+        "q": "Araştırma görevlisi olmak için yüksek lisans şart mı?",
+        "a": "2026 resmî ilan örneğinde tezli yüksek lisans, doktora veya sanatta yeterlik öğrenciliği aranmıştır; güncel mevzuat ve ilan esas alınmalıdır."
+      },
+      {
+        "q": "Okutman kadrosu hâlâ var mı?",
+        "a": "Okutman unvanı 2018'de kaldırıldı. Güncel ilanlarda çoğunlukla öğretim görevlisi ve yabancı dil öğretim görevlisi unvanı kullanılır."
+      }
+    ]
+  },
+  "kh-061": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2547 sayılı Kanun, 2026 akademik kadro ilanı örneği ve YÖK/ÜAK süreçleri kontrol edildi",
+    "summary": "Doçent; Bağımsız araştırma, lisansüstü eğitim, yayın, proje yürütme ve akademik kurul görevleri. Üniversite kadrolarında bölüm, bilim alanı, yayın ölçütleri ve deneyim şartları ilanı yayımlayan üniversite tarafından ayrıca belirlenir.",
+    "entryType": "Üniversitenin Resmî Gazete/ilan.gov.tr üzerinden yayımladığı akademik personel ilanı veya ÜAK doçentlik başvurusu",
+    "education": "ÜAK tarafından ilgili bilim alanında doçentlik unvanı alınmış olmak ve üniversitenin kadro ilanındaki ek şartları karşılamak gerekir.",
+    "kpss": "Akademik personel alımları genel KPSS-B yerleştirmesiyle yapılmaz. Araştırma görevlisi ve öğretim görevlisi ilanlarında ALES ve yabancı dil puanı ile özel sınav/değerlendirme şartları bulunabilir; öğretim üyesi kadrolarında doktora/doçentlik ve üniversitenin akademik ölçütleri esas alınır.",
+    "ordinaryRequirements": [
+      "İlanın bilim alanı, bölüm, anabilim dalı ve özel mezuniyet koşulunu karşılamak.",
+      "Araştırma görevlisi/öğretim görevlisi kadrolarında ilgili mevzuat ve ilanda istenen ALES/yabancı dil koşullarını sağlamak.",
+      "Öğretim üyesi kadrolarında doktora/uzmanlık/doçentlik gibi ilgili akademik yeterliliğe sahip olmak.",
+      "İlanın yaş, lisansüstü öğrencilik, deneyim, yayın ve diğer özel şartlarını taşımak.",
+      "Başvuru evrakını ilanda belirtilen üniversite birimine ve süre içinde teslim etmek."
+    ],
+    "specialRequirements": [
+      "Doktor öğretim üyesi, doçent ve profesör kadrolarında üniversitenin akademik yükseltme/atama ölçütleri ve bilim alanı koşulları önemlidir.",
+      "Doçentlik unvanı ÜAK sürecinden alınır; doçent kadrosuna atanma ayrıca üniversitenin ilan ve atama şartlarına bağlıdır.",
+      "Profesörlük için doçentlik sonrası süre ve bilimsel çalışma şartları yürürlükteki mevzuat ve üniversite ölçütlerine göre kontrol edilir."
+    ],
+    "documents": [
+      {
+        "name": "Diploma ve mezuniyet belgeleri",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın istediği lisans, yüksek lisans, doktora veya uzmanlık dereceleri."
+      },
+      {
+        "name": "ALES sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlan gerektiriyorsa puan türü ve geçerlilik süresi."
+      },
+      {
+        "name": "Yabancı dil sonuç belgesi",
+        "where": "ÖSYM veya kabul edilen sınav kurumu",
+        "note": "İlanın kabul ettiği sınav ve puan."
+      },
+      {
+        "name": "Lisansüstü öğrenci belgesi",
+        "where": "Üniversite öğrenci işleri / e-Devlet",
+        "note": "Araştırma görevlisi ilanında istenebilir."
+      },
+      {
+        "name": "Yayın ve akademik faaliyet dosyası",
+        "where": "Adayın akademik kayıtları, ORCID/YÖKSİS ve yayıncı kayıtları",
+        "note": "Öğretim üyesi ve bazı akademik ilanlarda."
+      },
+      {
+        "name": "Özgeçmiş ve başvuru dilekçesi",
+        "where": "İlanı yayımlayan üniversitenin personel dairesi",
+        "note": "İlanın istediği format ve sayıda."
+      }
+    ],
+    "applicationSteps": [
+      "Üniversitenin ve ilgili fakültenin akademik kadro ilanını bul; bölüm/anabilim dalı ve özel şartları dikkatle oku.",
+      "ALES, yabancı dil, lisansüstü öğrenci olma, mezuniyet ve yayın koşullarını kontrol et.",
+      "Diploma, transkript, öğrenci belgesi, yayın listesi ve diğer belgeleri ilandaki biçimde hazırla.",
+      "Başvuruyu ilan metninde belirtilen elektronik sistem veya üniversite personel birimine yap.",
+      "Ön değerlendirme, giriş sınavı, jüri değerlendirmesi ve sonuç takvimini üniversitenin sitesinden izle.",
+      "Atama ve göreve başlama için istenen ek belgeleri tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "İlanın mezuniyet, ALES, yabancı dil, yaş ve özel koşulları kontrol edilir."
+      },
+      {
+        "name": "Giriş sınavı/jüri değerlendirmesi",
+        "detail": "Araştırma görevlisi ve öğretim görevlisi ilanlarında yazılı/sözlü sınav olabilir; öğretim üyesi başvurularında bilimsel dosya ve jüri değerlendirmesi yapılır."
+      },
+      {
+        "name": "Sonuç ve atama",
+        "detail": "Üniversite başarı sonuçlarını ilan eder; atama işlemi kadro ve mevzuat şartlarına göre tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Üniversite fakülteleri",
+        "enstitüler",
+        "araştırma merkezleri."
+      ],
+      "schedule": "Akademik takvim, ders programı, araştırma projeleri ve bölüm görevlerine bağlıdır. Ders dışı hazırlık, yayın, kurul ve danışmanlık işleri de zaman alır.",
+      "easy": "Akademik takvim, araştırma planı ve bölüm içi iş bölümü oturdukça dönemsel iş akışı daha öngörülebilir olur.",
+      "hard": "Sürekli bilimsel üretim, hakemlik, proje ve eğitim sorumluluğu.",
+      "responsibilities": [
+        "Bağımsız araştırma, lisansüstü eğitim, yayın, proje yürütme ve akademik kurul görevleri.",
+        "Bilimsel dürüstlük, kaynak gösterme ve araştırma etiğine uymak.",
+        "Öğrenci değerlendirmelerini şeffaf ve ölçülebilir yürütmek.",
+        "Üniversitenin eğitim, araştırma ve toplumsal katkı görevlerine katılmak."
+      ]
+    },
+    "limits": [
+      "Akademik kadro ilanlarında üniversiteye özgü özel şartlar belirleyici olabilir; başka üniversitenin ilanındaki şartları emsal sayma.",
+      "Araştırma görevlisi, öğretim görevlisi ve öğretim üyesi statüleri aynı kariyer basamağı veya sözleşme türü değildir."
+    ],
+    "preparation": [
+      "İlgili bilim alanında akademik CV ve yayın/tez dosyanı güncel tut.",
+      "ALES ve yabancı dil puanını ilanlarda istenen seviyeye göre hazırla.",
+      "Üniversitenin atama-yükseltme yönergesini ve ilan özel şartlarını oku.",
+      "Araştırma yöntemleri, akademik yazım ve bilimsel etik bilgisini geliştir.",
+      "Başvuru takvimini ve sonuçları üniversitenin resmî sitesinden takip et."
+    ],
+    "officialSources": [
+      {
+        "name": "2547 sayılı Yükseköğretim Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2547.htm",
+        "why": "Öğretim elemanı, araştırma görevlisi ve öğretim üyesi statüleri."
+      },
+      {
+        "name": "2026 öğretim elemanı alım ilanı örneği – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260722.pdf",
+        "why": "Araştırma görevlisi yaş/lisansüstü öğrenci şartı ve öğretim görevlisi tezli yüksek lisans koşulu örneği."
+      },
+      {
+        "name": "Yükseköğretim Kurulu",
+        "url": "https://www.yok.gov.tr/",
+        "why": "Yükseköğretim mevzuatı ve akademik personel duyuruları."
+      },
+      {
+        "name": "Üniversitelerarası Kurul",
+        "url": "https://www.uak.gov.tr/",
+        "why": "Doçentlik başvuru, alan ve değerlendirme süreçleri."
+      },
+      {
+        "name": "İlan.gov.tr",
+        "url": "https://www.ilan.gov.tr/",
+        "why": "Üniversite akademik kadro ilanlarının yayımlandığı resmî ilan platformu."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Akademik kadrolara KPSS ile mi girilir?",
+        "a": "Genel KPSS-B yerleştirmesi değildir; ALES, yabancı dil, akademik derece ve üniversite ilanındaki sınav koşulları uygulanır."
+      },
+      {
+        "q": "Araştırma görevlisi olmak için yüksek lisans şart mı?",
+        "a": "2026 resmî ilan örneğinde tezli yüksek lisans, doktora veya sanatta yeterlik öğrenciliği aranmıştır; güncel mevzuat ve ilan esas alınmalıdır."
+      },
+      {
+        "q": "Okutman kadrosu hâlâ var mı?",
+        "a": "Okutman unvanı 2018'de kaldırıldı. Güncel ilanlarda çoğunlukla öğretim görevlisi ve yabancı dil öğretim görevlisi unvanı kullanılır."
+      }
+    ]
+  },
+  "kh-062": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2547 sayılı Kanun, 2026 akademik kadro ilanı örneği ve YÖK/ÜAK süreçleri kontrol edildi",
+    "summary": "Profesör; Bilimsel liderlik, ileri düzey eğitim, araştırma grubu yönetimi, doktora danışmanlığı ve akademik yönetişim. Üniversite kadrolarında bölüm, bilim alanı, yayın ölçütleri ve deneyim şartları ilanı yayımlayan üniversite tarafından ayrıca belirlenir.",
+    "entryType": "Üniversitenin Resmî Gazete/ilan.gov.tr üzerinden yayımladığı akademik personel ilanı veya ÜAK doçentlik başvurusu",
+    "education": "Doçentlik unvanından sonra mevzuat ve üniversite atama ölçütlerinde aranan süre, bilimsel çalışma ve kadro koşullarını karşılamak gerekir.",
+    "kpss": "Akademik personel alımları genel KPSS-B yerleştirmesiyle yapılmaz. Araştırma görevlisi ve öğretim görevlisi ilanlarında ALES ve yabancı dil puanı ile özel sınav/değerlendirme şartları bulunabilir; öğretim üyesi kadrolarında doktora/doçentlik ve üniversitenin akademik ölçütleri esas alınır.",
+    "ordinaryRequirements": [
+      "İlanın bilim alanı, bölüm, anabilim dalı ve özel mezuniyet koşulunu karşılamak.",
+      "Araştırma görevlisi/öğretim görevlisi kadrolarında ilgili mevzuat ve ilanda istenen ALES/yabancı dil koşullarını sağlamak.",
+      "Öğretim üyesi kadrolarında doktora/uzmanlık/doçentlik gibi ilgili akademik yeterliliğe sahip olmak.",
+      "İlanın yaş, lisansüstü öğrencilik, deneyim, yayın ve diğer özel şartlarını taşımak.",
+      "Başvuru evrakını ilanda belirtilen üniversite birimine ve süre içinde teslim etmek."
+    ],
+    "specialRequirements": [
+      "Doktor öğretim üyesi, doçent ve profesör kadrolarında üniversitenin akademik yükseltme/atama ölçütleri ve bilim alanı koşulları önemlidir.",
+      "Doçentlik unvanı ÜAK sürecinden alınır; doçent kadrosuna atanma ayrıca üniversitenin ilan ve atama şartlarına bağlıdır.",
+      "Profesörlük için doçentlik sonrası süre ve bilimsel çalışma şartları yürürlükteki mevzuat ve üniversite ölçütlerine göre kontrol edilir."
+    ],
+    "documents": [
+      {
+        "name": "Diploma ve mezuniyet belgeleri",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın istediği lisans, yüksek lisans, doktora veya uzmanlık dereceleri."
+      },
+      {
+        "name": "ALES sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlan gerektiriyorsa puan türü ve geçerlilik süresi."
+      },
+      {
+        "name": "Yabancı dil sonuç belgesi",
+        "where": "ÖSYM veya kabul edilen sınav kurumu",
+        "note": "İlanın kabul ettiği sınav ve puan."
+      },
+      {
+        "name": "Lisansüstü öğrenci belgesi",
+        "where": "Üniversite öğrenci işleri / e-Devlet",
+        "note": "Araştırma görevlisi ilanında istenebilir."
+      },
+      {
+        "name": "Yayın ve akademik faaliyet dosyası",
+        "where": "Adayın akademik kayıtları, ORCID/YÖKSİS ve yayıncı kayıtları",
+        "note": "Öğretim üyesi ve bazı akademik ilanlarda."
+      },
+      {
+        "name": "Özgeçmiş ve başvuru dilekçesi",
+        "where": "İlanı yayımlayan üniversitenin personel dairesi",
+        "note": "İlanın istediği format ve sayıda."
+      }
+    ],
+    "applicationSteps": [
+      "Üniversitenin ve ilgili fakültenin akademik kadro ilanını bul; bölüm/anabilim dalı ve özel şartları dikkatle oku.",
+      "ALES, yabancı dil, lisansüstü öğrenci olma, mezuniyet ve yayın koşullarını kontrol et.",
+      "Diploma, transkript, öğrenci belgesi, yayın listesi ve diğer belgeleri ilandaki biçimde hazırla.",
+      "Başvuruyu ilan metninde belirtilen elektronik sistem veya üniversite personel birimine yap.",
+      "Ön değerlendirme, giriş sınavı, jüri değerlendirmesi ve sonuç takvimini üniversitenin sitesinden izle.",
+      "Atama ve göreve başlama için istenen ek belgeleri tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "İlanın mezuniyet, ALES, yabancı dil, yaş ve özel koşulları kontrol edilir."
+      },
+      {
+        "name": "Giriş sınavı/jüri değerlendirmesi",
+        "detail": "Araştırma görevlisi ve öğretim görevlisi ilanlarında yazılı/sözlü sınav olabilir; öğretim üyesi başvurularında bilimsel dosya ve jüri değerlendirmesi yapılır."
+      },
+      {
+        "name": "Sonuç ve atama",
+        "detail": "Üniversite başarı sonuçlarını ilan eder; atama işlemi kadro ve mevzuat şartlarına göre tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Üniversite bölüm/anabilim dalları",
+        "enstitüler ve araştırma merkezleri."
+      ],
+      "schedule": "Akademik takvim, ders programı, araştırma projeleri ve bölüm görevlerine bağlıdır. Ders dışı hazırlık, yayın, kurul ve danışmanlık işleri de zaman alır.",
+      "easy": "Akademik takvim, araştırma planı ve bölüm içi iş bölümü oturdukça dönemsel iş akışı daha öngörülebilir olur.",
+      "hard": "Araştırma liderliği, idari sorumluluk ve yüksek akademik üretim beklentisi.",
+      "responsibilities": [
+        "Bilimsel liderlik, ileri düzey eğitim, araştırma grubu yönetimi, doktora danışmanlığı ve akademik yönetişim.",
+        "Bilimsel dürüstlük, kaynak gösterme ve araştırma etiğine uymak.",
+        "Öğrenci değerlendirmelerini şeffaf ve ölçülebilir yürütmek.",
+        "Üniversitenin eğitim, araştırma ve toplumsal katkı görevlerine katılmak."
+      ]
+    },
+    "limits": [
+      "Akademik kadro ilanlarında üniversiteye özgü özel şartlar belirleyici olabilir; başka üniversitenin ilanındaki şartları emsal sayma.",
+      "Araştırma görevlisi, öğretim görevlisi ve öğretim üyesi statüleri aynı kariyer basamağı veya sözleşme türü değildir."
+    ],
+    "preparation": [
+      "İlgili bilim alanında akademik CV ve yayın/tez dosyanı güncel tut.",
+      "ALES ve yabancı dil puanını ilanlarda istenen seviyeye göre hazırla.",
+      "Üniversitenin atama-yükseltme yönergesini ve ilan özel şartlarını oku.",
+      "Araştırma yöntemleri, akademik yazım ve bilimsel etik bilgisini geliştir.",
+      "Başvuru takvimini ve sonuçları üniversitenin resmî sitesinden takip et."
+    ],
+    "officialSources": [
+      {
+        "name": "2547 sayılı Yükseköğretim Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2547.htm",
+        "why": "Öğretim elemanı, araştırma görevlisi ve öğretim üyesi statüleri."
+      },
+      {
+        "name": "2026 öğretim elemanı alım ilanı örneği – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260722.pdf",
+        "why": "Araştırma görevlisi yaş/lisansüstü öğrenci şartı ve öğretim görevlisi tezli yüksek lisans koşulu örneği."
+      },
+      {
+        "name": "Yükseköğretim Kurulu",
+        "url": "https://www.yok.gov.tr/",
+        "why": "Yükseköğretim mevzuatı ve akademik personel duyuruları."
+      },
+      {
+        "name": "Üniversitelerarası Kurul",
+        "url": "https://www.uak.gov.tr/",
+        "why": "Doçentlik başvuru, alan ve değerlendirme süreçleri."
+      },
+      {
+        "name": "İlan.gov.tr",
+        "url": "https://www.ilan.gov.tr/",
+        "why": "Üniversite akademik kadro ilanlarının yayımlandığı resmî ilan platformu."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Akademik kadrolara KPSS ile mi girilir?",
+        "a": "Genel KPSS-B yerleştirmesi değildir; ALES, yabancı dil, akademik derece ve üniversite ilanındaki sınav koşulları uygulanır."
+      },
+      {
+        "q": "Araştırma görevlisi olmak için yüksek lisans şart mı?",
+        "a": "2026 resmî ilan örneğinde tezli yüksek lisans, doktora veya sanatta yeterlik öğrenciliği aranmıştır; güncel mevzuat ve ilan esas alınmalıdır."
+      },
+      {
+        "q": "Okutman kadrosu hâlâ var mı?",
+        "a": "Okutman unvanı 2018'de kaldırıldı. Güncel ilanlarda çoğunlukla öğretim görevlisi ve yabancı dil öğretim görevlisi unvanı kullanılır."
+      }
+    ]
+  },
+  "kh-063": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2547 sayılı Kanun, 2026 akademik kadro ilanı örneği ve YÖK/ÜAK süreçleri kontrol edildi",
+    "summary": "Üniversite okutmanı / yabancı dil öğretim elemanı; Yabancı dil öğretimi, hazırlık sınıfı dersleri, ölçme-değerlendirme, materyal geliştirme ve dil becerisi takibi. Üniversite kadrolarında bölüm, bilim alanı, yayın ölçütleri ve deneyim şartları ilanı yayımlayan üniversite tarafından ayrıca belirlenir.",
+    "entryType": "Üniversitenin Resmî Gazete/ilan.gov.tr üzerinden yayımladığı akademik personel ilanı veya ÜAK doçentlik başvurusu",
+    "education": "'Okutman' unvanı 2018'de mevzuattan kaldırılmıştır; güncel ilanlarda çoğunlukla öğretim görevlisi/yabancı dil öğretim görevlisi unvanı kullanılır. Yüksek lisans, yabancı dil puanı ve alan koşulları ilana göre belirlenir.",
+    "kpss": "Akademik personel alımları genel KPSS-B yerleştirmesiyle yapılmaz. Araştırma görevlisi ve öğretim görevlisi ilanlarında ALES ve yabancı dil puanı ile özel sınav/değerlendirme şartları bulunabilir; öğretim üyesi kadrolarında doktora/doçentlik ve üniversitenin akademik ölçütleri esas alınır.",
+    "ordinaryRequirements": [
+      "İlanın bilim alanı, bölüm, anabilim dalı ve özel mezuniyet koşulunu karşılamak.",
+      "Araştırma görevlisi/öğretim görevlisi kadrolarında ilgili mevzuat ve ilanda istenen ALES/yabancı dil koşullarını sağlamak.",
+      "Öğretim üyesi kadrolarında doktora/uzmanlık/doçentlik gibi ilgili akademik yeterliliğe sahip olmak.",
+      "İlanın yaş, lisansüstü öğrencilik, deneyim, yayın ve diğer özel şartlarını taşımak.",
+      "Başvuru evrakını ilanda belirtilen üniversite birimine ve süre içinde teslim etmek."
+    ],
+    "specialRequirements": [
+      "Öğretim görevlisi kadrosunda genel kural tezli yüksek lisans derecesidir; YÖK'ün belirlediği MYO uzmanlık alanlarında özel istisnalar bulunabilir.",
+      "Yabancı dil öğretim elemanlarında yabancı dil puanı, alan diploması ve öğretim deneyimi ilanla belirlenir.",
+      "Okutman unvanı güncel kadro terminolojisi değildir; ilanlarda kullanılan yeni unvanı kontrol et."
+    ],
+    "documents": [
+      {
+        "name": "Diploma ve mezuniyet belgeleri",
+        "where": "e-Devlet YÖK mezun belgesi / üniversite",
+        "note": "İlanın istediği lisans, yüksek lisans, doktora veya uzmanlık dereceleri."
+      },
+      {
+        "name": "ALES sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlan gerektiriyorsa puan türü ve geçerlilik süresi."
+      },
+      {
+        "name": "Yabancı dil sonuç belgesi",
+        "where": "ÖSYM veya kabul edilen sınav kurumu",
+        "note": "İlanın kabul ettiği sınav ve puan."
+      },
+      {
+        "name": "Lisansüstü öğrenci belgesi",
+        "where": "Üniversite öğrenci işleri / e-Devlet",
+        "note": "Araştırma görevlisi ilanında istenebilir."
+      },
+      {
+        "name": "Yayın ve akademik faaliyet dosyası",
+        "where": "Adayın akademik kayıtları, ORCID/YÖKSİS ve yayıncı kayıtları",
+        "note": "Öğretim üyesi ve bazı akademik ilanlarda."
+      },
+      {
+        "name": "Özgeçmiş ve başvuru dilekçesi",
+        "where": "İlanı yayımlayan üniversitenin personel dairesi",
+        "note": "İlanın istediği format ve sayıda."
+      }
+    ],
+    "applicationSteps": [
+      "Üniversitenin ve ilgili fakültenin akademik kadro ilanını bul; bölüm/anabilim dalı ve özel şartları dikkatle oku.",
+      "ALES, yabancı dil, lisansüstü öğrenci olma, mezuniyet ve yayın koşullarını kontrol et.",
+      "Diploma, transkript, öğrenci belgesi, yayın listesi ve diğer belgeleri ilandaki biçimde hazırla.",
+      "Başvuruyu ilan metninde belirtilen elektronik sistem veya üniversite personel birimine yap.",
+      "Ön değerlendirme, giriş sınavı, jüri değerlendirmesi ve sonuç takvimini üniversitenin sitesinden izle.",
+      "Atama ve göreve başlama için istenen ek belgeleri tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Ön değerlendirme",
+        "detail": "İlanın mezuniyet, ALES, yabancı dil, yaş ve özel koşulları kontrol edilir."
+      },
+      {
+        "name": "Giriş sınavı/jüri değerlendirmesi",
+        "detail": "Araştırma görevlisi ve öğretim görevlisi ilanlarında yazılı/sözlü sınav olabilir; öğretim üyesi başvurularında bilimsel dosya ve jüri değerlendirmesi yapılır."
+      },
+      {
+        "name": "Sonuç ve atama",
+        "detail": "Üniversite başarı sonuçlarını ilan eder; atama işlemi kadro ve mevzuat şartlarına göre tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Üniversitelerin yabancı diller yüksekokulları",
+        "hazırlık programları ve ilgili bölümler."
+      ],
+      "schedule": "Akademik takvim, ders programı, araştırma projeleri ve bölüm görevlerine bağlıdır. Ders dışı hazırlık, yayın, kurul ve danışmanlık işleri de zaman alır.",
+      "easy": "Akademik takvim, araştırma planı ve bölüm içi iş bölümü oturdukça dönemsel iş akışı daha öngörülebilir olur.",
+      "hard": "Dil yeterliliğini güncel tutma, ders hazırlığı, farklı seviyelerde sınıf yönetimi.",
+      "responsibilities": [
+        "Yabancı dil öğretimi, hazırlık sınıfı dersleri, ölçme-değerlendirme, materyal geliştirme ve dil becerisi takibi.",
+        "Bilimsel dürüstlük, kaynak gösterme ve araştırma etiğine uymak.",
+        "Öğrenci değerlendirmelerini şeffaf ve ölçülebilir yürütmek.",
+        "Üniversitenin eğitim, araştırma ve toplumsal katkı görevlerine katılmak."
+      ]
+    },
+    "limits": [
+      "Akademik kadro ilanlarında üniversiteye özgü özel şartlar belirleyici olabilir; başka üniversitenin ilanındaki şartları emsal sayma.",
+      "Araştırma görevlisi, öğretim görevlisi ve öğretim üyesi statüleri aynı kariyer basamağı veya sözleşme türü değildir."
+    ],
+    "preparation": [
+      "İlgili bilim alanında akademik CV ve yayın/tez dosyanı güncel tut.",
+      "ALES ve yabancı dil puanını ilanlarda istenen seviyeye göre hazırla.",
+      "Üniversitenin atama-yükseltme yönergesini ve ilan özel şartlarını oku.",
+      "Araştırma yöntemleri, akademik yazım ve bilimsel etik bilgisini geliştir.",
+      "Başvuru takvimini ve sonuçları üniversitenin resmî sitesinden takip et."
+    ],
+    "officialSources": [
+      {
+        "name": "2547 sayılı Yükseköğretim Kanunu",
+        "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2547.htm",
+        "why": "Öğretim elemanı, araştırma görevlisi ve öğretim üyesi statüleri."
+      },
+      {
+        "name": "2026 öğretim elemanı alım ilanı örneği – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260722.pdf",
+        "why": "Araştırma görevlisi yaş/lisansüstü öğrenci şartı ve öğretim görevlisi tezli yüksek lisans koşulu örneği."
+      },
+      {
+        "name": "Yükseköğretim Kurulu",
+        "url": "https://www.yok.gov.tr/",
+        "why": "Yükseköğretim mevzuatı ve akademik personel duyuruları."
+      },
+      {
+        "name": "Üniversitelerarası Kurul",
+        "url": "https://www.uak.gov.tr/",
+        "why": "Doçentlik başvuru, alan ve değerlendirme süreçleri."
+      },
+      {
+        "name": "İlan.gov.tr",
+        "url": "https://www.ilan.gov.tr/",
+        "why": "Üniversite akademik kadro ilanlarının yayımlandığı resmî ilan platformu."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Akademik kadrolara KPSS ile mi girilir?",
+        "a": "Genel KPSS-B yerleştirmesi değildir; ALES, yabancı dil, akademik derece ve üniversite ilanındaki sınav koşulları uygulanır."
+      },
+      {
+        "q": "Araştırma görevlisi olmak için yüksek lisans şart mı?",
+        "a": "2026 resmî ilan örneğinde tezli yüksek lisans, doktora veya sanatta yeterlik öğrenciliği aranmıştır; güncel mevzuat ve ilan esas alınmalıdır."
+      },
+      {
+        "q": "Okutman kadrosu hâlâ var mı?",
+        "a": "Okutman unvanı 2018'de kaldırıldı. Güncel ilanlarda çoğunlukla öğretim görevlisi ve yabancı dil öğretim görevlisi unvanı kullanılır."
+      }
+    ]
   }
 }
