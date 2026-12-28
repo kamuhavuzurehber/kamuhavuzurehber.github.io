@@ -1,0 +1,53 @@
+{
+ "donem": "Temmuz–Aralık 2026",
+ "kontrol": "28.12.2026",
+ "not": "Yaklaşık net tutardır; haber ve maaş hesaplama sitelerinden derlendi, resmî tablo değildir. Derece, kademe, görev yeri, aile yardımı ve ek ödemelere göre değişir. Ocak 2027 zammıyla tutarlar yenilenecek (kesin oran 4 Ocak 2027'de belli olacak).",
+ "kurallar": [
+  [
+   "^Polis memuru$",
+   "Yeni başlayan polis memuru (8/1): yaklaşık 84.000 – 93.000 TL"
+  ],
+  [
+   "bekçi",
+   "Yeni başlayan bekçi: yaklaşık 74.000 – 75.000 TL"
+  ],
+  [
+   "uzman erbaş",
+   "Yeni başlayan uzman erbaş: yaklaşık 85.000 – 93.000 TL (görev yaptığı birliğe göre)"
+  ],
+  [
+   "astsubay",
+   "Yeni başlayan astsubay: yaklaşık 87.000 – 96.000 TL"
+  ],
+  [
+   "subayı$",
+   "Yeni başlayan subay (teğmen): yaklaşık 98.000 – 105.000 TL"
+  ],
+  [
+   "^Sözleşmeli er",
+   "Sözleşmeli er: yaklaşık 64.000 TL (tek kaynaktan)"
+  ],
+  [
+   "^İnfaz ve koruma",
+   "Yeni başlayan infaz ve koruma memuru: yaklaşık 71.000 – 85.000 TL"
+  ],
+  [
+   "^Zabıt kâtibi$",
+   "Yeni başlayan zabıt kâtibi: yaklaşık 70.000 – 81.000 TL"
+  ],
+  [
+   "^Zabıta",
+   "Zabıta memuru: yaklaşık 68.000 – 93.000 TL (belediyeye ve sosyal denge ödemesine göre çok değişir)"
+  ],
+  [
+   "öğretmen",
+   "Kadrolu öğretmen: yaklaşık 73.000 – 83.000 TL; ek ders ücreti ayrıca"
+  ],
+  [
+   "^Hemşire$",
+   "Lisans mezunu hemşire: yaklaşık 74.000 – 85.000 TL; nöbet ve ek ödeme ayrıca"
+  ]
+ ],
+ "genel": "Bu unvan için ayrı bir rakam derlenmedi. Karşılaştırma için: Temmuz–Aralık 2026'da aile yardımı dahil en düşük memur aylığı 70.224 TL.",
+ "isci": "Kamu işçisinin ücreti memur maaş tablosuna değil, işyerinin toplu iş sözleşmesine ve ilana bağlıdır."
+}

@@ -74,6 +74,9 @@ body.home .site-header>.kh-community-link{position:fixed!important;top:14px;righ
 
 .kh-tum{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}.kh-tum a{background:#d97757;color:#fff;text-decoration:none;font-weight:700;border-radius:99px;padding:12px 18px}
 
+.modal-roles{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px;margin:12px 0}
+.modal-roles a{display:block;padding:13px 14px;border:1px solid var(--line);border-radius:11px;text-decoration:none;color:inherit;font-weight:800;font-size:14px}
+.modal-roles a:hover,.modal-roles a:focus-visible{border-color:var(--orange)}
 
 /* KamuHavuzu marka yazısı — gündüz ve gece modu */
 .brand .brand-blue,.footer-brand .brand-blue{color:#176b4d!important}
