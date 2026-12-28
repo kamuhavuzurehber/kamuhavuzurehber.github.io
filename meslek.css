@@ -36,3 +36,4 @@
 .guide-updated{font-size:11px;color:var(--muted);text-align:right;margin-top:8px}
 @media(max-width:800px){.guide-quick{grid-template-columns:repeat(2,minmax(0,1fr))}.guide-columns{grid-template-columns:1fr}}
 @media(max-width:520px){.guide-quick{grid-template-columns:1fr 1fr}.guide-panel{padding:16px}.guide-sources{grid-template-columns:1fr}.guide-meta span{font-size:10px}}
+.guide-document-where{display:block;margin-top:5px;color:var(--ink);font-size:11px;line-height:1.6;font-weight:700}
