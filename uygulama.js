@@ -7,10 +7,14 @@ document.querySelectorAll('.career-photo img').forEach(function(img){var yedekle
 var chips=document.querySelectorAll('.filter-chip'),cards=document.querySelectorAll('.career-card'),empty=document.getElementById('empty-state');chips.forEach(function(c){c.onclick=function(){chips.forEach(function(x){x.classList.remove('active')});c.classList.add('active');var count=0;cards.forEach(function(card){var show=c.dataset.filter==='all'||card.dataset.category===c.dataset.filter;card.hidden=!show;if(show)count++});if(empty)empty.hidden=count>0}});
 var careerDetails={},detailBox=document.getElementById('modal-info');
 fetch('/meslek-detaylari.json').then(function(r){if(!r.ok)throw new Error('Detay dosyası yüklenemedi');return r.json()}).then(function(rows){rows.forEach(function(x){careerDetails[x.title]=x});if(modal&&modal.classList.contains('open'))fillCareerInfo(activeTitle,document.getElementById('modal-copy').textContent)}).catch(function(){});
-var modal=document.getElementById('detail-modal'),last=null,activeTitle='';
+var modal=document.getElementById('detail-modal'),last=null,activeTitle='',roleIds={};
+if(modal)fetch('/meslekler.json').then(function(r){return r.json()}).then(function(x){x.roles.forEach(function(r){roleIds[r.title]=r.id});if(modal.classList.contains('open'))fillCareerInfo(activeTitle,document.getElementById('modal-copy').textContent)}).catch(function(){});
+function rolesFor(title){var d=careerDetails[title];return d&&d.related?d.related.filter(function(n){return roleIds[n]}).map(function(n){return{title:n,id:roleIds[n]}}):[]}
 function fillCareerInfo(title,copy){
  var data=careerDetails[title],target=detailBox;if(!target)return;
  target.textContent='';
+ var list=rolesFor(title);
+ if(list.length){var intro=document.createElement('h3'),wrap=document.createElement('div');intro.textContent='Hangi unvanın rehberini açmak istiyorsun?';wrap.className='modal-roles';list.forEach(function(r){var a=document.createElement('a');a.href='/meslek/?id='+encodeURIComponent(r.id);a.textContent=r.title+' →';wrap.appendChild(a)});var note=document.createElement('p');note.textContent='Her rehberde şartlar, evraklar, başvuru adımları, sınav, maaş, çalışma düzeni ve sorumluluklar var.';target.appendChild(intro);target.appendChild(wrap);target.appendChild(note);return}
  if(!data){var p=document.createElement('p');p.textContent=copy||'Bu meslek için kapsamlı rehber hazırlanıyor. Güncel şartları resmî ilandan kontrol et.';target.appendChild(p);return}
  function section(label,value){var box=document.createElement('section'),h=document.createElement('h3'),p=document.createElement('p');box.className='modal-info-section';h.textContent=label;p.textContent=value;box.appendChild(h);box.appendChild(p);target.appendChild(box)}
  section('Mesleğin kapsamı',data.summary);section('Kariyere giriş yolu',data.entry);section('Başlamadan önce kontrol et',data.prepare);
@@ -18,7 +22,7 @@ function fillCareerInfo(title,copy){
 
  var source=document.createElement('a');source.className='modal-source';source.href=data.sourceUrl;source.target='_blank';source.rel='noopener noreferrer';source.textContent='Resmî kaynağı aç: '+data.sourceName+' ↗';target.appendChild(source);
 }
-function showCareer(trigger,title,copy){if(!modal)return;last=trigger;activeTitle=title;document.getElementById('modal-title').textContent=title;document.getElementById('modal-copy').textContent=careerDetails[title]?careerDetails[title].summary:(copy||'');fillCareerInfo(title,copy);modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';modal.querySelector('.modal-close').focus()}
+function showCareer(trigger,title,copy){if(!modal)return;var one=rolesFor(title);if(one.length===1){location.href='/meslek/?id='+encodeURIComponent(one[0].id);return}last=trigger;activeTitle=title;document.getElementById('modal-title').textContent=title;document.getElementById('modal-copy').textContent=careerDetails[title]?careerDetails[title].summary:(copy||'');fillCareerInfo(title,copy);modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';modal.querySelector('.modal-close').focus()}
 function close(){if(!modal)return;modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(last)last.focus()}document.querySelectorAll('.detail-open').forEach(function(b){b.onclick=function(){showCareer(b,b.dataset.title,b.dataset.copy)}});
 document.querySelectorAll('.career-card').forEach(function(card){
  if(card.tagName!=='ARTICLE')return;

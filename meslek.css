@@ -37,3 +37,13 @@
 @media(max-width:800px){.guide-quick{grid-template-columns:repeat(2,minmax(0,1fr))}.guide-columns{grid-template-columns:1fr}}
 @media(max-width:520px){.guide-quick{grid-template-columns:1fr 1fr}.guide-panel{padding:16px}.guide-sources{grid-template-columns:1fr}.guide-meta span{font-size:10px}}
 .guide-document-where{display:block;margin-top:5px;color:var(--ink);font-size:11px;line-height:1.6;font-weight:700}
+/* Bölüm düğmeleri ve şart kontrol listesi */
+.guide-jump{display:flex;gap:8px;overflow-x:auto;position:sticky;top:var(--kh-ust,69px);z-index:20;padding:10px 0;background:var(--bg)}
+.guide-jump button{flex:0 0 auto;min-height:40px;padding:8px 15px;border:1px solid var(--line);border-radius:99px;background:var(--paper);color:var(--ink);font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+.guide-jump button:hover,.guide-jump button:focus-visible{border-color:var(--orange)}
+.career-detail .guide-panel,.career-detail .guide-columns{scroll-margin-top:135px}
+.career-detail ul li:has(.guide-check){list-style:none;margin-left:-18px}
+.guide-check{display:flex;gap:10px;align-items:flex-start;cursor:pointer;padding:3px 0}
+.guide-check input{width:20px;height:20px;flex:0 0 20px;margin-top:2px}
+.guide-check-info{grid-column:1/-1;margin:0;font-size:13px;font-weight:800;color:var(--ink)}
+@media print{.site-header,footer,.guide-jump,.detail-actions,.detail-hero-image,.detail-related{display:none!important}}
