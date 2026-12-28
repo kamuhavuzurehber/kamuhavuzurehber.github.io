@@ -77,3 +77,17 @@ body.home .site-header>.kh-community-link{position:fixed!important;top:14px;righ
 .modal-roles{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px;margin:12px 0}
 .modal-roles a{display:block;padding:13px 14px;border:1px solid var(--line);border-radius:11px;text-decoration:none;color:inherit;font-weight:800;font-size:14px}
 .modal-roles a:hover,.modal-roles a:focus-visible{border-color:var(--orange)}
+
+/* KamuHavuzu marka yazısı — gündüz ve gece modu */
+.brand .brand-blue,.footer-brand .brand-blue{color:#176b4d!important}
+.brand .brand-yellow,.footer-brand .brand-yellow{color:#102f25!important}
+:root[data-theme="dark"] .brand .brand-blue,
+:root[data-theme="dark"] .footer-brand .brand-blue{color:#67d7b0!important}
+:root[data-theme="dark"] .brand .brand-yellow,
+:root[data-theme="dark"] .footer-brand .brand-yellow{color:#e3f5eb!important}
+@media(prefers-color-scheme:dark){
+ :root:not([data-theme="light"]) .brand .brand-blue,
+ :root:not([data-theme="light"]) .footer-brand .brand-blue{color:#67d7b0!important}
+ :root:not([data-theme="light"]) .brand .brand-yellow,
+ :root:not([data-theme="light"]) .footer-brand .brand-yellow{color:#e3f5eb!important}
+}
