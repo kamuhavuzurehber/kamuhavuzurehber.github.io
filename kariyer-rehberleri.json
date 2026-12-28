@@ -1640,5 +1640,453 @@
         "a": "Kurumun sevk ve rapor talimatı esas alınır; yetkisiz veya yanlış zamanda alınmış rapor kabul edilmeyebilir."
       }
     ]
+  },
+  "kh-015": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "CTE 2026 sözleşmeli alım ilanı ve sağlık yönetmeliği kontrol edildi",
+    "summary": "İnfaz ve koruma memuru (İKM), ceza infaz kurumlarında hükümlü ve tutukluların güvenliğinin, kurum düzeninin ve günlük infaz hizmetlerinin mevzuata uygun yürütülmesinde görev alır. Görev; koğuş ve ortak alan gözetimi, sayım, sevk, arama ve güvenlik prosedürleri, kayıt ve kriz yönetimi gibi sorumlulukları içerir.",
+    "entryType": "Ceza ve Tevkifevleri Genel Müdürlüğü (CTE) sözleşmeli personel ilanı ve adalet komisyonu sınavı",
+    "education": "En az lise veya dengi okul mezuniyeti gerekir. Ceza infaz ve güvenlik hizmetleri programı/alanı mezunları için ilgili mevzuata göre özel kontenjan veya öncelik tanımlanabilir; ilan ekindeki kontenjanı incele.",
+    "kpss": "CTE'nin 6 Haziran 2026 tarihli 4.273 genel İKM pozisyonu ve 235 özel mezuniyet kontenjanı ilanında KPSSP94 (ortaöğretim), KPSSP93 (ön lisans), KPSSP3 (lisans) puan türlerinden en az 70 şartı açıklanmıştır. Bu puan yalnızca 2026 ilanı içindir; sonraki alımda puan türü, yılı ve taban puan değişebilir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak ve 657 sayılı Kanunun genel memuriyet koşullarını taşımak.",
+      "En az lise veya dengi okul mezunu olmak.",
+      "İlgili ilanda belirtilen KPSS puan türü ve taban puanı sağlamak.",
+      "Sınavın son başvuru tarihi itibarıyla 18 yaşını doldurmuş, merkezi sınavın yapıldığı yılın 1 Ocak günü itibarıyla 30 yaşını bitirmemiş olmak.",
+      "Erkeklerde en az 170 cm, kadınlarda en az 160 cm boy şartını taşımak.",
+      "Boyun santimetre cinsinden son iki rakamı ile kilo arasındaki farkın ilgili ilanda belirtilen aralıkta olması; 2026 CTE ilanında fark 13'ten fazla ve 17'den az olarak açıklanmıştır.",
+      "İKM sağlık şartları yönetmeliğine uygun olmak ve sağlık kurulu raporuyla belgelemek.",
+      "Adli sicil, kamu hakları ve askerlik yönünden ilandaki koşulları taşımak."
+    ],
+    "specialRequirements": [
+      "Boy-kilo ölçümü eleme aşamasıdır; evde yapılan ölçüm resmî ölçümün yerine geçmez.",
+      "Sağlık uygunluğu genel bir aile hekimi raporuyla değil, İKM Sağlık Şartları Yönetmeliği ve kurumun yönlendirdiği tam teşekküllü devlet hastanesi sağlık kurulu raporuyla değerlendirilir.",
+      "Ceza infaz ve güvenlik hizmetleri mezunları için özel kontenjan bulunup bulunmadığı ve oranı ilgili ilanda açıklanır.",
+      "İKM görevi vardiyalı, kapalı kurum ortamında ve güvenlik hassasiyeti yüksek bir çalışma düzenidir; sağlık ve psikolojik dayanıklılık önemlidir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "Başvuru ekranındaki kimlik bilgileriyle aynı olmalı."
+      },
+      {
+        "name": "Mezuniyet belgesi",
+        "where": "e-Devlet mezuniyet belgesi / mezun olunan okul",
+        "note": "İlanın kabul ettiği öğrenim düzeyi."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği yıl ve puan türü; alt puan tek başına atama garantisi değildir."
+      },
+      {
+        "name": "Adli sicil kaydı",
+        "where": "e-Devlet – Adli Sicil Kaydı",
+        "note": "İlanın istediği kapsam; bazı kontroller kurumca yapılır."
+      },
+      {
+        "name": "Askerlik durum belgesi (gerekiyorsa)",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "İlgili alımın askerlik şartına göre."
+      },
+      {
+        "name": "Sağlık kurulu raporu / sağlık beyanı",
+        "where": "Kurumun sevk ettiği yetkili devlet hastanesi",
+        "note": "Raporun formatı ve zamanı kurumun resmî talimatına göre."
+      }
+    ],
+    "applicationSteps": [
+      "CTE'nin güncel personel alım duyurusunu ve komisyon/il kontenjan listesini indir.",
+      "Öğrenim düzeyi, KPSS puanı, yaş, boy-kilo ve özel mezuniyet kontenjanını başvuru öncesinde kontrol et.",
+      "Başvuruyu ilanda belirtilen e-Devlet/Kariyer Kapısı ekranından tamamla; yanlış komisyon veya öğrenim düzeyi seçme.",
+      "Ön değerlendirme sonrası boy-kilo ölçümü ve sözlü/uygulamalı sınav çağrılarını ilgili adalet komisyonunun resmî sayfasından takip et.",
+      "Başarı halinde CTE'nin sevk ettiği hastaneden İKM sağlık şartları yönetmeliğine uygun sağlık kurulu raporu al.",
+      "Arşiv araştırması/güvenlik işlemleri ve atama belgelerini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS ve başvuru kontrolü",
+        "detail": "Puan, öğrenim ve genel şartlar kontrol edilir; adaylar kontenjan ve komisyon bazında sıralanır."
+      },
+      {
+        "name": "Boy-kilo ölçümü",
+        "detail": "Yönetmelik ve ilandaki ölçüm yöntemiyle yapılır; sınır dışındaki adaylar elenebilir."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "İlgili yönetmelik ve ilan uyarınca genel kültür, mesleki bilgi, ifade ve temsil yeteneği gibi ölçütler değerlendirilebilir."
+      },
+      {
+        "name": "Sağlık kurulu",
+        "detail": "İKM Sağlık Şartları Yönetmeliğine göre yetkili hastaneden rapor alınır."
+      },
+      {
+        "name": "Güvenlik ve atama",
+        "detail": "Arşiv araştırması/güvenlik süreçleri ve belge kontrolü tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Koğuş ve ortak yaşam alanlarının gözetimi",
+        "Sayım, giriş-çıkış ve kurum içi hareket kontrolü",
+        "Hükümlü/tutuklu sevk ve nakil güvenliği",
+        "Kurum içi düzen, acil durum ve olay müdahalesi",
+        "Kayıt, tutanak ve vardiya devir işlemleri"
+      ],
+      "schedule": "Vardiya, gece, hafta sonu ve resmî tatil çalışması olabilir. Kurumun güvenlik seviyesi ve personel planı iş temposunu etkiler.",
+      "easy": "Prosedür, vardiya devri, kayıt ve ekip koordinasyonu oturdukça işin günlük akışı daha öngörülebilir olur.",
+      "hard": "Kapalı ortam, sürekli dikkat, gergin olaylar, vardiya düzeni, psikolojik yük ve güvenlik sorumluluğu zorlayıcıdır.",
+      "responsibilities": [
+        "Kurum güvenliği ve düzenini mevzuat ve talimatlara uygun sağlamak.",
+        "Hükümlü ve tutuklulara insan onuruna uygun, tarafsız ve ölçülü davranmak.",
+        "Sayım, arama, sevk ve diğer işlemleri usulüne uygun yürütmek.",
+        "Olayları gecikmeden amire bildirmek ve kayıt altına almak.",
+        "Gizlilik, kişisel veri ve mesleki etik kurallarına uymak."
+      ]
+    },
+    "limits": [
+      "İKM'nin görev ve zor kullanma yetkileri mevzuatla sınırlıdır; kişisel inisiyatifle ceza veya yaptırım uygulanamaz.",
+      "Sağlık şartlarını karşılamak ve KPSS tabanını geçmek tek başına atama garantisi değildir; sıralama ve sınav aşamaları vardır."
+    ],
+    "preparation": [
+      "KPSS puanını yükseltmeye odaklan; taban puanı yalnızca başvuru eşiği olabilir.",
+      "Boy-kilo ölçümünü resmî formüle göre önceden kontrol et; aşırı ve sağlıksız kilo değişiminden kaçın.",
+      "İKM sağlık yönetmeliğini baştan incele; sağlık geçmişini yetkili hekimle değerlendir.",
+      "Sözlü sınav için temel anayasa, 657, infaz mevzuatı ve iletişim becerilerine çalış.",
+      "Vardiyalı ve kapalı kurum ortamının günlük yaşama etkisini gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "CTE – 2026 sözleşmeli İKM alım ilanı",
+        "url": "https://cte.adalet.gov.tr/Home/SayfaDetay/5766-sozlesmeli-personel-komisyon-alim-ilani05062026050723",
+        "why": "4.273 genel ve 235 özel kontenjan; 2026 KPSS, boy-kilo ve sağlık şartları."
+      },
+      {
+        "name": "İKM Sağlık Şartları Yönetmeliği",
+        "url": "https://mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=38931&MevzuatTertip=5&MevzuatTur=7",
+        "why": "İKM adaylarının sağlık kurulu raporu ve sağlık şartları."
+      },
+      {
+        "name": "Adalet Bakanlığı Personel Genel Müdürlüğü",
+        "url": "https://pgm.adalet.gov.tr/",
+        "why": "Personel alım ve komisyon duyuruları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "İlanın yönlendirdiği elektronik başvuru kanalı."
+      }
+    ],
+    "faq": [
+      {
+        "q": "İKM olmak için kaç KPSS puanı gerekiyor?",
+        "a": "2026 CTE ilanında P3/P93/P94 puan türlerinden en az 70 istenmişti. Bu eşik yeni alımda değişebilir."
+      },
+      {
+        "q": "Boy-kilo şartı var mı?",
+        "a": "Evet. 2026 ilanında erkeklerde en az 170 cm, kadınlarda en az 160 cm boy ve boy-kilo farkına ilişkin özel aralık uygulanmıştı."
+      },
+      {
+        "q": "Sağlık raporunu baştan kendim almalı mıyım?",
+        "a": "Kurumun sevk ve rapor talimatı izlenmeli; İKM için özel sağlık şartları yönetmeliği geçerlidir."
+      }
+    ]
+  },
+  "kh-018": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Adalet Bakanlığı ve OGM'nin 2026 resmî güvenlik görevlisi ilanları kontrol edildi",
+    "summary": "Kamu kurumunda koruma ve güvenlik görevlisi; bina, tesis, kampüs, depo, hastane veya diğer kamu alanlarında giriş-çıkış kontrolü, devriye, olay bildirimi ve güvenlik prosedürlerinin uygulanmasından sorumludur. İşin yetkileri 5188 sayılı Kanun ve kurumun görev alanıyla sınırlıdır.",
+    "entryType": "Kamu kurumlarının 4/B sözleşmeli personel ilanları, merkezi/kurumsal alımlar veya kamu işçisi ilanları",
+    "education": "Birçok kamu ilanında en az lise veya dengi okul mezuniyeti istenir; bazı kurumlar belirli öğrenim düzeyi, bölüm veya ek sertifika şartı koyabilir. 2026 Adalet Bakanlığı ve OGM ilanlarında lise mezuniyeti örneği bulunmaktadır.",
+    "kpss": "KPSS puan türü ve taban puan kuruma göre değişir. 2026 Adalet Bakanlığı taşra ilanında koruma ve güvenlik görevlisi için KPSSP3/P93/P94 puan türlerinden 60; OGM'nin 2026 silahlı güvenlik alımında ortaöğretim KPSSP94 en az 70 istenmiştir. Bu örnekler her kurum için ortak taban puan değildir.",
+    "ordinaryRequirements": [
+      "İlanın istediği öğrenim düzeyini tamamlamış olmak.",
+      "Son başvuru tarihi itibarıyla geçerli özel güvenlik görevlisi kimlik kartına sahip olmak; silahlı kadroda silahlı ibareli kart gerekebilir.",
+      "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun ve ilgili mevzuat şartlarını taşımak.",
+      "İlanın belirttiği KPSS puan türü, yılı ve taban puanını sağlamak.",
+      "Görevin devamlı yapılmasına engel sağlık durumu bulunmamak.",
+      "Kurum ilanında yer alan adli sicil, yaş, askerlik, vardiya ve diğer özel koşulları taşımak."
+    ],
+    "specialRequirements": [
+      "Silahlı ve silahsız özel güvenlik kimlik kartı aynı değildir; ilanda özellikle silahlı kart isteniyorsa silahsız kart yeterli olmaz.",
+      "Kartın geçerlilik süresi son başvuru tarihinde devam etmelidir; yenileme eğitimi ve kimlik kartı süresini önceden kontrol et.",
+      "Kurumlar farklı KPSS tabanı ve puan türü kullanabilir; 60 veya 70 puanı genel kural sanma.",
+      "Bazı 4/B sözleşmeli pozisyonlarda yer değişikliği sınırlamaları bulunur. OGM'nin 2026 ilanında sağlık ve can güvenliği istisnaları dışında üç yıl başka yere atanamama koşulu belirtilmiştir."
+    ],
+    "documents": [
+      {
+        "name": "Özel güvenlik kimlik kartı",
+        "where": "Emniyet Genel Müdürlüğü Özel Güvenlik Denetleme Başkanlığı / e-Devlet hizmetleri",
+        "note": "İlanda istenen silahlı veya silahsız ibare ve geçerlilik tarihi kontrol edilmeli."
+      },
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "Başvuru ekranındaki kimlik bilgileriyle aynı olmalı."
+      },
+      {
+        "name": "Mezuniyet belgesi",
+        "where": "e-Devlet mezuniyet belgesi / mezun olunan okul",
+        "note": "İlanın kabul ettiği öğrenim düzeyi."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği yıl ve puan türü; alt puan tek başına atama garantisi değildir."
+      },
+      {
+        "name": "Adli sicil kaydı",
+        "where": "e-Devlet – Adli Sicil Kaydı",
+        "note": "İlanın istediği kapsam; bazı kontroller kurumca yapılır."
+      },
+      {
+        "name": "Askerlik durum belgesi (gerekiyorsa)",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "İlgili alımın askerlik şartına göre."
+      },
+      {
+        "name": "Vardiya/sağlık uygunluğu belgesi (istenirse)",
+        "where": "Kurumun ilanında belirtilen sağlık kuruluşu",
+        "note": "Her ilanda aynı rapor istenmez."
+      }
+    ],
+    "applicationSteps": [
+      "Kamu kurumunun resmî personel ilanını aç; unvan, görev yeri, silahlı/silahsız kart ve KPSS koşullarını kontrol et.",
+      "Özel güvenlik kimlik kartının türünü ve son geçerlilik tarihini kontrol et.",
+      "Mezuniyet ve KPSS belgesini doğru öğrenim düzeyinden hazırla.",
+      "İlan Kariyer Kapısı üzerinden başvuru istiyorsa e-Devlet ile başvur; şahsen başvuru kabul edilmiyorsa kuruma gitme.",
+      "Sıralama, sözlü/uygulamalı sınav ve belge kontrolü duyurularını takip et.",
+      "Atama öncesi güvenlik/arşiv araştırması, sağlık beyanı ve sözleşme koşullarını tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Belge ve KPSS ön değerlendirmesi",
+        "detail": "Öğrenim, KPSS, güvenlik kimlik kartı ve ilandaki özel koşullar incelenir."
+      },
+      {
+        "name": "Sözlü veya uygulamalı değerlendirme",
+        "detail": "Kurum ilanına göre güvenlik bilgisi, iletişim, görev farkındalığı veya fiziki uygunluk ölçülebilir."
+      },
+      {
+        "name": "Güvenlik/arşiv ve atama",
+        "detail": "Kurumun mevzuatı çerçevesinde gerekli araştırma ve belge işlemleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kamu binası ve tesis giriş kontrolü",
+        "Devriye ve çevre güvenliği",
+        "Ziyaretçi, personel ve araç giriş-çıkış prosedürleri",
+        "Alarm, yangın ve acil durumlarda ilk bildirim/koordinasyon",
+        "Güvenlik kayıtları ve vardiya devir teslimi"
+      ],
+      "schedule": "Gece ve gündüz vardiyası, hafta sonu ve resmî tatil çalışması olabilir. Hastane, kampüs, adliye ve tesis gibi çalışma yerlerinin temposu farklıdır.",
+      "easy": "Kontrol listeleri, vardiya prosedürleri ve ekip koordinasyonu işin tekrar eden süreçlerini kolaylaştırır.",
+      "hard": "Uzun süre ayakta kalma, gece vardiyası, dikkat yorgunluğu, gergin ziyaretçi iletişimi ve acil olaylara hazırlıklı olma zorlayıcıdır.",
+      "responsibilities": [
+        "Giriş-çıkış ve devriye işlemlerini kanun ve görev talimatına uygun yürütmek.",
+        "Şüpheli olayları ve acil durumları amire ve yetkili birimlere bildirmek.",
+        "Yetki sınırları içinde kimlik kontrolü ve koruma tedbirlerini uygulamak.",
+        "Silah ve ekipmanı mevzuata uygun, emniyetli kullanmak (silahlı görevde).",
+        "Kişisel verileri ve kurum güvenlik bilgilerini korumak."
+      ]
+    },
+    "limits": [
+      "Özel güvenlik görevlisi polis veya jandarma değildir; 5188 sayılı Kanunla tanınan sınırlı yetkiler dışında genel kolluk yetkisi kullanamaz.",
+      "Arama, yakalama, zor kullanma ve kimlik kontrolü gibi işlemler kanundaki koşullara bağlıdır; kurum talimatı kanuni sınırı genişletemez."
+    ],
+    "preparation": [
+      "Silahlı/silahsız kimlik kartı ve yenileme süresini takip et.",
+      "5188 sayılı Kanun, uygulama yönetmeliği, görev alanı ve yetki sınırlarını öğren.",
+      "KPSS puan türünü ve taban puanı her ilan için ayrı kontrol et.",
+      "Vardiya düzeni, ayakta çalışma ve görev yerinin ulaşım koşullarını başvurmadan değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Adalet Bakanlığı 2026 sözleşmeli güvenlik görevlisi ilanı",
+        "url": "https://pgm.adalet.gov.tr/Home/SayfaDetay/2026sozlesmelitasra",
+        "why": "2026 örneğinde lise, silahlı kart ve KPSS 60 koşulları."
+      },
+      {
+        "name": "OGM 2026 silahlı koruma ve güvenlik görevlisi ilanı",
+        "url": "https://www.ogm.gov.tr/tr/duyurular/tarim-ve-orman-bakanligi-orman-genel-mudurlugu-2026-yili-76-adet-sozlesmeli-koruma-ve-guvenlik-gorevlisi-%28silahli%29-alim-i%CC%87l",
+        "why": "2026 örneğinde KPSSP94 70, görev yeri ve yer değiştirme sınırlaması."
+      },
+      {
+        "name": "Emniyet Genel Müdürlüğü Özel Güvenlik Denetleme Başkanlığı",
+        "url": "https://www.egm.gov.tr/ozelguvenlik",
+        "why": "Özel güvenlik kimlik kartı ve 5188 uygulamaları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Kurum ilanlarının elektronik başvuru ekranı."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Silahlı güvenlik kartım varsa tüm kamu ilanlarına başvurabilir miyim?",
+        "a": "Hayır. İlanın öğrenim, KPSS, yaş, görev yeri ve diğer özel şartlarını da taşımalısın."
+      },
+      {
+        "q": "KPSS 60 yeterli mi?",
+        "a": "Bazı 2026 ilanlarında 60, bazılarında 70 istendi. Her kurumun ilanı ayrı değerlendirilmelidir."
+      },
+      {
+        "q": "Kamu güvenlik görevlisi polis yetkisine sahip mi?",
+        "a": "Hayır. Yetkiler 5188 sayılı Kanun ve görev alanıyla sınırlıdır."
+      }
+    ]
+  },
+  "kh-004": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2027 Jandarma uzman erbaş temin ilanı (23.11.2026) kontrol edildi",
+    "summary": "Jandarma uzman erbaş; Jandarma Genel Komutanlığının asayiş, kırsal alan güvenliği, trafik, sınır ve özel uzmanlık görevlerinde astsubay ve subaylarla birlikte çalışan profesyonel askerî personeldir. Alt branşa göre saha, teknik, lojistik veya destek görevleri yürütür.",
+    "entryType": "Jandarma ve Sahil Güvenlik Akademisi Başkanlığı Personel Temin Sistemi üzerinden yıllık uzman erbaş temini",
+    "education": "2027 temin ilanında jandarma, muhabere, havacılık, bando ve lojistik gibi alt branşlar için farklı öğrenim ve mesleki nitelik yolları tanımlanmıştır. Lojistikte bazı kontenjanlara ortaokuldan lisansa kadar farklı öğrenim düzeyleri ve belgeyle başvuru yolu açılmıştır; kesin program eşleştirmesi kılavuz tablosundadır.",
+    "kpss": "23 Kasım 2026 tarihli 2027 uzman erbaş temin ilanında Jandarma, muhabere, havacılık ve bando alt branşları için 2025 veya 2026 KPSS P3/P93/P94 puan türlerinden en az 60; lojistik alt branşının bazı mezuniyet kontenjanlarında en az 50 puan şartı açıklanmıştır. Lojistikte belirli mesleki yeterlilik belgeleriyle KPSS'siz başvuru seçeneği de kılavuzda düzenlenmiştir. Bu koşullar 2027 teminine aittir.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı ve erkek olmak (2027 ilanında).",
+      "İlgili alt branşın öğrenim veya mesleki nitelik koşulunu taşımak.",
+      "2027 ilanında ilgili branş için kabul edilen KPSS puanı veya kılavuzda belirtilen mesleki belge yolunu sağlamak.",
+      "Askerî sağlık, fiziki yeterlilik, yaş ve diğer güvenlik şartlarını güncel temin kılavuzuna göre karşılamak.",
+      "e-Devlet üzerinden Personel Temin Sistemi başvurusunu süresinde tamamlamak."
+    ],
+    "specialRequirements": [
+      "2027 temininde alt branş ve mesleki nitelik tablosu belirleyicidir; yalnızca lise mezunu olmak her alt branşa başvuru hakkı vermez.",
+      "KPSS taban puanı branşa göre 50 veya 60 olarak değişmiştir; belgesiz lojistik kontenjanı ile KPSS'siz belge kontenjanını karıştırma.",
+      "Yaş, boy-kilo, sağlık, fiziki yeterlilik ve mülakat şartlarının tamamı resmî 2027 kılavuzundan kontrol edilmelidir; özet sayfadan tahmin yürütme.",
+      "Uzman erbaş statüsü subay veya astsubay statüsü değildir; sözleşme, özlük ve yükselme hükümleri farklıdır."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "Başvuru ekranındaki kimlik bilgileriyle aynı olmalı."
+      },
+      {
+        "name": "Mezuniyet belgesi",
+        "where": "e-Devlet mezuniyet belgesi / mezun olunan okul",
+        "note": "İlanın kabul ettiği öğrenim düzeyi."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği yıl ve puan türü; alt puan tek başına atama garantisi değildir."
+      },
+      {
+        "name": "Adli sicil kaydı",
+        "where": "e-Devlet – Adli Sicil Kaydı",
+        "note": "İlanın istediği kapsam; bazı kontroller kurumca yapılır."
+      },
+      {
+        "name": "Askerlik durum belgesi (gerekiyorsa)",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "İlgili alımın askerlik şartına göre."
+      },
+      {
+        "name": "Sağlık kurulu raporu / sağlık beyanı",
+        "where": "Kurumun sevk ettiği yetkili devlet hastanesi",
+        "note": "Raporun formatı ve zamanı kurumun resmî talimatına göre."
+      },
+      {
+        "name": "Mesleki yeterlilik belgesi (lojistikte ilgili kontenjan için)",
+        "where": "Mesleki Yeterlilik Kurumu, yetkili eğitim/sertifika kurumu veya ilgili meslek kuruluşu",
+        "note": "Yalnızca 2027 kılavuzunda kabul edilen belge türü ve meslek için."
+      }
+    ],
+    "applicationSteps": [
+      "2027 Jandarma uzman erbaş temin ilanı ve ek kılavuzunu JSGA/Jandarma resmî sitelerinden indir.",
+      "Alt branş seçmeden önce eğitim düzeyi, KPSS puanı ve mesleki belge tablosunu incele.",
+      "Personel Temin Sistemi'ne e-Devlet ile giriş yapıp bilgileri ve belgeleri eksiksiz gir.",
+      "Başvuruyu son tarih ve saatten önce onayla; başvuru kaydını sakla.",
+      "Fiziki yeterlilik, mülakat, sağlık ve güvenlik aşamalarına ilişkin çağrıları PTM ve resmî duyurulardan takip et.",
+      "Başarılı adaylar için temel askerî eğitim, sözleşme ve göreve başlama sürecini tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "Elektronik ön başvuru",
+        "detail": "Branş, öğrenim, KPSS ve mesleki belge koşulları kontrol edilir."
+      },
+      {
+        "name": "Fiziki yeterlilik ve mülakat",
+        "detail": "Test türü, puanlama ve başarı barajı 2027 temin kılavuzunda belirtilir."
+      },
+      {
+        "name": "Sağlık kurulu ve güvenlik",
+        "detail": "Askerî sağlık yeteneği ve güvenlik şartları ilgili mevzuata göre incelenir."
+      },
+      {
+        "name": "Temel askerî eğitim ve sözleşme",
+        "detail": "Atama/istihdam öncesi statünün gerektirdiği eğitim ve sözleşme işlemleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Asayiş ve kırsal alan devriyesi",
+        "Muhabere ve haberleşme",
+        "Lojistik, ikmal ve bakım",
+        "Havacılık destek ve teknik branşlar",
+        "Bando ve diğer uzmanlık alt branşları"
+      ],
+      "schedule": "Nöbet, vardiya, tatbikat, saha görevi ve tayin olabilir. Birlik ve alt branşın görev ihtiyacı günlük düzeni belirler.",
+      "easy": "Branş eğitimi, ekip standardı ve düzenli tatbikat görevlerin sistematik yürütülmesine yardımcı olur.",
+      "hard": "Saha şartları, fiziksel efor, disiplin, tayin, aileden uzak görev ve operasyonel riskler zorlayıcı olabilir.",
+      "responsibilities": [
+        "Birlik ve amir talimatlarını hukuka ve askerî mevzuata uygun yerine getirmek.",
+        "Alt branşının teknik veya operasyonel görevini güvenli biçimde yürütmek.",
+        "Silah, araç, haberleşme ve teçhizatın bakım/emniyet kurallarına uymak.",
+        "Eğitim, tatbikat ve yeterlilik standartlarını sürdürmek.",
+        "Gizlilik, disiplin ve görev güvenliğini korumak."
+      ]
+    },
+    "limits": [
+      "Uzman erbaşın görev ve yükselme statüsü subay/astsubaydan farklıdır; statüler birbirine eşitlenmemelidir.",
+      "Görev yeri, branş ve birlik tercihi kurum ihtiyacına göre belirlenebilir."
+    ],
+    "preparation": [
+      "İlgili branş için 2025/2026 KPSS puanını ve geçerliliğini kontrol et.",
+      "Mesleki belgeyle başvuracaksan belgenin tam adının kılavuz tablosunda yer aldığını doğrula.",
+      "Fiziki yeterlilik için kademeli kondisyon çalışması yap.",
+      "Askerî sağlık ve yaş şartlarını kılavuzdan önceden incele.",
+      "Başvuru ve sınav duyurularını yalnızca resmî PTM/JSGA kanallarından izle."
+    ],
+    "officialSources": [
+      {
+        "name": "2027 Jandarma uzman erbaş temin ilanı – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261123-4-2.pdf",
+        "why": "23 Kasım 2026 tarihli temin ilanı; 9.000 uzman erbaş ve branşlara göre KPSS/mesleki belge koşulları."
+      },
+      {
+        "name": "Jandarma Personel Temin Sistemi",
+        "url": "https://personeltemin.jandarma.gov.tr/",
+        "why": "Başvuru ve aday işlemleri."
+      },
+      {
+        "name": "Jandarma ve Sahil Güvenlik Akademisi",
+        "url": "https://jsga.edu.tr/",
+        "why": "Güncel temin kılavuzları ve duyurular."
+      },
+      {
+        "name": "Jandarma Genel Komutanlığı",
+        "url": "https://www.jandarma.gov.tr/",
+        "why": "Görev ve personel duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Jandarma uzman erbaş için KPSS kaç olmalı?",
+        "a": "2027 temin ilanında çoğu alt branş için 60, bazı lojistik kontenjanlarında 50; bazı belgeyle başvuru kontenjanlarında KPSS'siz yol açıklanmıştı. Yeni alımda şart değişebilir."
+      },
+      {
+        "q": "Her lise mezunu her branşa başvurabilir mi?",
+        "a": "Hayır. Alt branşların öğrenim ve mesleki nitelik tabloları farklıdır."
+      },
+      {
+        "q": "Uzman erbaş ile astsubay aynı statü mü?",
+        "a": "Hayır. Statü, özlük hakları, görev ve kariyer yolları farklıdır."
+      }
+    ]
   }
 }
