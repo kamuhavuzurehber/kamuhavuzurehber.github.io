@@ -2657,5 +2657,839 @@
         "a": "Kurum ve mevzuata göre değişir. İlgili kurumun açık personel ilanında bu unvanın dışarıdan alıma açılıp açılmadığına bakılmalıdır."
       }
     ]
+  },
+  "kh-007": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 resmî temin portalları ve ilgili dönem duyuruları kontrol edildi; kesin şartlar dönem kılavuzunda",
+    "summary": "Sahil Güvenlik uzman erbaş; Sahil güvenlik botu ve gemilerinde deniz emniyeti ve ilgili askerî görev alanlarında profesyonel personel olarak hizmet verir. Statü, görev sınıfı, branş, birlik ve hizmet ihtiyacı günlük işin niteliğini belirler.",
+    "entryType": "Sahil Güvenlik Komutanlığının uzman erbaş temin ilanı ve personel temin sistemi",
+    "education": "Uzman erbaş temininde öğrenim düzeyi ve mesleki nitelikler alt branşa göre değişir. 2026 ikinci dönem temininde ikmal/aşçı, kurbağaadam, motorcu, serdümen, sıhhiye, şoför ve topçu gibi branşlar için ayrı çalışma dokümanları yayımlanmıştır.",
+    "kpss": "Bu statülerde tek bir ortak KPSS şartı yoktur. Öğrenci temini, dış kaynaktan subay/astsubay temini, uzman erbaş ve sözleşmeli er teminleri farklı sınav ve mezuniyet koşullarına tabidir. Yalnızca başvuracağın yıl ve statüye ait resmî kılavuzdaki sınav puanını esas al.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak ve ilgili askerî personel statüsünün kanuni şartlarını taşımak.",
+      "Kılavuzda belirtilen yaş, öğrenim, branş ve askerlik koşullarını sağlamak.",
+      "Askerî sağlık yeteneği ve fiziki yeterlilik şartlarını karşılamak.",
+      "Güvenlik soruşturması/arşiv araştırması ve adli sicil yönünden ilgili mevzuattaki koşulları taşımak.",
+      "Başvuruyu ilgili personel temin sistemi üzerinden eksiksiz ve zamanında tamamlamak."
+    ],
+    "specialRequirements": [
+      "Branş ve öğrenim şartı, sağlık, yaş, boy-kilo ve fiziki yeterlilik koşulları ilgili Sahil Güvenlik dönem kılavuzunda açıklanır.",
+      "Kurbağaadam, motorcu, serdümen ve sıhhiye gibi branşların mesleki yeterlilikleri birbirinden farklıdır; tek bir genel diploma listesi yoktur.",
+      "Deniz görevleri nedeniyle deniz şartlarına uyum, vardiya ve gemide/karakolda görev yapma koşulları önemlidir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik kartı ve başvuru kaydı",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "PTM veya MSB Personel Temin sistemindeki bilgilerle uyumlu."
+      },
+      {
+        "name": "Diploma/öğrenim belgesi",
+        "where": "e-Devlet mezuniyet belgesi veya mezun olunan okul",
+        "note": "Kılavuzun kabul ettiği öğrenim seviyesi."
+      },
+      {
+        "name": "Sınav/puan sonuç belgesi",
+        "where": "ÖSYM AİS veya ilgili sınav kurumu",
+        "note": "Kılavuzun istediği yıl ve puan türü."
+      },
+      {
+        "name": "Askerlik durum belgesi",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "İlgili statü ve adaylık durumuna göre."
+      },
+      {
+        "name": "Adli sicil kaydı ve beyanlar",
+        "where": "e-Devlet / kurumun temin sistemi",
+        "note": "Kurumun istediği kapsam ve format."
+      },
+      {
+        "name": "Sağlık ve fiziki yeterlilik evrakı",
+        "where": "Kurumun sevk ettiği yetkili sağlık kuruluşu",
+        "note": "Önceden rastgele rapor alma; sevk ve rapor formatını kılavuzdan izle."
+      }
+    ],
+    "applicationSteps": [
+      "Başvuracağın statüyü netleştir: öğrenci, muvazzaf subay, astsubay, uzman erbaş veya sözleşmeli er.",
+      "MSB Personel Temin veya JSGA/PTM resmî sayfasından o statü ve dönemin tam kılavuzunu indir.",
+      "Yaş hesabı, öğrenim programı, askerlik durumu, sağlık, boy-kilo ve sınav şartlarını madde madde kontrol et.",
+      "Elektronik ön başvuruyu doğru kuvvet/branş seçerek yap ve başvuru kaydını sakla.",
+      "Evrak kontrolü, fiziki değerlendirme, fiziki yeterlilik, mülakat ve sağlık aşamalarını çağrı takvimine göre tamamla.",
+      "Güvenlik araştırması, eğitim, sözleşme ve göreve başlama işlemlerini kurum duyurusundan takip et."
+    ],
+    "examStages": [
+      {
+        "name": "Elektronik ön başvuru",
+        "detail": "Kılavuzdaki statü, öğrenim, yaş ve diğer koşullar üzerinden başvuru alınır."
+      },
+      {
+        "name": "Evrak ve fiziki değerlendirme",
+        "detail": "Diploma, askerlik, kimlik ve fiziki standartlar kontrol edilir."
+      },
+      {
+        "name": "Fiziki yeterlilik ve mülakat",
+        "detail": "Test türü, baraj ve puanlama yalnızca ilgili kılavuzdan alınmalıdır."
+      },
+      {
+        "name": "Sağlık ve güvenlik",
+        "detail": "Askerî sağlık yeteneği ve güvenlik şartları değerlendirilir."
+      },
+      {
+        "name": "Eğitim ve atama",
+        "detail": "Statünün gerektirdiği temel askerî eğitim ve sınıflandırma tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Sahil güvenlik botu ve gemilerinde deniz emniyeti",
+        "Deniz devriyesi, kaçakçılığın önlenmesi ve denetim",
+        "Arama-kurtarma ve denizde can güvenliği",
+        "İkmal, motor, serdümen, sıhhiye ve diğer uzmanlık branşları"
+      ],
+      "schedule": "Nöbet, vardiya, tatbikat, saha görevi, gemi/birlik görevi ve tayin olabilir. Hizmet düzeni kuvvet, birlik, görev ve harekât temposuna göre değişir.",
+      "easy": "Standart eğitim, görev prosedürü ve ekip disiplini iş akışını sistematik hâle getirir.",
+      "hard": "Fiziksel ve psikolojik dayanıklılık, tayin, hiyerarşi, aileden uzak kalma ve gerektiğinde yüksek riskli görevler zorlayıcıdır.",
+      "responsibilities": [
+        "Emir-komuta zinciri ve mevzuata uygun görev talimatlarını yerine getirmek.",
+        "Branş ve sınıfının gerektirdiği teknik/operasyonel görevleri yürütmek.",
+        "Silah, araç ve teçhizatı emniyetli kullanmak ve bakım standartlarına uymak.",
+        "Gizlilik, disiplin, görev güvenliği ve insan hakları kurallarını korumak.",
+        "Hizmet içi eğitim ve tatbikatlara katılmak."
+      ]
+    },
+    "limits": [
+      "Subay, astsubay, uzman erbaş ve sözleşmeli er/erbaş statüleri birbirinden farklıdır; özlük hakları ve kariyer yolları aynı değildir.",
+      "Görev yeri, branş ve sınıf tercihi her zaman garanti edilmez; kuvvet ihtiyacı belirleyicidir."
+    ],
+    "preparation": [
+      "Önce statü ve kuvveti seç; her biri için farklı kılavuz bulunduğunu unutma.",
+      "Fiziki yeterlilik için kademeli kondisyon ve kuvvet çalışması yap.",
+      "Sağlık ve boy-kilo şartlarını resmî kılavuzdan kontrol et.",
+      "Evrakları son güne bırakma; diploma, askerlik ve sınav belgelerini hazır tut.",
+      "Askerî yaşam, tayin, nöbet ve disiplin düzenini gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Sahil Güvenlik Komutanlığı personel temini",
+        "url": "https://www.sg.gov.tr/personel-temini",
+        "why": "Uzman erbaş dâhil tüm statüler için resmî temin başlıkları."
+      },
+      {
+        "name": "Sahil Güvenlik 2026 ikinci dönem uzman erbaş duyuruları",
+        "url": "https://www.sg.gov.tr/duyurular",
+        "why": "2026 uzman erbaş temin kılavuzu, sonuç ve branş dokümanları."
+      },
+      {
+        "name": "Jandarma ve Sahil Güvenlik Akademisi",
+        "url": "https://jsga.edu.tr/",
+        "why": "Personel temin ve eğitim duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu alımlarda KPSS şart mı?",
+        "a": "Statüye ve kuvvete göre değişir; bazı öğrenci alımlarında YKS, bazılarında KPSS/ALES veya başka sınav şartları bulunabilir."
+      },
+      {
+        "q": "Sağlık raporunu baştan almalı mıyım?",
+        "a": "Hayır. Kurumun sevk ettiği hastane ve rapor formatı esas alınmalıdır."
+      },
+      {
+        "q": "İstediğim şehirde görev yapabilir miyim?",
+        "a": "Tercih bildirimi olsa bile atama ve görev yeri kuvvet ihtiyacına göre belirlenebilir."
+      }
+    ]
+  },
+  "kh-010": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 resmî temin portalları ve ilgili dönem duyuruları kontrol edildi; kesin şartlar dönem kılavuzunda",
+    "summary": "Uzman erbaş; Kara, Deniz veya Hava Kuvvetlerinde birlik ve saha görevleri ve ilgili askerî görev alanlarında profesyonel personel olarak hizmet verir. Statü, görev sınıfı, branş, birlik ve hizmet ihtiyacı günlük işin niteliğini belirler.",
+    "entryType": "MSB Personel Temin Sistemi üzerinden kuvvet komutanlıklarının uzman erbaş temini",
+    "education": "Uzman erbaş temininde öğrenim düzeyi, yaş, askerlik ve branş koşulları kuvvet ve dönem kılavuzuna göre belirlenir. 2026 yılında Kara Kuvvetleri Komutanlığı için ayrı uzman erbaş temin dönemi ve sözleşmeli erlikten uzman erbaşlığa geçiş duyuruları yayımlanmıştır.",
+    "kpss": "Bu statülerde tek bir ortak KPSS şartı yoktur. Öğrenci temini, dış kaynaktan subay/astsubay temini, uzman erbaş ve sözleşmeli er teminleri farklı sınav ve mezuniyet koşullarına tabidir. Yalnızca başvuracağın yıl ve statüye ait resmî kılavuzdaki sınav puanını esas al.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak ve ilgili askerî personel statüsünün kanuni şartlarını taşımak.",
+      "Kılavuzda belirtilen yaş, öğrenim, branş ve askerlik koşullarını sağlamak.",
+      "Askerî sağlık yeteneği ve fiziki yeterlilik şartlarını karşılamak.",
+      "Güvenlik soruşturması/arşiv araştırması ve adli sicil yönünden ilgili mevzuattaki koşulları taşımak.",
+      "Başvuruyu ilgili personel temin sistemi üzerinden eksiksiz ve zamanında tamamlamak."
+    ],
+    "specialRequirements": [
+      "Uzman erbaş ile sözleşmeli er statüsü aynı değildir; başvuru kılavuzları ve hizmet şartları farklıdır.",
+      "2026 Kara Kuvvetleri uzman erbaş temininde fiziki değerlendirme, uygulamalı sınav, fiziki yeterlilik ve mülakat aşamaları duyurulmuştur.",
+      "Yaş, askerlik süresi, mezuniyet ve branş koşulları her temin döneminde değişebilir; eski ilanlardan kesin sonuç çıkarma."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik kartı ve başvuru kaydı",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "PTM veya MSB Personel Temin sistemindeki bilgilerle uyumlu."
+      },
+      {
+        "name": "Diploma/öğrenim belgesi",
+        "where": "e-Devlet mezuniyet belgesi veya mezun olunan okul",
+        "note": "Kılavuzun kabul ettiği öğrenim seviyesi."
+      },
+      {
+        "name": "Sınav/puan sonuç belgesi",
+        "where": "ÖSYM AİS veya ilgili sınav kurumu",
+        "note": "Kılavuzun istediği yıl ve puan türü."
+      },
+      {
+        "name": "Askerlik durum belgesi",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "İlgili statü ve adaylık durumuna göre."
+      },
+      {
+        "name": "Adli sicil kaydı ve beyanlar",
+        "where": "e-Devlet / kurumun temin sistemi",
+        "note": "Kurumun istediği kapsam ve format."
+      },
+      {
+        "name": "Sağlık ve fiziki yeterlilik evrakı",
+        "where": "Kurumun sevk ettiği yetkili sağlık kuruluşu",
+        "note": "Önceden rastgele rapor alma; sevk ve rapor formatını kılavuzdan izle."
+      }
+    ],
+    "applicationSteps": [
+      "Başvuracağın statüyü netleştir: öğrenci, muvazzaf subay, astsubay, uzman erbaş veya sözleşmeli er.",
+      "MSB Personel Temin veya JSGA/PTM resmî sayfasından o statü ve dönemin tam kılavuzunu indir.",
+      "Yaş hesabı, öğrenim programı, askerlik durumu, sağlık, boy-kilo ve sınav şartlarını madde madde kontrol et.",
+      "Elektronik ön başvuruyu doğru kuvvet/branş seçerek yap ve başvuru kaydını sakla.",
+      "Evrak kontrolü, fiziki değerlendirme, fiziki yeterlilik, mülakat ve sağlık aşamalarını çağrı takvimine göre tamamla.",
+      "Güvenlik araştırması, eğitim, sözleşme ve göreve başlama işlemlerini kurum duyurusundan takip et."
+    ],
+    "examStages": [
+      {
+        "name": "Elektronik ön başvuru",
+        "detail": "Kılavuzdaki statü, öğrenim, yaş ve diğer koşullar üzerinden başvuru alınır."
+      },
+      {
+        "name": "Evrak ve fiziki değerlendirme",
+        "detail": "Diploma, askerlik, kimlik ve fiziki standartlar kontrol edilir."
+      },
+      {
+        "name": "Fiziki yeterlilik ve mülakat",
+        "detail": "Test türü, baraj ve puanlama yalnızca ilgili kılavuzdan alınmalıdır."
+      },
+      {
+        "name": "Sağlık ve güvenlik",
+        "detail": "Askerî sağlık yeteneği ve güvenlik şartları değerlendirilir."
+      },
+      {
+        "name": "Eğitim ve atama",
+        "detail": "Statünün gerektirdiği temel askerî eğitim ve sınıflandırma tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kara, Deniz veya Hava Kuvvetlerinde birlik ve saha görevleri",
+        "Muhabere, bakım, lojistik ve teknik branşlar",
+        "Güvenlik, eğitim, nöbet ve operasyonel destek"
+      ],
+      "schedule": "Nöbet, vardiya, tatbikat, saha görevi, gemi/birlik görevi ve tayin olabilir. Hizmet düzeni kuvvet, birlik, görev ve harekât temposuna göre değişir.",
+      "easy": "Standart eğitim, görev prosedürü ve ekip disiplini iş akışını sistematik hâle getirir.",
+      "hard": "Fiziksel ve psikolojik dayanıklılık, tayin, hiyerarşi, aileden uzak kalma ve gerektiğinde yüksek riskli görevler zorlayıcıdır.",
+      "responsibilities": [
+        "Emir-komuta zinciri ve mevzuata uygun görev talimatlarını yerine getirmek.",
+        "Branş ve sınıfının gerektirdiği teknik/operasyonel görevleri yürütmek.",
+        "Silah, araç ve teçhizatı emniyetli kullanmak ve bakım standartlarına uymak.",
+        "Gizlilik, disiplin, görev güvenliği ve insan hakları kurallarını korumak.",
+        "Hizmet içi eğitim ve tatbikatlara katılmak."
+      ]
+    },
+    "limits": [
+      "Subay, astsubay, uzman erbaş ve sözleşmeli er/erbaş statüleri birbirinden farklıdır; özlük hakları ve kariyer yolları aynı değildir.",
+      "Görev yeri, branş ve sınıf tercihi her zaman garanti edilmez; kuvvet ihtiyacı belirleyicidir."
+    ],
+    "preparation": [
+      "Önce statü ve kuvveti seç; her biri için farklı kılavuz bulunduğunu unutma.",
+      "Fiziki yeterlilik için kademeli kondisyon ve kuvvet çalışması yap.",
+      "Sağlık ve boy-kilo şartlarını resmî kılavuzdan kontrol et.",
+      "Evrakları son güne bırakma; diploma, askerlik ve sınav belgelerini hazır tut.",
+      "Askerî yaşam, tayin, nöbet ve disiplin düzenini gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "MSB Personel Temin Sistemi",
+        "url": "https://personeltemin.msb.gov.tr/",
+        "why": "Kara, Deniz ve Hava Kuvvetleri personel temin kılavuzları ve başvurular."
+      },
+      {
+        "name": "Millî Savunma Bakanlığı",
+        "url": "https://www.msb.gov.tr/",
+        "why": "Resmî personel ve askerî öğrenci duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu alımlarda KPSS şart mı?",
+        "a": "Statüye ve kuvvete göre değişir; bazı öğrenci alımlarında YKS, bazılarında KPSS/ALES veya başka sınav şartları bulunabilir."
+      },
+      {
+        "q": "Sağlık raporunu baştan almalı mıyım?",
+        "a": "Hayır. Kurumun sevk ettiği hastane ve rapor formatı esas alınmalıdır."
+      },
+      {
+        "q": "İstediğim şehirde görev yapabilir miyim?",
+        "a": "Tercih bildirimi olsa bile atama ve görev yeri kuvvet ihtiyacına göre belirlenebilir."
+      }
+    ]
+  },
+  "kh-011": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 resmî temin portalları ve ilgili dönem duyuruları kontrol edildi; kesin şartlar dönem kılavuzunda",
+    "summary": "Sözleşmeli er / erbaş; Birlik içi temel askerî görevler ve ilgili askerî görev alanlarında profesyonel personel olarak hizmet verir. Statü, görev sınıfı, branş, birlik ve hizmet ihtiyacı günlük işin niteliğini belirler.",
+    "entryType": "MSB Personel Temin Sistemi üzerinden Kara, Deniz ve Hava Kuvvetleri sözleşmeli er temini",
+    "education": "Sözleşmeli er temininde en az öğrenim düzeyi ve yaş hesabı, askerlik hizmetinin yapılıp yapılmadığına göre farklılaşabilir. 2026 ortak sözleşmeli er temin kılavuzu Kara, Deniz ve Hava Kuvvetleri için başvuru usulü ve seçim aşamalarını düzenlemiştir.",
+    "kpss": "Bu statülerde tek bir ortak KPSS şartı yoktur. Öğrenci temini, dış kaynaktan subay/astsubay temini, uzman erbaş ve sözleşmeli er teminleri farklı sınav ve mezuniyet koşullarına tabidir. Yalnızca başvuracağın yıl ve statüye ait resmî kılavuzdaki sınav puanını esas al.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak ve ilgili askerî personel statüsünün kanuni şartlarını taşımak.",
+      "Kılavuzda belirtilen yaş, öğrenim, branş ve askerlik koşullarını sağlamak.",
+      "Askerî sağlık yeteneği ve fiziki yeterlilik şartlarını karşılamak.",
+      "Güvenlik soruşturması/arşiv araştırması ve adli sicil yönünden ilgili mevzuattaki koşulları taşımak.",
+      "Başvuruyu ilgili personel temin sistemi üzerinden eksiksiz ve zamanında tamamlamak."
+    ],
+    "specialRequirements": [
+      "2026 kılavuzunda evrak kontrol, fiziki değerlendirme, fiziki yeterlilik testi, mülakat, sağlık raporu ve güvenlik aşamaları yer almış; yazılı sınav yapılmamıştır.",
+      "Öğrenim, yaş ve askerlik durumuna göre başvuru şartları değişebilir; adayın doğum tarihi ve askerlik statüsü kılavuzla karşılaştırılmalıdır.",
+      "Sözleşmeli erlik, uzman erbaşlığa otomatik geçiş veya kadrolu memuriyet garantisi vermez."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik kartı ve başvuru kaydı",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "PTM veya MSB Personel Temin sistemindeki bilgilerle uyumlu."
+      },
+      {
+        "name": "Diploma/öğrenim belgesi",
+        "where": "e-Devlet mezuniyet belgesi veya mezun olunan okul",
+        "note": "Kılavuzun kabul ettiği öğrenim seviyesi."
+      },
+      {
+        "name": "Sınav/puan sonuç belgesi",
+        "where": "ÖSYM AİS veya ilgili sınav kurumu",
+        "note": "Kılavuzun istediği yıl ve puan türü."
+      },
+      {
+        "name": "Askerlik durum belgesi",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "İlgili statü ve adaylık durumuna göre."
+      },
+      {
+        "name": "Adli sicil kaydı ve beyanlar",
+        "where": "e-Devlet / kurumun temin sistemi",
+        "note": "Kurumun istediği kapsam ve format."
+      },
+      {
+        "name": "Sağlık ve fiziki yeterlilik evrakı",
+        "where": "Kurumun sevk ettiği yetkili sağlık kuruluşu",
+        "note": "Önceden rastgele rapor alma; sevk ve rapor formatını kılavuzdan izle."
+      }
+    ],
+    "applicationSteps": [
+      "Başvuracağın statüyü netleştir: öğrenci, muvazzaf subay, astsubay, uzman erbaş veya sözleşmeli er.",
+      "MSB Personel Temin veya JSGA/PTM resmî sayfasından o statü ve dönemin tam kılavuzunu indir.",
+      "Yaş hesabı, öğrenim programı, askerlik durumu, sağlık, boy-kilo ve sınav şartlarını madde madde kontrol et.",
+      "Elektronik ön başvuruyu doğru kuvvet/branş seçerek yap ve başvuru kaydını sakla.",
+      "Evrak kontrolü, fiziki değerlendirme, fiziki yeterlilik, mülakat ve sağlık aşamalarını çağrı takvimine göre tamamla.",
+      "Güvenlik araştırması, eğitim, sözleşme ve göreve başlama işlemlerini kurum duyurusundan takip et."
+    ],
+    "examStages": [
+      {
+        "name": "Elektronik ön başvuru",
+        "detail": "Kılavuzdaki statü, öğrenim, yaş ve diğer koşullar üzerinden başvuru alınır."
+      },
+      {
+        "name": "Evrak ve fiziki değerlendirme",
+        "detail": "Diploma, askerlik, kimlik ve fiziki standartlar kontrol edilir."
+      },
+      {
+        "name": "Fiziki yeterlilik ve mülakat",
+        "detail": "Test türü, baraj ve puanlama yalnızca ilgili kılavuzdan alınmalıdır."
+      },
+      {
+        "name": "Sağlık ve güvenlik",
+        "detail": "Askerî sağlık yeteneği ve güvenlik şartları değerlendirilir."
+      },
+      {
+        "name": "Eğitim ve atama",
+        "detail": "Statünün gerektirdiği temel askerî eğitim ve sınıflandırma tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Birlik içi temel askerî görevler",
+        "Nöbet, emniyet, bakım ve lojistik destek",
+        "Kuvvet ve sınıfa göre saha ve operasyonel görevler"
+      ],
+      "schedule": "Nöbet, vardiya, tatbikat, saha görevi, gemi/birlik görevi ve tayin olabilir. Hizmet düzeni kuvvet, birlik, görev ve harekât temposuna göre değişir.",
+      "easy": "Standart eğitim, görev prosedürü ve ekip disiplini iş akışını sistematik hâle getirir.",
+      "hard": "Fiziksel ve psikolojik dayanıklılık, tayin, hiyerarşi, aileden uzak kalma ve gerektiğinde yüksek riskli görevler zorlayıcıdır.",
+      "responsibilities": [
+        "Emir-komuta zinciri ve mevzuata uygun görev talimatlarını yerine getirmek.",
+        "Branş ve sınıfının gerektirdiği teknik/operasyonel görevleri yürütmek.",
+        "Silah, araç ve teçhizatı emniyetli kullanmak ve bakım standartlarına uymak.",
+        "Gizlilik, disiplin, görev güvenliği ve insan hakları kurallarını korumak.",
+        "Hizmet içi eğitim ve tatbikatlara katılmak."
+      ]
+    },
+    "limits": [
+      "Subay, astsubay, uzman erbaş ve sözleşmeli er/erbaş statüleri birbirinden farklıdır; özlük hakları ve kariyer yolları aynı değildir.",
+      "Görev yeri, branş ve sınıf tercihi her zaman garanti edilmez; kuvvet ihtiyacı belirleyicidir."
+    ],
+    "preparation": [
+      "Önce statü ve kuvveti seç; her biri için farklı kılavuz bulunduğunu unutma.",
+      "Fiziki yeterlilik için kademeli kondisyon ve kuvvet çalışması yap.",
+      "Sağlık ve boy-kilo şartlarını resmî kılavuzdan kontrol et.",
+      "Evrakları son güne bırakma; diploma, askerlik ve sınav belgelerini hazır tut.",
+      "Askerî yaşam, tayin, nöbet ve disiplin düzenini gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "MSB Personel Temin Sistemi",
+        "url": "https://personeltemin.msb.gov.tr/",
+        "why": "Kara, Deniz ve Hava Kuvvetleri personel temin kılavuzları ve başvurular."
+      },
+      {
+        "name": "Millî Savunma Bakanlığı",
+        "url": "https://www.msb.gov.tr/",
+        "why": "Resmî personel ve askerî öğrenci duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu alımlarda KPSS şart mı?",
+        "a": "Statüye ve kuvvete göre değişir; bazı öğrenci alımlarında YKS, bazılarında KPSS/ALES veya başka sınav şartları bulunabilir."
+      },
+      {
+        "q": "Sağlık raporunu baştan almalı mıyım?",
+        "a": "Hayır. Kurumun sevk ettiği hastane ve rapor formatı esas alınmalıdır."
+      },
+      {
+        "q": "İstediğim şehirde görev yapabilir miyim?",
+        "a": "Tercih bildirimi olsa bile atama ve görev yeri kuvvet ihtiyacına göre belirlenebilir."
+      }
+    ]
+  },
+  "kh-012": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 resmî temin portalları ve ilgili dönem duyuruları kontrol edildi; kesin şartlar dönem kılavuzunda",
+    "summary": "Muvazzaf subay; Birlik ve karargâh komutanlığı ve ilgili askerî görev alanlarında profesyonel personel olarak hizmet verir. Statü, görev sınıfı, branş, birlik ve hizmet ihtiyacı günlük işin niteliğini belirler.",
+    "entryType": "MSB/kuvvet komutanlıklarının dış kaynaktan subay temini veya MSÜ askerî öğrenci yolu",
+    "education": "Subay temininde lisans mezuniyeti, kabul edilen branşlar, sınav puanları ve yaş koşulları dış kaynaktan alım kılavuzunda belirlenir. MSÜ üzerinden yetişen subay yolu ise lise sonrası askerî öğrenci seçimi ve eğitim sürecidir.",
+    "kpss": "Bu statülerde tek bir ortak KPSS şartı yoktur. Öğrenci temini, dış kaynaktan subay/astsubay temini, uzman erbaş ve sözleşmeli er teminleri farklı sınav ve mezuniyet koşullarına tabidir. Yalnızca başvuracağın yıl ve statüye ait resmî kılavuzdaki sınav puanını esas al.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak ve ilgili askerî personel statüsünün kanuni şartlarını taşımak.",
+      "Kılavuzda belirtilen yaş, öğrenim, branş ve askerlik koşullarını sağlamak.",
+      "Askerî sağlık yeteneği ve fiziki yeterlilik şartlarını karşılamak.",
+      "Güvenlik soruşturması/arşiv araştırması ve adli sicil yönünden ilgili mevzuattaki koşulları taşımak.",
+      "Başvuruyu ilgili personel temin sistemi üzerinden eksiksiz ve zamanında tamamlamak."
+    ],
+    "specialRequirements": [
+      "Dış kaynaktan subay temini ile MSÜ askerî öğrenci yolu farklıdır; eğitim ve başvuru koşulları karıştırılmamalıdır.",
+      "Kuvvet, sınıf ve branşa göre KPSS/ALES/YKS, yabancı dil veya mesleki yeterlilik koşulları bulunabilir.",
+      "Askerî sağlık, fiziki yeterlilik, güvenlik ve mülakat aşamaları ilgili kılavuzda belirlenir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik kartı ve başvuru kaydı",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "PTM veya MSB Personel Temin sistemindeki bilgilerle uyumlu."
+      },
+      {
+        "name": "Diploma/öğrenim belgesi",
+        "where": "e-Devlet mezuniyet belgesi veya mezun olunan okul",
+        "note": "Kılavuzun kabul ettiği öğrenim seviyesi."
+      },
+      {
+        "name": "Sınav/puan sonuç belgesi",
+        "where": "ÖSYM AİS veya ilgili sınav kurumu",
+        "note": "Kılavuzun istediği yıl ve puan türü."
+      },
+      {
+        "name": "Askerlik durum belgesi",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "İlgili statü ve adaylık durumuna göre."
+      },
+      {
+        "name": "Adli sicil kaydı ve beyanlar",
+        "where": "e-Devlet / kurumun temin sistemi",
+        "note": "Kurumun istediği kapsam ve format."
+      },
+      {
+        "name": "Sağlık ve fiziki yeterlilik evrakı",
+        "where": "Kurumun sevk ettiği yetkili sağlık kuruluşu",
+        "note": "Önceden rastgele rapor alma; sevk ve rapor formatını kılavuzdan izle."
+      }
+    ],
+    "applicationSteps": [
+      "Başvuracağın statüyü netleştir: öğrenci, muvazzaf subay, astsubay, uzman erbaş veya sözleşmeli er.",
+      "MSB Personel Temin veya JSGA/PTM resmî sayfasından o statü ve dönemin tam kılavuzunu indir.",
+      "Yaş hesabı, öğrenim programı, askerlik durumu, sağlık, boy-kilo ve sınav şartlarını madde madde kontrol et.",
+      "Elektronik ön başvuruyu doğru kuvvet/branş seçerek yap ve başvuru kaydını sakla.",
+      "Evrak kontrolü, fiziki değerlendirme, fiziki yeterlilik, mülakat ve sağlık aşamalarını çağrı takvimine göre tamamla.",
+      "Güvenlik araştırması, eğitim, sözleşme ve göreve başlama işlemlerini kurum duyurusundan takip et."
+    ],
+    "examStages": [
+      {
+        "name": "Elektronik ön başvuru",
+        "detail": "Kılavuzdaki statü, öğrenim, yaş ve diğer koşullar üzerinden başvuru alınır."
+      },
+      {
+        "name": "Evrak ve fiziki değerlendirme",
+        "detail": "Diploma, askerlik, kimlik ve fiziki standartlar kontrol edilir."
+      },
+      {
+        "name": "Fiziki yeterlilik ve mülakat",
+        "detail": "Test türü, baraj ve puanlama yalnızca ilgili kılavuzdan alınmalıdır."
+      },
+      {
+        "name": "Sağlık ve güvenlik",
+        "detail": "Askerî sağlık yeteneği ve güvenlik şartları değerlendirilir."
+      },
+      {
+        "name": "Eğitim ve atama",
+        "detail": "Statünün gerektirdiği temel askerî eğitim ve sınıflandırma tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Birlik ve karargâh komutanlığı",
+        "Operasyon ve eğitim planlaması",
+        "Personel, lojistik ve teknik sınıf yönetimi",
+        "Kuvvete özgü uzmanlık ve idari görevler"
+      ],
+      "schedule": "Nöbet, vardiya, tatbikat, saha görevi, gemi/birlik görevi ve tayin olabilir. Hizmet düzeni kuvvet, birlik, görev ve harekât temposuna göre değişir.",
+      "easy": "Standart eğitim, görev prosedürü ve ekip disiplini iş akışını sistematik hâle getirir.",
+      "hard": "Fiziksel ve psikolojik dayanıklılık, tayin, hiyerarşi, aileden uzak kalma ve gerektiğinde yüksek riskli görevler zorlayıcıdır.",
+      "responsibilities": [
+        "Emir-komuta zinciri ve mevzuata uygun görev talimatlarını yerine getirmek.",
+        "Branş ve sınıfının gerektirdiği teknik/operasyonel görevleri yürütmek.",
+        "Silah, araç ve teçhizatı emniyetli kullanmak ve bakım standartlarına uymak.",
+        "Gizlilik, disiplin, görev güvenliği ve insan hakları kurallarını korumak.",
+        "Hizmet içi eğitim ve tatbikatlara katılmak."
+      ]
+    },
+    "limits": [
+      "Subay, astsubay, uzman erbaş ve sözleşmeli er/erbaş statüleri birbirinden farklıdır; özlük hakları ve kariyer yolları aynı değildir.",
+      "Görev yeri, branş ve sınıf tercihi her zaman garanti edilmez; kuvvet ihtiyacı belirleyicidir."
+    ],
+    "preparation": [
+      "Önce statü ve kuvveti seç; her biri için farklı kılavuz bulunduğunu unutma.",
+      "Fiziki yeterlilik için kademeli kondisyon ve kuvvet çalışması yap.",
+      "Sağlık ve boy-kilo şartlarını resmî kılavuzdan kontrol et.",
+      "Evrakları son güne bırakma; diploma, askerlik ve sınav belgelerini hazır tut.",
+      "Askerî yaşam, tayin, nöbet ve disiplin düzenini gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "MSB Personel Temin Sistemi",
+        "url": "https://personeltemin.msb.gov.tr/",
+        "why": "Kara, Deniz ve Hava Kuvvetleri personel temin kılavuzları ve başvurular."
+      },
+      {
+        "name": "Millî Savunma Bakanlığı",
+        "url": "https://www.msb.gov.tr/",
+        "why": "Resmî personel ve askerî öğrenci duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu alımlarda KPSS şart mı?",
+        "a": "Statüye ve kuvvete göre değişir; bazı öğrenci alımlarında YKS, bazılarında KPSS/ALES veya başka sınav şartları bulunabilir."
+      },
+      {
+        "q": "Sağlık raporunu baştan almalı mıyım?",
+        "a": "Hayır. Kurumun sevk ettiği hastane ve rapor formatı esas alınmalıdır."
+      },
+      {
+        "q": "İstediğim şehirde görev yapabilir miyim?",
+        "a": "Tercih bildirimi olsa bile atama ve görev yeri kuvvet ihtiyacına göre belirlenebilir."
+      }
+    ]
+  },
+  "kh-013": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 resmî temin portalları ve ilgili dönem duyuruları kontrol edildi; kesin şartlar dönem kılavuzunda",
+    "summary": "Muvazzaf astsubay; Birlik ve karargâhlarda teknik ve idari görevler ve ilgili askerî görev alanlarında profesyonel personel olarak hizmet verir. Statü, görev sınıfı, branş, birlik ve hizmet ihtiyacı günlük işin niteliğini belirler.",
+    "entryType": "MSB/kuvvet komutanlıklarının dış kaynaktan astsubay temini veya MSÜ askerî öğrenci yolu",
+    "education": "Astsubay temininde ön lisans/lisans veya askerî okul mezuniyeti, sınıf ve branş ihtiyaçlarına göre değişir. MSÜ Deniz/Hava/Kara astsubay meslek yüksekokulları lise sonrası öğrenci alım yoludur; dış kaynak temini ise ayrı kılavuzla yürütülür.",
+    "kpss": "Bu statülerde tek bir ortak KPSS şartı yoktur. Öğrenci temini, dış kaynaktan subay/astsubay temini, uzman erbaş ve sözleşmeli er teminleri farklı sınav ve mezuniyet koşullarına tabidir. Yalnızca başvuracağın yıl ve statüye ait resmî kılavuzdaki sınav puanını esas al.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak ve ilgili askerî personel statüsünün kanuni şartlarını taşımak.",
+      "Kılavuzda belirtilen yaş, öğrenim, branş ve askerlik koşullarını sağlamak.",
+      "Askerî sağlık yeteneği ve fiziki yeterlilik şartlarını karşılamak.",
+      "Güvenlik soruşturması/arşiv araştırması ve adli sicil yönünden ilgili mevzuattaki koşulları taşımak.",
+      "Başvuruyu ilgili personel temin sistemi üzerinden eksiksiz ve zamanında tamamlamak."
+    ],
+    "specialRequirements": [
+      "2026 JSGA temininde Jandarma için muvazzaf astsubay, Sahil Güvenlik için sözleşmeli astsubay kılavuzları ayrı yayımlanmıştır; kuvvet ve statü ayrımını kontrol et.",
+      "Dış kaynaktan temin ile MSÜ öğrenci alımının mezuniyet, yaş, sınav ve eğitim koşulları farklıdır.",
+      "Sınıf/branş tercihleri, sağlık ve fiziki yeterlilik ilgili kılavuzda belirlenir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik kartı ve başvuru kaydı",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "PTM veya MSB Personel Temin sistemindeki bilgilerle uyumlu."
+      },
+      {
+        "name": "Diploma/öğrenim belgesi",
+        "where": "e-Devlet mezuniyet belgesi veya mezun olunan okul",
+        "note": "Kılavuzun kabul ettiği öğrenim seviyesi."
+      },
+      {
+        "name": "Sınav/puan sonuç belgesi",
+        "where": "ÖSYM AİS veya ilgili sınav kurumu",
+        "note": "Kılavuzun istediği yıl ve puan türü."
+      },
+      {
+        "name": "Askerlik durum belgesi",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "İlgili statü ve adaylık durumuna göre."
+      },
+      {
+        "name": "Adli sicil kaydı ve beyanlar",
+        "where": "e-Devlet / kurumun temin sistemi",
+        "note": "Kurumun istediği kapsam ve format."
+      },
+      {
+        "name": "Sağlık ve fiziki yeterlilik evrakı",
+        "where": "Kurumun sevk ettiği yetkili sağlık kuruluşu",
+        "note": "Önceden rastgele rapor alma; sevk ve rapor formatını kılavuzdan izle."
+      }
+    ],
+    "applicationSteps": [
+      "Başvuracağın statüyü netleştir: öğrenci, muvazzaf subay, astsubay, uzman erbaş veya sözleşmeli er.",
+      "MSB Personel Temin veya JSGA/PTM resmî sayfasından o statü ve dönemin tam kılavuzunu indir.",
+      "Yaş hesabı, öğrenim programı, askerlik durumu, sağlık, boy-kilo ve sınav şartlarını madde madde kontrol et.",
+      "Elektronik ön başvuruyu doğru kuvvet/branş seçerek yap ve başvuru kaydını sakla.",
+      "Evrak kontrolü, fiziki değerlendirme, fiziki yeterlilik, mülakat ve sağlık aşamalarını çağrı takvimine göre tamamla.",
+      "Güvenlik araştırması, eğitim, sözleşme ve göreve başlama işlemlerini kurum duyurusundan takip et."
+    ],
+    "examStages": [
+      {
+        "name": "Elektronik ön başvuru",
+        "detail": "Kılavuzdaki statü, öğrenim, yaş ve diğer koşullar üzerinden başvuru alınır."
+      },
+      {
+        "name": "Evrak ve fiziki değerlendirme",
+        "detail": "Diploma, askerlik, kimlik ve fiziki standartlar kontrol edilir."
+      },
+      {
+        "name": "Fiziki yeterlilik ve mülakat",
+        "detail": "Test türü, baraj ve puanlama yalnızca ilgili kılavuzdan alınmalıdır."
+      },
+      {
+        "name": "Sağlık ve güvenlik",
+        "detail": "Askerî sağlık yeteneği ve güvenlik şartları değerlendirilir."
+      },
+      {
+        "name": "Eğitim ve atama",
+        "detail": "Statünün gerektirdiği temel askerî eğitim ve sınıflandırma tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Birlik ve karargâhlarda teknik ve idari görevler",
+        "Bakım, ikmal, haberleşme ve lojistik",
+        "Eğitim, nöbet ve operasyonel destek",
+        "Kuvvete göre deniz, hava veya kara birlikleri"
+      ],
+      "schedule": "Nöbet, vardiya, tatbikat, saha görevi, gemi/birlik görevi ve tayin olabilir. Hizmet düzeni kuvvet, birlik, görev ve harekât temposuna göre değişir.",
+      "easy": "Standart eğitim, görev prosedürü ve ekip disiplini iş akışını sistematik hâle getirir.",
+      "hard": "Fiziksel ve psikolojik dayanıklılık, tayin, hiyerarşi, aileden uzak kalma ve gerektiğinde yüksek riskli görevler zorlayıcıdır.",
+      "responsibilities": [
+        "Emir-komuta zinciri ve mevzuata uygun görev talimatlarını yerine getirmek.",
+        "Branş ve sınıfının gerektirdiği teknik/operasyonel görevleri yürütmek.",
+        "Silah, araç ve teçhizatı emniyetli kullanmak ve bakım standartlarına uymak.",
+        "Gizlilik, disiplin, görev güvenliği ve insan hakları kurallarını korumak.",
+        "Hizmet içi eğitim ve tatbikatlara katılmak."
+      ]
+    },
+    "limits": [
+      "Subay, astsubay, uzman erbaş ve sözleşmeli er/erbaş statüleri birbirinden farklıdır; özlük hakları ve kariyer yolları aynı değildir.",
+      "Görev yeri, branş ve sınıf tercihi her zaman garanti edilmez; kuvvet ihtiyacı belirleyicidir."
+    ],
+    "preparation": [
+      "Önce statü ve kuvveti seç; her biri için farklı kılavuz bulunduğunu unutma.",
+      "Fiziki yeterlilik için kademeli kondisyon ve kuvvet çalışması yap.",
+      "Sağlık ve boy-kilo şartlarını resmî kılavuzdan kontrol et.",
+      "Evrakları son güne bırakma; diploma, askerlik ve sınav belgelerini hazır tut.",
+      "Askerî yaşam, tayin, nöbet ve disiplin düzenini gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "MSB Personel Temin Sistemi",
+        "url": "https://personeltemin.msb.gov.tr/",
+        "why": "Kara, Deniz ve Hava Kuvvetleri personel temin kılavuzları ve başvurular."
+      },
+      {
+        "name": "Millî Savunma Bakanlığı",
+        "url": "https://www.msb.gov.tr/",
+        "why": "Resmî personel ve askerî öğrenci duyuruları."
+      },
+      {
+        "name": "MSÜ",
+        "url": "https://www.msu.edu.tr/",
+        "why": "Askerî öğrenci temini ve askerî okul bilgileri."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu alımlarda KPSS şart mı?",
+        "a": "Statüye ve kuvvete göre değişir; bazı öğrenci alımlarında YKS, bazılarında KPSS/ALES veya başka sınav şartları bulunabilir."
+      },
+      {
+        "q": "Sağlık raporunu baştan almalı mıyım?",
+        "a": "Hayır. Kurumun sevk ettiği hastane ve rapor formatı esas alınmalıdır."
+      },
+      {
+        "q": "İstediğim şehirde görev yapabilir miyim?",
+        "a": "Tercih bildirimi olsa bile atama ve görev yeri kuvvet ihtiyacına göre belirlenebilir."
+      }
+    ]
+  },
+  "kh-014": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 resmî temin portalları ve ilgili dönem duyuruları kontrol edildi; kesin şartlar dönem kılavuzunda",
+    "summary": "MSÜ askerî öğrenci; Kara, Deniz ve Hava Harp Okulları ve ilgili askerî görev alanlarında profesyonel personel olarak hizmet verir. Statü, görev sınıfı, branş, birlik ve hizmet ihtiyacı günlük işin niteliğini belirler.",
+    "entryType": "Millî Savunma Üniversitesi Harp Okulları ve Astsubay Meslek Yüksekokulları öğrenci temini",
+    "education": "MSÜ askerî öğrenci yolu lise ve dengi okul mezunlarına yöneliktir. Harp Okulları subay, Astsubay Meslek Yüksekokulları astsubay yetiştirir. Adayların ilgili yıl YKS ve MSÜ sınavı, tercih, fiziki yeterlilik, mülakat ve sağlık aşamalarını tamamlaması gerekir.",
+    "kpss": "Bu statülerde tek bir ortak KPSS şartı yoktur. Öğrenci temini, dış kaynaktan subay/astsubay temini, uzman erbaş ve sözleşmeli er teminleri farklı sınav ve mezuniyet koşullarına tabidir. Yalnızca başvuracağın yıl ve statüye ait resmî kılavuzdaki sınav puanını esas al.",
+    "ordinaryRequirements": [
+      "Türk vatandaşı olmak ve ilgili askerî personel statüsünün kanuni şartlarını taşımak.",
+      "Kılavuzda belirtilen yaş, öğrenim, branş ve askerlik koşullarını sağlamak.",
+      "Askerî sağlık yeteneği ve fiziki yeterlilik şartlarını karşılamak.",
+      "Güvenlik soruşturması/arşiv araştırması ve adli sicil yönünden ilgili mevzuattaki koşulları taşımak.",
+      "Başvuruyu ilgili personel temin sistemi üzerinden eksiksiz ve zamanında tamamlamak."
+    ],
+    "specialRequirements": [
+      "MSÜ sınavı tek başına okula yerleşme anlamına gelmez; YKS, tercih, ikinci seçim aşamaları ve sağlık değerlendirmesi de bulunur.",
+      "Harp Okulu ve Astsubay Meslek Yüksekokulu tercihleri farklı statülere ve eğitim sürelerine yöneliktir.",
+      "Yaş, cinsiyet, boy-kilo, sağlık ve puan koşulları her yıl yayımlanan başvuru kılavuzunda belirlenir."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik kartı ve başvuru kaydı",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "PTM veya MSB Personel Temin sistemindeki bilgilerle uyumlu."
+      },
+      {
+        "name": "Diploma/öğrenim belgesi",
+        "where": "e-Devlet mezuniyet belgesi veya mezun olunan okul",
+        "note": "Kılavuzun kabul ettiği öğrenim seviyesi."
+      },
+      {
+        "name": "Sınav/puan sonuç belgesi",
+        "where": "ÖSYM AİS veya ilgili sınav kurumu",
+        "note": "Kılavuzun istediği yıl ve puan türü."
+      },
+      {
+        "name": "Askerlik durum belgesi",
+        "where": "e-Devlet – Askerlik Durum Belgesi",
+        "note": "İlgili statü ve adaylık durumuna göre."
+      },
+      {
+        "name": "Adli sicil kaydı ve beyanlar",
+        "where": "e-Devlet / kurumun temin sistemi",
+        "note": "Kurumun istediği kapsam ve format."
+      },
+      {
+        "name": "Sağlık ve fiziki yeterlilik evrakı",
+        "where": "Kurumun sevk ettiği yetkili sağlık kuruluşu",
+        "note": "Önceden rastgele rapor alma; sevk ve rapor formatını kılavuzdan izle."
+      }
+    ],
+    "applicationSteps": [
+      "Başvuracağın statüyü netleştir: öğrenci, muvazzaf subay, astsubay, uzman erbaş veya sözleşmeli er.",
+      "MSB Personel Temin veya JSGA/PTM resmî sayfasından o statü ve dönemin tam kılavuzunu indir.",
+      "Yaş hesabı, öğrenim programı, askerlik durumu, sağlık, boy-kilo ve sınav şartlarını madde madde kontrol et.",
+      "Elektronik ön başvuruyu doğru kuvvet/branş seçerek yap ve başvuru kaydını sakla.",
+      "Evrak kontrolü, fiziki değerlendirme, fiziki yeterlilik, mülakat ve sağlık aşamalarını çağrı takvimine göre tamamla.",
+      "Güvenlik araştırması, eğitim, sözleşme ve göreve başlama işlemlerini kurum duyurusundan takip et."
+    ],
+    "examStages": [
+      {
+        "name": "Elektronik ön başvuru",
+        "detail": "Kılavuzdaki statü, öğrenim, yaş ve diğer koşullar üzerinden başvuru alınır."
+      },
+      {
+        "name": "Evrak ve fiziki değerlendirme",
+        "detail": "Diploma, askerlik, kimlik ve fiziki standartlar kontrol edilir."
+      },
+      {
+        "name": "Fiziki yeterlilik ve mülakat",
+        "detail": "Test türü, baraj ve puanlama yalnızca ilgili kılavuzdan alınmalıdır."
+      },
+      {
+        "name": "Sağlık ve güvenlik",
+        "detail": "Askerî sağlık yeteneği ve güvenlik şartları değerlendirilir."
+      },
+      {
+        "name": "Eğitim ve atama",
+        "detail": "Statünün gerektirdiği temel askerî eğitim ve sınıflandırma tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kara, Deniz ve Hava Harp Okulları",
+        "Kara, Deniz ve Hava Astsubay Meslek Yüksekokulları",
+        "Akademik eğitim, askerî temel eğitim ve branşlaşma"
+      ],
+      "schedule": "Nöbet, vardiya, tatbikat, saha görevi, gemi/birlik görevi ve tayin olabilir. Hizmet düzeni kuvvet, birlik, görev ve harekât temposuna göre değişir.",
+      "easy": "Standart eğitim, görev prosedürü ve ekip disiplini iş akışını sistematik hâle getirir.",
+      "hard": "Fiziksel ve psikolojik dayanıklılık, tayin, hiyerarşi, aileden uzak kalma ve gerektiğinde yüksek riskli görevler zorlayıcıdır.",
+      "responsibilities": [
+        "Emir-komuta zinciri ve mevzuata uygun görev talimatlarını yerine getirmek.",
+        "Branş ve sınıfının gerektirdiği teknik/operasyonel görevleri yürütmek.",
+        "Silah, araç ve teçhizatı emniyetli kullanmak ve bakım standartlarına uymak.",
+        "Gizlilik, disiplin, görev güvenliği ve insan hakları kurallarını korumak.",
+        "Hizmet içi eğitim ve tatbikatlara katılmak."
+      ]
+    },
+    "limits": [
+      "Subay, astsubay, uzman erbaş ve sözleşmeli er/erbaş statüleri birbirinden farklıdır; özlük hakları ve kariyer yolları aynı değildir.",
+      "Görev yeri, branş ve sınıf tercihi her zaman garanti edilmez; kuvvet ihtiyacı belirleyicidir."
+    ],
+    "preparation": [
+      "Önce statü ve kuvveti seç; her biri için farklı kılavuz bulunduğunu unutma.",
+      "Fiziki yeterlilik için kademeli kondisyon ve kuvvet çalışması yap.",
+      "Sağlık ve boy-kilo şartlarını resmî kılavuzdan kontrol et.",
+      "Evrakları son güne bırakma; diploma, askerlik ve sınav belgelerini hazır tut.",
+      "Askerî yaşam, tayin, nöbet ve disiplin düzenini gerçekçi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Millî Savunma Üniversitesi",
+        "url": "https://www.msu.edu.tr/",
+        "why": "Harp Okulları ve Astsubay Meslek Yüksekokulları öğrenci temin duyuruları."
+      },
+      {
+        "name": "ÖSYM",
+        "url": "https://www.osym.gov.tr/",
+        "why": "MSÜ ve YKS sınav takvimi, başvuru ve sonuçları."
+      },
+      {
+        "name": "MSB Personel Temin",
+        "url": "https://personeltemin.msb.gov.tr/",
+        "why": "Aday işlemleri ve askerî öğrenci temin duyuruları."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bu alımlarda KPSS şart mı?",
+        "a": "Statüye ve kuvvete göre değişir; bazı öğrenci alımlarında YKS, bazılarında KPSS/ALES veya başka sınav şartları bulunabilir."
+      },
+      {
+        "q": "Sağlık raporunu baştan almalı mıyım?",
+        "a": "Hayır. Kurumun sevk ettiği hastane ve rapor formatı esas alınmalıdır."
+      },
+      {
+        "q": "İstediğim şehirde görev yapabilir miyim?",
+        "a": "Tercih bildirimi olsa bile atama ve görev yeri kuvvet ihtiyacına göre belirlenebilir."
+      }
+    ]
   }
 }
