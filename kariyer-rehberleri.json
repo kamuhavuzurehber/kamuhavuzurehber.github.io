@@ -2088,5 +2088,574 @@
         "a": "Hayır. Statü, özlük hakları, görev ve kariyer yolları farklıdır."
       }
     ]
+  },
+  "kh-019": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "Ticaret Bakanlığı 2026 görev açıklamaları ve resmî kariyer rehberi kontrol edildi; başvuru koşulları ilan bazında",
+    "summary": "Gümrük muhafaza memuru; kara, deniz ve hava gümrük kapıları ile gümrüklü sahalarda kişi, eşya ve taşıtların gümrük işlemleri tamamlanana kadar gözetim ve muhafazasını sağlar. Kaçakçılık şüphesinde ilk müdahale ve ilgili adli kolluğa bildirim görevleri de bulunur.",
+    "entryType": "Ticaret Bakanlığının KPSS sonrası B grubu sözlü giriş sınavı veya ilan ettiği diğer kurumsal temin yöntemi",
+    "education": "Ticaret Bakanlığının resmî kariyer rehberi ve muhafaza memurluğuna atanma açıklamasında dört yıllık belirli hukuk, siyasal bilgiler, İİBF, iktisat, işletme, maliye, kamu yönetimi, uluslararası ilişkiler ve ihtiyaç duyulan bazı mühendislik bölümleri sayılmıştır. Güncel ilan, kabul edilen program listesini daraltabilir veya değiştirebilir.",
+    "kpss": "Bakanlık B grubu kadrolarında KPSS sonrası sözlü giriş sınavı yolunu kullanabilmektedir. Tek bir sabit KPSS taban puanı yoktur; puan türü, sınav yılı ve taban puan ilgili ilanda açıklanır.",
+    "ordinaryRequirements": [
+      "Güncel ilanda kabul edilen lisans programından mezun olmak.",
+      "İlanın belirttiği KPSS puan türü ve taban puanı sağlamak.",
+      "İlanın yaş şartını taşımak; Bakanlığın resmî kariyer açıklamasında muhafaza memurluğu için 30 yaşını doldurmamış olma şartı belirtilmiştir, ancak yeni ilan esas alınmalıdır.",
+      "Boy, sağlık, silah kullanma ve yurdun her yerinde görev yapabilme koşullarını ilgili ilan ve sağlık raporu esaslarına göre karşılamak.",
+      "Kamu görevine giriş için genel şartları ve güvenlik/arşiv incelemesi koşullarını taşımak."
+    ],
+    "specialRequirements": [
+      "Bakanlığın resmî açıklamasında erkeklerde en az 172 cm, kadınlarda en az 165 cm boy ve 'yurdun her yerinde görev yapabilir ve silah kullanabilir' ibareli sağlık kurulu raporu şartı yer almıştır; bu koşulların yürürlükteki güncel ilanla yeniden doğrulanması gerekir.",
+      "Fiziki yeterlilik/parkur ve sözlü sınav, ilgili alım ilanına göre uygulanır; her alımın aşamalarını aynı kabul etme.",
+      "Görev yeri gümrük kapısı, liman, havalimanı ve gümrüklü sahalar olabilir; vardiya ve şehir dışı görevlendirme olasılığını dikkate al."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "Başvuru sistemindeki kimlik verileriyle uyumlu olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet veya mezun olunan okul",
+        "note": "İlanın istediği bölüm/program adıyla eşleşmeli."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği yıl ve puan türü."
+      },
+      {
+        "name": "Adli sicil kaydı",
+        "where": "e-Devlet – Adli Sicil Kaydı",
+        "note": "İlanın istediği kapsamda."
+      },
+      {
+        "name": "Sağlık beyanı/kurul raporu",
+        "where": "İlanın belirttiği yetkili sağlık kuruluşu",
+        "note": "Raporun ibraz aşaması ve ibareleri ilandan doğrulanmalı."
+      },
+      {
+        "name": "Sağlık kurulu raporu",
+        "where": "Sağlık Bakanlığına bağlı tam teşekküllü devlet hastanesi",
+        "note": "İlanın istediği ibare ve teslim zamanı esas alınır."
+      },
+      {
+        "name": "Fiziki sınav/başvuru evrakları",
+        "where": "Ticaret Bakanlığı Personel Genel Müdürlüğü duyurusu",
+        "note": "Sadece ilgili alımda istenen belgeleri yükle."
+      }
+    ],
+    "applicationSteps": [
+      "Ticaret Bakanlığı Personel Genel Müdürlüğü ve Gümrükler Muhafaza Genel Müdürlüğü duyurularını kontrol et.",
+      "İlan ekindeki mezuniyet programı listesini kendi diploma programınla birebir karşılaştır.",
+      "KPSS puan türü, yaş, boy, sağlık ve fiziki sınav koşullarını kontrol et.",
+      "Kariyer Kapısı veya ilanda gösterilen başvuru sisteminden başvurunu tamamla.",
+      "Yazılı/uygulamalı veya sözlü sınav aşamalarını ilan takvimine göre takip et.",
+      "Sağlık raporu ve güvenlik süreçlerini yalnızca kurumun bildirdiği aşamada tamamla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS ve belge ön değerlendirmesi",
+        "detail": "Puan sıralaması ve mezuniyet/program şartları kontrol edilir."
+      },
+      {
+        "name": "Fiziki yeterlilik (ilan öngörürse)",
+        "detail": "Parkur veya uygulama testi ilgili ilan ve sınav talimatındaki ölçütlerle değerlendirilir."
+      },
+      {
+        "name": "Sözlü giriş sınavı",
+        "detail": "Mesleki bilgi, genel kültür, ifade ve temsil yeteneği gibi ilanda belirtilen başlıklar değerlendirilir."
+      },
+      {
+        "name": "Sağlık ve güvenlik",
+        "detail": "Görev yapabilirlik ve silah kullanma uygunluğu ile arşiv/güvenlik süreçleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kara sınır kapıları",
+        "Havalimanı ve liman gümrük sahaları",
+        "Gümrüklü antrepo ve geçici depolama alanları",
+        "Yolcu, eşya ve taşıt kontrolü",
+        "Kaçakçılıkla mücadele ve ilgili adli kollukla koordinasyon"
+      ],
+      "schedule": "Gümrük kapıları kesintisiz çalışabildiğinden vardiya, gece ve hafta sonu çalışması görülebilir. Görev yeri ve nöbet düzeni birime göre değişir.",
+      "easy": "Kontrol prosedürleri, risk analizleri ve ekip koordinasyonu oturdukça rutin işlemler daha düzenli yürütülür.",
+      "hard": "Vardiya, sınır kapısı yoğunluğu, dikkat ve güvenlik riski, kaçakçılık olayları ve farklı şehirlerde görev olasılığı zorlayıcıdır.",
+      "responsibilities": [
+        "Gümrüklü sahaların gözetim ve muhafazasını sağlamak.",
+        "Kişi, eşya ve taşıtların gümrük işlemleri tamamlanmadan sahadan çıkmasını önlemek.",
+        "Şüpheli kaçakçılık olaylarında ilk müdahaleyi yapıp ilgili adli kolluğa bildirmek.",
+        "İşlemleri kayıt altına almak ve amirlerine karşı sorumluluklarını yerine getirmek."
+      ]
+    },
+    "limits": [
+      "Gümrük muhafaza görevi gümrüklü saha ve ilgili mevzuat çerçevesindedir; tüm genel kolluk yetkilerine sahip olduğu varsayılmamalıdır.",
+      "Görev ve yetki ayrıntıları Gümrük Kanunu, ilgili düzenlemeler ve kurum talimatlarıyla belirlenir."
+    ],
+    "preparation": [
+      "İngilizce ve temel dış ticaret/gümrük kavramlarını geliştir.",
+      "KPSS'nin ilgili puan türüne hazırlan; taban puanın ilanla belirlendiğini unutma.",
+      "Fiziki yeterlilik varsa parkur çalışmasını kontrollü yap.",
+      "Ticaret Bakanlığının görev alanı, gümrük mevzuatı ve kaçakçılıkla mücadele konularını çalış.",
+      "Boy, sağlık ve şehir dışı görev koşullarını başvuru öncesi değerlendir."
+    ],
+    "officialSources": [
+      {
+        "name": "Ticaret Bakanlığı – Muhafaza memurunun görev, yetki ve sorumlulukları",
+        "url": "https://muhafaza.ticaret.gov.tr/gumruk-muhafaza/muhafaza-memuru",
+        "why": "Görevlerin güncel resmî açıklaması."
+      },
+      {
+        "name": "Ticaret Bakanlığı – Muhafaza memurluğuna atanma",
+        "url": "https://muhafaza.ticaret.gov.tr/gumruk-muhafaza/muhafaza-memurluguna-atanma",
+        "why": "Mezuniyet, yaş, boy ve sağlık koşullarına ilişkin kurumsal açıklama; güncel ilanla karşılaştırılmalı."
+      },
+      {
+        "name": "Ticaret Bakanlığı Personel Genel Müdürlüğü",
+        "url": "https://personel.ticaret.gov.tr/",
+        "why": "Personel temin ve sınav ilanları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "İlanın yönlendirdiği elektronik başvuru ekranı."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Gümrük muhafaza memuru olmak için hangi bölüm mezunu olmak gerekir?",
+        "a": "Ticaret Bakanlığının resmî rehberinde çeşitli dört yıllık hukuk, İİBF ve mühendislik programları sayılmıştır. Her alımın güncel bölüm listesi esas alınır."
+      },
+      {
+        "q": "KPSS kaç puan gerekir?",
+        "a": "Sabit bir ulusal taban puan yoktur; ilgili ilan puan türü ve tabanı belirler."
+      },
+      {
+        "q": "Nerelerde çalışılır?",
+        "a": "Kara, deniz ve hava gümrük kapıları ile diğer gümrüklü alanlarda görev yapılabilir."
+      }
+    ]
+  },
+  "kh-020": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "DKMP 4 Aralık 2026 resmî personel ilanı ve OGM mevzuatı kontrol edildi",
+    "summary": "Orman muhafaza memuru; ormanların korunması, kaçak kesim ve işgallerin önlenmesi, orman yangınlarının erken fark edilmesi ve müdahale koordinasyonu, saha denetimi, fidanlık ve orman işletme çalışmalarının takibinde görev yapar. İşin önemli bölümü açık arazide, farklı iklim ve coğrafi koşullarda yürütülür.",
+    "entryType": "Orman Genel Müdürlüğü veya Doğa Koruma ve Millî Parklar Genel Müdürlüğünün sözleşmeli/kadrolu personel ilanı",
+    "education": "2026 DKMP ilanında ön lisans düzeyinde Ormancılık ve Orman Ürünleri, Orman İşletmeciliği, Ormancılık, Orman Ürünleri, Odun Dışı Orman Ürünleri, Fidan Yetiştiriciliği, Fidan Yetiştirme, Fidan ve Fidecilik, Budama ve Aşılama, Avcılık ve Yaban Hayatı veya Av ve Yaban Hayatı programları kabul edilmiştir.",
+    "kpss": "DKMP'nin Aralık 2026 tarihli 86 kişilik orman muhafaza memuru ilanında 2026 KPSSP93 en az 70 şartı açıklanmıştır. OGM ve DKMP'nin farklı yıllardaki alımları ayrı değerlendirilmelidir; bu puan tüm kurumlar ve gelecek alımlar için sabit değildir.",
+    "ordinaryRequirements": [
+      "İlanın kabul ettiği ormancılık, fidan yetiştiriciliği veya av-yaban hayatı ön lisans programlarından mezun olmak.",
+      "İlgili ilanda belirtilen KPSS puan türü ve taban puanını sağlamak.",
+      "2026 DKMP 86 kişilik alımında yalnızca erkek adaylar kabul edilmiştir; bu cinsiyet şartı her farklı alıma genellenmemelidir.",
+      "Atanmaya hak kazananların 'yurdun her yerinde görev yapabilir ve silah kullanabilir' ibareli sağlık kurulu raporunu ilanda belirtilen sürede sunması.",
+      "657 sayılı Kanunun genel şartları ve sözleşmeli personel istihdamına ilişkin koşulları taşımak."
+    ],
+    "specialRequirements": [
+      "2026 DKMP alımı KPSS puan sıralamasıyla, yazılı/sözlü sınav yapılmadan gerçekleştirilmiştir; OGM'nin önceki alımlarında sözlü ve uygulamalı sınav bulunabildiği için alım usulünü kurum ve ilan bazında ayır.",
+      "2026 DKMP ilanında belirli ön lisans programları ve P93/70 şartı vardı; program adı farklıysa YÖK denkliği istenebilir.",
+      "Sağlık raporu başvuru anında değil, atanmaya hak kazananlardan belge teslim aşamasında istenebilir; ilan takvimini izle.",
+      "Görev yerleri orman işletme şeflikleri, milli parklar ve taşra birimleri olabilir; uzak ve kırsal görevlere hazırlıklı ol."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "Başvuru sistemindeki kimlik verileriyle uyumlu olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet veya mezun olunan okul",
+        "note": "İlanın istediği bölüm/program adıyla eşleşmeli."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği yıl ve puan türü."
+      },
+      {
+        "name": "Adli sicil kaydı",
+        "where": "e-Devlet – Adli Sicil Kaydı",
+        "note": "İlanın istediği kapsamda."
+      },
+      {
+        "name": "Sağlık beyanı/kurul raporu",
+        "where": "İlanın belirttiği yetkili sağlık kuruluşu",
+        "note": "Raporun ibraz aşaması ve ibareleri ilandan doğrulanmalı."
+      },
+      {
+        "name": "Sağlık kurulu raporu",
+        "where": "Yetkili devlet hastanesi",
+        "note": "2026 DKMP ilanında atamaya hak kazananlardan 'Yurdun her yerinde görev yapabilir ve silah kullanabilir' ibareli rapor istendi."
+      },
+      {
+        "name": "YÖK denklik/eşdeğerlik belgesi (gerekiyorsa)",
+        "where": "YÖK veya yetkili kurum",
+        "note": "Program adı ilan listesindeki programla birebir örtüşmüyorsa."
+      }
+    ],
+    "applicationSteps": [
+      "OGM ve DKMP'nin personel alım duyurularını ayrı ayrı takip et; iki kurumun kadro ve şartlarını karıştırma.",
+      "İlanın ön lisans programları listesini diploma programınla birebir eşleştir.",
+      "KPSSP93 puanını, varsa cinsiyet ve sağlık şartlarını kontrol et.",
+      "Kariyer Kapısı üzerinden ilanda belirtilen tek bir birim/pozisyon için başvuru yap.",
+      "Puan sıralaması, belge kontrolü ve sağlık raporu teslim takvimini izle.",
+      "Atama sonrası görev yeri ve sözleşme süresine ilişkin yükümlülükleri incele."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS sıralaması",
+        "detail": "2026 DKMP alımında puan sıralamasıyla yerleştirme yapılmış, yazılı/sözlü sınav uygulanmamıştır."
+      },
+      {
+        "name": "Belge ve mezuniyet kontrolü",
+        "detail": "Program, KPSS ve genel şartlar kontrol edilir."
+      },
+      {
+        "name": "Sağlık kurulu raporu",
+        "detail": "Atamaya hak kazanan adaydan görev ve silah kullanma uygunluğunu belirten rapor istenir."
+      },
+      {
+        "name": "Atama ve göreve başlama",
+        "detail": "Güvenlik/arşiv incelemesi ve sözleşme/atama belgeleri tamamlanır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Orman sahası ve orman işletme şeflikleri",
+        "Orman yangınları önleme ve ilk müdahale koordinasyonu",
+        "Kaçak kesim, işgal ve orman suçlarına ilişkin saha kontrolü",
+        "Fidanlık, ağaçlandırma ve bakım çalışmaları",
+        "Av ve yaban hayatı koruma sahaları"
+      ],
+      "schedule": "Arazide çalışma, erken saatler, mevsimsel yangın dönemi ve acil olaylar nedeniyle mesai değişebilir. Görev yeri kırsal ve ulaşımı zor bölgelerde olabilir.",
+      "easy": "Harita, saha kayıtları, ekipman ve mevzuat bilgisi geliştikçe saha denetimleri daha planlı yürütülebilir.",
+      "hard": "Arazi şartları, sıcak/soğuk, uzun yürüyüş, yangın riski, uzak görev yeri ve silahlı saha sorumluluğu zorlayıcıdır.",
+      "responsibilities": [
+        "Orman ve koruma alanlarında mevzuata uygun saha denetimi yapmak.",
+        "Orman yangını ve diğer acil durumları ilgili birimlere bildirmek ve müdahale çalışmalarına katılmak.",
+        "Kaçak kesim, işgal ve zarar verme olaylarını tespit edip usulüne uygun raporlamak.",
+        "Harita, amenajman ve saha kayıtlarını kullanmak.",
+        "Doğal yaşam ve orman ekosistemini koruma görevlerini yürütmek."
+      ]
+    },
+    "limits": [
+      "Orman muhafaza memuru her durumda tek başına yangına veya tehlikeli olaya müdahale etmemelidir; ekip ve amir talimatları, iş güvenliği ve müdahale planı esastır.",
+      "Görev ve silah kullanma yetkileri ilgili mevzuatla sınırlıdır."
+    ],
+    "preparation": [
+      "Ormancılık ve orman ekolojisi, yangın önleme, harita okuma ve saha güvenliği konularını öğren.",
+      "Açık arazide yürüyüş ve dayanıklılık kapasitesini kademeli geliştir.",
+      "KPSS ön lisans P93 puanını yükselt; her alımın taban puanı farklı olabilir.",
+      "Görev yeri tercihinde kırsal bölge, ulaşım ve iklim koşullarını dikkate al."
+    ],
+    "officialSources": [
+      {
+        "name": "DKMP 2026 sözleşmeli personel ilanı – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204.pdf",
+        "why": "86 orman muhafaza memuru kontenjanı ve 2026 koşulları."
+      },
+      {
+        "name": "Tarım ve Orman Bakanlığı – DKMP 2026 personel alımı duyurusu",
+        "url": "https://www.tarimorman.gov.tr/Haber/7417",
+        "why": "406 kişilik alım ve 86 orman muhafaza memuru kontenjanının resmî duyurusu."
+      },
+      {
+        "name": "Orman Genel Müdürlüğü",
+        "url": "https://www.ogm.gov.tr/",
+        "why": "OGM personel duyuruları ve ormancılık mevzuatı."
+      },
+      {
+        "name": "Doğa Koruma ve Millî Parklar Genel Müdürlüğü",
+        "url": "https://www.tarimorman.gov.tr/DKMP",
+        "why": "DKMP taşra teşkilatı ve personel ilanları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "Elektronik başvuru kanalı."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Orman muhafaza memuru olmak için hangi bölüm gerekir?",
+        "a": "2026 DKMP ilanında belirli ormancılık, fidan yetiştiriciliği ve av-yaban hayatı ön lisans programları kabul edilmişti. Yeni ilanın program listesi yeniden kontrol edilmelidir."
+      },
+      {
+        "q": "KPSS kaç puan gerekir?",
+        "a": "2026 DKMP alımında P93 en az 70 idi. OGM/DKMP ve sonraki ilanlarda farklı olabilir."
+      },
+      {
+        "q": "Masa başı iş mi?",
+        "a": "Hayır. Saha, orman ve kırsal alan çalışması mesleğin önemli bölümüdür."
+      }
+    ]
+  },
+  "kh-021": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "AFAD'ın 2025 resmî arama-kurtarma teknikeri/teknisyeni alım duyurusu ve görev alanı kontrol edildi",
+    "summary": "AFAD arama kurtarma teknisyeni/teknikeri; deprem, sel, heyelan, yangın ve diğer afetlerde arama-kurtarma, tahliye, güvenli alan oluşturma, ekipman kullanımı ve olay yeri destek görevlerinde çalışır. Bu meslek, teknik bilgi kadar disiplinli ekip çalışması ve fiziksel dayanıklılık gerektirir.",
+    "entryType": "AFAD merkez/taşra teşkilatı sözleşmeli personel ilanı ve uygulama/sözlü giriş sınavı",
+    "education": "AFAD'ın 22 Ekim 2025 tarihli ilanında arama-kurtarma teknikeri ve teknisyeni için farklı öğrenim düzeyleri ve programlar tanımlanmıştır. Hangi ön lisans/lise alanlarının kabul edildiği ve tekniker-teknisyen ayrımı ilgili ilanın ekindeki tabloya göre belirlenir.",
+    "kpss": "AFAD'ın 2025 duyurusu giriş (uygulama ve sözlü) sınavıyla alım yapıldığını açıklamıştır; puan türü ve taban puan ilanın ek kılavuzundadır. 2025 koşulları yeni alımda aynen geçerli sayılmaz.",
+    "ordinaryRequirements": [
+      "İlanın istediği öğrenim düzeyi ve teknik programdan mezun olmak.",
+      "İlgili alımın KPSS puan türü, yılı ve taban puanını sağlamak.",
+      "Genel kamu personeli şartlarını ve sağlık uygunluğu koşullarını taşımak.",
+      "Uygulama sınavında görev için gereken fiziksel ve teknik yeterliliği göstermek.",
+      "Görev yerinin gerektirdiği vardiya, saha ve afet görevlendirmelerine uygun olmak."
+    ],
+    "specialRequirements": [
+      "Teknisyen ve tekniker kadroları farklı öğrenim düzeylerine ve programlara göre açılır; ilan tablosundaki unvan ve bölüm eşleşmesini dikkatle kontrol et.",
+      "Uygulama sınavında parkur, ekipman taşıma, dayanıklılık veya teknik uygulama gibi ölçütler bulunabilir; tam içerik güncel kılavuzda yer alır.",
+      "Afet personeli görevleri olağan mesaiyle sınırlı değildir; afet ve acil durumda il dışı görevlendirme ve uzun süreli çalışma olabilir.",
+      "Sağlık, boy-kilo veya fiziki koşulların ayrıntısı her ilanda farklı olabilir; geçmiş ilandaki koşulları otomatik uygulama."
+    ],
+    "documents": [
+      {
+        "name": "Kimlik bilgileri",
+        "where": "T.C. kimlik kartı / e-Devlet",
+        "note": "Başvuru sistemindeki kimlik verileriyle uyumlu olmalı."
+      },
+      {
+        "name": "Diploma/mezuniyet belgesi",
+        "where": "e-Devlet veya mezun olunan okul",
+        "note": "İlanın istediği bölüm/program adıyla eşleşmeli."
+      },
+      {
+        "name": "KPSS sonuç belgesi",
+        "where": "ÖSYM AİS",
+        "note": "İlanın belirttiği yıl ve puan türü."
+      },
+      {
+        "name": "Adli sicil kaydı",
+        "where": "e-Devlet – Adli Sicil Kaydı",
+        "note": "İlanın istediği kapsamda."
+      },
+      {
+        "name": "Sağlık beyanı/kurul raporu",
+        "where": "İlanın belirttiği yetkili sağlık kuruluşu",
+        "note": "Raporun ibraz aşaması ve ibareleri ilandan doğrulanmalı."
+      },
+      {
+        "name": "Mesleki diploma/sertifika (ilanın istediği)",
+        "where": "Mezun olunan okul veya yetkili belgelendirme kurumu",
+        "note": "İlan ekindeki bölüm/sertifika tablosuyla eşleşmeli."
+      },
+      {
+        "name": "Sağlık beyanı veya sağlık raporu",
+        "where": "İlanın belirttiği sağlık kuruluşu",
+        "note": "Uygulama sınavı ve atama aşamasında istenebilir."
+      }
+    ],
+    "applicationSteps": [
+      "AFAD'ın resmî personel duyurularında arama-kurtarma teknisyeni/teknikeri ilanını bul.",
+      "İlan ekindeki unvan, eğitim programı, KPSS ve özel koşul tablosunu kontrol et.",
+      "Kariyer Kapısı veya ilanın belirttiği elektronik başvuru ekranından başvur.",
+      "Uygulama sınavı için sınav talimatı, kıyafet ve ekipman koşullarını önceden oku.",
+      "Sözlü sınav, sağlık ve güvenlik süreçlerini takip et.",
+      "Atama sonrası hizmet içi eğitim, tatbikat ve görev yeri düzenine uyum sağla."
+    ],
+    "examStages": [
+      {
+        "name": "KPSS ve başvuru değerlendirmesi",
+        "detail": "Eğitim, puan ve genel şartlar incelenir."
+      },
+      {
+        "name": "Uygulama sınavı",
+        "detail": "AFAD ilanında belirtilen fiziksel ve mesleki beceriler değerlendirilir."
+      },
+      {
+        "name": "Sözlü sınav",
+        "detail": "Görev bilgisi, afet farkındalığı, iletişim ve ekip çalışması gibi kılavuzdaki ölçütler değerlendirilir."
+      },
+      {
+        "name": "Atama ve eğitim",
+        "detail": "Belge ve sağlık kontrollerinden sonra kurumsal eğitim ve göreve başlama süreci yürütülür."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Enkazda arama-kurtarma ve güvenli erişim",
+        "Sel ve su baskınlarında kurtarma destek faaliyetleri",
+        "Afet bölgesinde tahliye ve lojistik destek",
+        "Ekipman, araç ve kurtarma sistemlerinin hazırlanması",
+        "Tatbikat, eğitim ve afet hazırlık çalışmaları"
+      ],
+      "schedule": "Nöbet, çağrı üzerine görevlendirme, gece çalışması, afet bölgesinde uzun süreli görev ve şehir dışı görevlendirme olabilir.",
+      "easy": "Düzenli tatbikat, ekipman standardı ve ekip içi rol paylaşımı operasyonların daha sistemli yürütülmesini sağlar.",
+      "hard": "Fiziksel efor, tehlikeli alan, travmatik olaylar, uykusuzluk, belirsiz çalışma saatleri ve yüksek ekip güvenliği sorumluluğu zordur.",
+      "responsibilities": [
+        "Olay komutası ve ekip liderinin talimatlarına göre hareket etmek.",
+        "Kişisel koruyucu donanımı doğru kullanmak ve ekip güvenliğini korumak.",
+        "Arama-kurtarma ekipmanını kontrol etmek ve usulüne uygun kullanmak.",
+        "Afetzedelere insan onuruna uygun ve güvenli şekilde yaklaşmak.",
+        "Tatbikat, eğitim, raporlama ve ekipman bakım süreçlerine katılmak."
+      ]
+    },
+    "limits": [
+      "Arama-kurtarma personeli yetkinliği ve ekipman sınırını aşan müdahalede bulunmamalıdır; olay komutası ve iş güvenliği önceliklidir.",
+      "Teknisyen ve tekniker unvanları görev ve öğrenim bakımından aynı kabul edilmemelidir."
+    ],
+    "preparation": [
+      "Kondisyon, kuvvet ve dayanıklılığı kademeli geliştir; sağlık durumuna uygun çalış.",
+      "Temel ilk yardım, afet farkındalığı ve ekip çalışması bilgisi edin.",
+      "İlanın istediği teknik program ve sertifika koşullarını önceden kontrol et.",
+      "Yükseklik, kapalı alan, su ve enkaz gibi saha koşullarını gerçekçi değerlendir.",
+      "AFAD'ın resmî eğitim ve tatbikat içeriklerini takip et."
+    ],
+    "officialSources": [
+      {
+        "name": "AFAD 2025 arama-kurtarma teknikeri/teknisyeni alım duyurusu",
+        "url": "https://afad.gov.tr/sozlesmeli-arama-ve-kurtarma-teknikeri-ile-sozlesmeli-arama-ve-kurtarma-teknisyeni-alimi-hakkinda",
+        "why": "2025 alım usulü ve uygulama/sözlü sınav örneği."
+      },
+      {
+        "name": "AFAD",
+        "url": "https://www.afad.gov.tr/",
+        "why": "Görev alanı, afet hazırlığı ve güncel personel duyuruları."
+      },
+      {
+        "name": "Kariyer Kapısı İşe Alım",
+        "url": "https://kariyerkapisi.gov.tr/isealim",
+        "why": "İlanın yönlendirdiği elektronik başvuru ekranı."
+      }
+    ],
+    "faq": [
+      {
+        "q": "AFAD arama kurtarma teknisyeni olmak için hangi bölüm gerekir?",
+        "a": "Her ilanda kabul edilen lise/ön lisans programları ayrı listelenir; 2025 ilanının ek tablosu örnektir, yeni alımda yeniden kontrol edilmelidir."
+      },
+      {
+        "q": "İş sadece depremde mi yapılır?",
+        "a": "Hayır. Sel, heyelan, yangın ve farklı acil durumlarda görev alınabilir."
+      },
+      {
+        "q": "Normal mesai mi?",
+        "a": "Afet ve acil durum çağrıları nedeniyle vardiya ve uzun süreli şehir dışı görevler olabilir."
+      }
+    ]
+  },
+  "kh-022": {
+    "lastVerified": "2026-12-28",
+    "verificationLabel": "2026 tarihli resmî görevde yükselme mevzuatı kontrol edildi; doğrudan giriş kadrosu olarak sunulmuyor",
+    "summary": "Sivil savunma uzmanı, kamu kurumlarında afet ve acil durum planlaması, tahliye ve koruyucu güvenlik tedbirleri, kurum içi hazırlık, eğitim ve koordinasyon süreçlerini yürütür. Bu unvan bazı kurumlarda doğrudan dışarıdan ilk atama değil, görevde yükselme veya unvan değişikliği yoluyla erişilen bir kadro olabilir.",
+    "entryType": "Kurumun görevde yükselme/unvan değişikliği sınavı veya ilgili özel mevzuatta açıkça öngörülen personel temini",
+    "education": "2026 tarihli resmî görevde yükselme düzenlemesinde sivil savunma uzmanı kadrosuna atanma için en az dört yıllık fakülte/yüksekokul mezuniyeti yanında kurum içinde belirli görevlerde üç veya beş yıllık hizmet şartları düzenlenmiştir. Bu nedenle yalnızca lisans diploması dışarıdan doğrudan atanma garantisi değildir.",
+    "kpss": "Bu kadro için tek ve genel bir KPSS taban puanı yoktur. Görevde yükselme yolunda kurumun hizmet süresi, öğrenim, unvan ve sınav koşulları uygulanır. Dışarıdan alım ilanı açılırsa o ilan ayrıca değerlendirilir.",
+    "ordinaryRequirements": [
+      "Öncelikle hedef kurumun sivil savunma uzmanı kadrosunu dışarıdan mı yoksa görevde yükselme yoluyla mı doldurduğunu kontrol etmek.",
+      "Görevde yükselme yolunda ilgili kurum yönetmeliğinde sayılan öğrenim düzeyi ve hizmet süresini karşılamak.",
+      "Kurumun sınav, unvan ve hizmet alanı şartlarını taşımak.",
+      "Afet/acil durum mevzuatı, planlama ve kurum içi koordinasyon görevlerini yürütebilecek bilgi ve beceriye sahip olmak."
+    ],
+    "specialRequirements": [
+      "2026 tarihli resmî düzenlemede bazı kurumlar için sivil savunma uzmanı kadrosuna en az dört yıllık yükseköğrenim ve belirli kamu görevlerinde hizmet süresi şartı yer almıştır; kurumun kendi görevde yükselme yönetmeliği belirleyicidir.",
+      "Sivil savunma uzmanı ile AFAD arama-kurtarma personeli aynı meslek değildir; biri çoğunlukla kurum içi planlama/koordinasyon, diğeri operasyonel saha görevidir.",
+      "İlanı görmeden KPSS, yaş, boy veya fiziki parkur şartı varsayma."
+    ],
+    "documents": [
+      {
+        "name": "Lisans diploması",
+        "where": "e-Devlet mezun belgesi veya üniversite",
+        "note": "En az dört yıllık öğrenim şartı aranan görevde yükselme örneği için."
+      },
+      {
+        "name": "Hizmet belgesi",
+        "where": "Çalışılan kamu kurumunun personel birimi",
+        "note": "Kurum içi görev ve hizmet süresini kanıtlar."
+      },
+      {
+        "name": "Görevde yükselme sınav başvurusu",
+        "where": "İlgili kurum personel/insan kaynakları birimi",
+        "note": "Kurumun ilan ve başvuru formuna göre."
+      },
+      {
+        "name": "Sınav ve eğitim belgeleri",
+        "where": "İlgili kurum ve yetkili eğitim kuruluşları",
+        "note": "Yalnızca kurum mevzuatında isteniyorsa."
+      }
+    ],
+    "applicationSteps": [
+      "Önce hedef kurumun personel mevzuatında sivil savunma uzmanı kadrosunun ilk atama mı görevde yükselme mi olduğunu belirle.",
+      "Kurumun görevde yükselme ve unvan değişikliği yönetmeliğini aç; öğrenim ve hizmet süresini kontrol et.",
+      "İlan açıldığında sınav konuları, başvuru tarihi ve gerekli hizmet belgelerini kontrol et.",
+      "Kurumun personel sistemi veya duyuruda belirtilen kanaldan başvur.",
+      "Yazılı ve varsa sözlü sınavı tamamla; atama ve göreve başlama işlemlerini takip et."
+    ],
+    "examStages": [
+      {
+        "name": "Uygunluk ve hizmet kontrolü",
+        "detail": "Öğrenim, mevcut unvan ve hizmet süresi ilgili kurum mevzuatına göre incelenir."
+      },
+      {
+        "name": "Görevde yükselme sınavı",
+        "detail": "Kurumun ilan ettiği mevzuat, görev ve genel konular üzerinden yapılır."
+      },
+      {
+        "name": "Atama",
+        "detail": "Başarı sırası ve boş kadro sayısına göre kurum içi atama yapılır."
+      }
+    ],
+    "workReality": {
+      "areas": [
+        "Kurum afet ve acil durum planlarının hazırlanması",
+        "Tahliye, toplanma alanı ve koruyucu tedbir planlaması",
+        "Personel bilgilendirme ve tatbikat koordinasyonu",
+        "Acil durum ekipleri, araç ve malzeme envanteri",
+        "İlgili kamu kurumlarıyla koordinasyon ve raporlama"
+      ],
+      "schedule": "Çoğunlukla kurumun idari çalışma düzeni içindedir; tatbikat, kriz ve afet dönemlerinde olağan dışı mesai ve koordinasyon gerekebilir.",
+      "easy": "Plan, prosedür, eğitim takvimi ve envanter düzeni kurulduğunda rutin hazırlık işleri sistematik yürütülebilir.",
+      "hard": "Kriz anında kurumun hazırlık düzeyinden sorumlu olmak, çok sayıda birimle koordinasyon ve planların güncel tutulması zorlayıcıdır.",
+      "responsibilities": [
+        "Kurumun afet ve acil durum planlarını güncel tutmak.",
+        "Tahliye ve acil durum ekiplerinin görev dağılımını koordine etmek.",
+        "Eğitim ve tatbikatları planlamak, sonuçlarını raporlamak.",
+        "Kurumun risk ve ihtiyaçlarını ilgili birimlere bildirmek.",
+        "Afet sırasında kurum içi koordinasyon ve bilgi akışını sağlamak."
+      ]
+    },
+    "limits": [
+      "Sivil savunma uzmanı her kurumda aynı organizasyon şemasında bulunmaz; görev kapsamı kurumun teşkilat ve mevzuatına göre değişir.",
+      "Bu rol AFAD'ın sahada arama-kurtarma yapan teknisyen kadrosuyla karıştırılmamalıdır."
+    ],
+    "preparation": [
+      "Hedef kurumun görevde yükselme yönetmeliğini ve kadro yolunu araştır.",
+      "Afet yönetimi, acil durum planlaması, tahliye, yangın güvenliği ve iş sağlığı-güvenliği temel bilgilerini geliştir.",
+      "Kurum içinde çalışıyorsan hizmet süresi ve mevcut unvan koşullarını personel biriminden teyit et.",
+      "Tatbikat planlama, raporlama ve kurumlar arası koordinasyon becerilerini geliştir."
+    ],
+    "officialSources": [
+      {
+        "name": "Resmî Gazete 6 Ocak 2026 – görevde yükselme düzenlemesi",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/01/20260106-1.pdf",
+        "why": "Sivil savunma uzmanı kadrosuna görevde yükselme için öğrenim ve hizmet süresi örneği."
+      },
+      {
+        "name": "AFAD",
+        "url": "https://www.afad.gov.tr/",
+        "why": "Afet yönetimi, risk azaltma ve acil durum planlaması."
+      },
+      {
+        "name": "Mevzuat Bilgi Sistemi",
+        "url": "https://www.mevzuat.gov.tr/",
+        "why": "Kurum ve kadro özelinde yürürlükteki görevde yükselme mevzuatı."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Sivil savunma uzmanı olmak için KPSS'ye girmek yeterli mi?",
+        "a": "Hayır. Bu unvan bazı kurumlarda görevde yükselme kadrosudur ve kurum içi hizmet süresi/öğrenim koşulları bulunabilir."
+      },
+      {
+        "q": "AFAD arama kurtarma teknisyeni ile aynı mı?",
+        "a": "Hayır. Sivil savunma uzmanlığı çoğunlukla kurumun hazırlık ve koordinasyon işlerini; AFAD arama-kurtarma kadrosu saha operasyonlarını kapsar."
+      },
+      {
+        "q": "Dışarıdan alım oluyor mu?",
+        "a": "Kurum ve mevzuata göre değişir. İlgili kurumun açık personel ilanında bu unvanın dışarıdan alıma açılıp açılmadığına bakılmalıdır."
+      }
+    ]
   }
 }
